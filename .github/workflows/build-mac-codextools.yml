@@ -63,8 +63,6 @@ jobs:
 
       - name: "🍏 Build macOS app (unsigned)"
         env:
-          # 不产出 updater 签名包，避免依赖官方签名密钥
-          TAURI_CONFIG: '{"bundle":{"createUpdaterArtifacts":false}}'
           # 自编版本无 Apple 开发者证书：禁用签名/公证，稍后 ad-hoc 签名
           APPLE_SIGNING_IDENTITY: "-"
         run: |
