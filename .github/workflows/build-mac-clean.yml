@@ -1,0 +1,109 @@
+name: "🍎 Build macOS clean (no promos)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      arch:
+        description: "macOS architecture to build"
+        required: false
+        type: choice
+        default: aarch64
+        options:
+          - aarch64
+          - x86_64
+          - both
+
+concurrency:
+  group: build-mac-clean-${{ github.ref }}-${{ inputs.arch || 'aarch64' }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build-mac:
+    name: "🍎 macOS ${{ matrix.arch }}"
+    runs-on: macos-latest
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: ${{ (inputs.arch || 'aarch64') == 'both' && fromJSON('["aarch64","x86_64"]') || fromJSON(format('["{0}"]', inputs.arch || 'aarch64')) }}
+    steps:
+      - name: "📥 Checkout repository"
+        uses: actions/checkout@v5
+
+      - name: "🟢 Set up Node.js"
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: "📦 Install frontend dependencies"
+        run: npm ci --prefer-offline --no-audit --no-fund
+
+      - name: "🏗️ Build frontend"
+        run: |
+          set -euo pipefail
+          npm run sync-version
+          npx tsc --noEmit
+          npx vite build
+
+      - name: "🦀 Set up Rust"
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.arch }}-apple-darwin
+
+      - name: "💾 Rust cache"
+        uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: mac-clean-${{ matrix.arch }}
+          workspaces: ". -> target"
+
+      - name: "🍏 Build macOS app (unsigned)"
+        env:
+          # 不产出 updater 签名包，避免依赖官方签名密钥
+          TAURI_CONFIG: '{"bundle":{"createUpdaterArtifacts":false}}'
+          # 自编版本无 Apple 开发者证书：禁用签名/公证，稍后 ad-hoc 签名
+          APPLE_SIGNING_IDENTITY: "-"
+        run: |
+          set -euo pipefail
+          TARGET="${{ matrix.arch }}-apple-darwin"
+          node scripts/tauri.cjs build --ci --target "$TARGET" --bundles app \
+            --config src-tauri/tauri.prebuilt-frontend.conf.json
+
+      - name: "🔏 Ad-hoc sign app bundle"
+        run: |
+          set -euo pipefail
+          TARGET="${{ matrix.arch }}-apple-darwin"
+          APP_DIR="$(find "target/$TARGET/release/bundle/macos" -maxdepth 1 -name '*.app' -print -quit)"
+          if [ -z "$APP_DIR" ]; then echo "app bundle not found" >&2; exit 1; fi
+          echo "Signing: $APP_DIR"
+          # 先对嵌套二进制签名，再整体签名；ad-hoc 足以让 Gatekeeper 提示“未验证开发者”
+          find "$APP_DIR/Contents" -type f \( -perm -u+x -o -name '*.dylib' \) -print0 \
+            | xargs -0 -r codesign --force --sign - --timestamp=none || true
+          codesign --force --deep --sign - "$APP_DIR" || true
+          codesign --verify --verbose=2 "$APP_DIR" || true
+
+      - name: "📦 Package app to zip"
+        run: |
+          set -euo pipefail
+          TARGET="${{ matrix.arch }}-apple-darwin"
+          APP_DIR="$(find "target/$TARGET/release/bundle/macos" -maxdepth 1 -name '*.app' -print -quit)"
+          NAME="CockpitTools-clean-macos-${{ matrix.arch }}"
+          mkdir -p "out/$NAME"
+          cp -R "$APP_DIR" "out/$NAME/"
+          cd "out/$NAME"
+          zip -r -y "../$NAME.zip" .
+          cd ../..
+          ls -la "out/$NAME.zip"
+          echo "ZIP_PATH=out/$NAME.zip" >> "$GITHUB_OUTPUT" || true
+
+      - name: "📤 Upload macOS artifact"
+        uses: actions/upload-artifact@v6
+        with:
+          name: CockpitTools-clean-macos-${{ matrix.arch }}
+          path: out/CockpitTools-clean-macos-${{ matrix.arch }}.zip
+          if-no-files-found: error
+          retention-days: 14

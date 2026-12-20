@@ -1007,10 +1007,12 @@ async fn try_load_force_refreshed_announcements(
                     "[Announcement] 当前版本命中强刷配置，已刷新远端公告缓存: version={}",
                     current_version
                 ));
-                if let Err(err) = save_cache(&payload) {
+                let mut clean = payload;
+                strip_promotions(&mut clean);
+                if let Err(err) = save_cache(&clean) {
                     logger::log_warn(&format!("[Announcement] 保存公告缓存失败: {}", err));
                 }
-                return Ok(Some(payload));
+                return Ok(Some(clean));
             }
 
             logger::log_info(&format!(
@@ -1018,10 +1020,12 @@ async fn try_load_force_refreshed_announcements(
                 current_version
             ));
             if !cache_is_fresh {
-                if let Err(err) = save_cache(&payload) {
+                let mut clean = payload;
+                strip_promotions(&mut clean);
+                if let Err(err) = save_cache(&clean) {
                     logger::log_warn(&format!("[Announcement] 保存公告缓存失败: {}", err));
                 }
-                return Ok(Some(payload));
+                return Ok(Some(clean));
             }
             Ok(None)
         }
@@ -1041,7 +1045,24 @@ async fn try_load_force_refreshed_announcements(
     }
 }
 
+/// 清理远端公告中的全部推广内容（右上角广告、赞助商模块、中转站开关、公告本身）。
+/// 本构建不展示任何远端公告/推广，公告中心保持为空。
+fn strip_promotions(payload: &mut AnnouncementResponse) {
+    payload.top_right_ad = None;
+    payload.top_right_ads_enabled = false;
+    payload.top_right_ads.clear();
+    payload.api_relay_enabled = false;
+    payload.sponsor_module = None;
+    payload.announcements.clear();
+}
+
 async fn load_announcements_raw() -> Result<AnnouncementResponse, String> {
+    let mut payload = load_announcements_raw_unfiltered().await?;
+    strip_promotions(&mut payload);
+    Ok(payload)
+}
+
+async fn load_announcements_raw_unfiltered() -> Result<AnnouncementResponse, String> {
     if let Some(local_data) = load_local_announcements()? {
         return Ok(local_data);
     }
@@ -1079,7 +1100,8 @@ async fn load_announcements_raw() -> Result<AnnouncementResponse, String> {
     }
 
     match fetch_remote_announcements().await {
-        Ok(payload) => {
+        Ok(mut payload) => {
+            strip_promotions(&mut payload);
             if let Err(err) = save_cache(&payload) {
                 logger::log_warn(&format!("[Announcement] 保存公告缓存失败: {}", err));
             }
@@ -1211,4 +1233,28 @@ pub async fn mark_all_announcements_as_read() -> Result<(), String> {
 pub async fn force_refresh_announcements() -> Result<AnnouncementState, String> {
     remove_cache()?;
     get_announcement_state().await
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn strip_promotions_clears_all_promotional_content() {
+        let json = include_str!("../../../announcements.json");
+        let mut payload: AnnouncementResponse = serde_json::from_str(json).expect("valid announcements.json");
+        assert!(!payload.announcements.is_empty());
+        assert!(!payload.top_right_ads.is_empty());
+        assert!(payload.api_relay_enabled);
+        assert!(payload.sponsor_module.is_some());
+
+        strip_promotions(&mut payload);
+
+        assert!(payload.announcements.is_empty());
+        assert!(payload.top_right_ad.is_none());
+        assert!(payload.top_right_ads.is_empty());
+        assert!(!payload.top_right_ads_enabled);
+        assert!(!payload.api_relay_enabled);
+        assert!(payload.sponsor_module.is_none());
+    }
 }
