@@ -1,4 +1,4 @@
-name: "🍎 Build macOS clean (no promos)"
+name: "🍎 Build macOS CodexTools"
 
 on:
   workflow_dispatch:
@@ -14,7 +14,7 @@ on:
           - both
 
 concurrency:
-  group: build-mac-clean-${{ github.ref }}-${{ inputs.arch || 'aarch64' }}
+  group: build-mac-codextools-${{ github.ref }}-${{ inputs.arch || 'aarch64' }}
   cancel-in-progress: true
 
 env:
@@ -58,7 +58,7 @@ jobs:
       - name: "💾 Rust cache"
         uses: Swatinem/rust-cache@v2
         with:
-          shared-key: mac-clean-${{ matrix.arch }}
+          shared-key: mac-codextools-${{ matrix.arch }}
           workspaces: ". -> target"
 
       - name: "🍏 Build macOS app (unsigned)"
@@ -91,7 +91,7 @@ jobs:
           set -euo pipefail
           TARGET="${{ matrix.arch }}-apple-darwin"
           APP_DIR="$(find "target/$TARGET/release/bundle/macos" -maxdepth 1 -name '*.app' -print -quit)"
-          NAME="CockpitTools-clean-macos-${{ matrix.arch }}"
+          NAME="CodexTools-macos-${{ matrix.arch }}"
           mkdir -p "out/$NAME"
           cp -R "$APP_DIR" "out/$NAME/"
           cd "out/$NAME"
@@ -103,7 +103,7 @@ jobs:
       - name: "📤 Upload macOS artifact"
         uses: actions/upload-artifact@v6
         with:
-          name: CockpitTools-clean-macos-${{ matrix.arch }}
-          path: out/CockpitTools-clean-macos-${{ matrix.arch }}.zip
+          name: CodexTools-macos-${{ matrix.arch }}
+          path: out/CodexTools-macos-${{ matrix.arch }}.zip
           if-no-files-found: error
           retention-days: 14

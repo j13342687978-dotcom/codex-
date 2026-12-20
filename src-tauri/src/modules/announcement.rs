@@ -1007,12 +1007,12 @@ async fn try_load_force_refreshed_announcements(
                     "[Announcement] 当前版本命中强刷配置，已刷新远端公告缓存: version={}",
                     current_version
                 ));
-                let mut clean = payload;
-                strip_promotions(&mut clean);
-                if let Err(err) = save_cache(&clean) {
+                let mut sanitized = payload;
+                strip_promotions(&mut sanitized);
+                if let Err(err) = save_cache(&sanitized) {
                     logger::log_warn(&format!("[Announcement] 保存公告缓存失败: {}", err));
                 }
-                return Ok(Some(clean));
+                return Ok(Some(sanitized));
             }
 
             logger::log_info(&format!(
@@ -1020,12 +1020,12 @@ async fn try_load_force_refreshed_announcements(
                 current_version
             ));
             if !cache_is_fresh {
-                let mut clean = payload;
-                strip_promotions(&mut clean);
-                if let Err(err) = save_cache(&clean) {
+                let mut sanitized = payload;
+                strip_promotions(&mut sanitized);
+                if let Err(err) = save_cache(&sanitized) {
                     logger::log_warn(&format!("[Announcement] 保存公告缓存失败: {}", err));
                 }
-                return Ok(Some(clean));
+                return Ok(Some(sanitized));
             }
             Ok(None)
         }
@@ -1045,8 +1045,8 @@ async fn try_load_force_refreshed_announcements(
     }
 }
 
-/// 清理远端公告中的全部推广内容（右上角广告、赞助商模块、中转站开关、公告本身）。
-/// 本构建不展示任何远端公告/推广，公告中心保持为空。
+/// 精简远端公告数据：本构建不展示远端公告与推广位。
+/// 返回的公告列表、广告位、赞助模块均为空。
 fn strip_promotions(payload: &mut AnnouncementResponse) {
     payload.top_right_ad = None;
     payload.top_right_ads_enabled = false;
