@@ -25,7 +25,6 @@ import {
   Upload,
   X,
 } from 'lucide-react';
-import apiKeyFunIcon from '../assets/icons/apikey-fun.png';
 import { isMenuVisiblePlatform, isTrayPlatform, MENU_VISIBLE_PLATFORM_IDS, PlatformId } from '../types/platform';
 import { useSponsorStore } from '../stores/useSponsorStore';
 import { useRemoteConfigStore } from '../stores/useRemoteConfigStore';
@@ -1463,12 +1462,7 @@ export function PlatformLayoutModal({
 
                       <div className="platform-layout-icon">
                         {isApiRelayEntry ? (
-                          <img
-                            src={apiKeyFunIcon}
-                            alt=""
-                            className="platform-layout-group-icon"
-                            style={{ width: 18, height: 18 }}
-                          />
+                          null
                         ) : entry.group ? (
                           renderGroupIcon(entry.group, 18)
                         ) : entry.defaultPlatformId ? (

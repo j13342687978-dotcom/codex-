@@ -4,7 +4,6 @@ import { useTranslation } from 'react-i18next';
 import { containsWithScrollbar } from '../../utils/scrollbarContainment';
 import { useState, useRef, useCallback, useEffect, useLayoutEffect, useMemo, type CSSProperties, type MouseEvent as ReactMouseEvent } from 'react';
 import { createPortal } from 'react-dom';
-import apiKeyFunIcon from '../../assets/icons/apikey-fun.png';
 import { Page } from '../../types/navigation';
 import type { UpdateActionState } from '../../types/updater';
 import { PlatformId, PLATFORM_PAGE_MAP } from '../../types/platform';
@@ -81,18 +80,6 @@ const CLASSIC_NAV_SCALE_EPSILON = 0.004;
 const CLASSIC_NAV_SCROLL_EPSILON = 4;
 
 function renderEntryIcon(entry: SideNavEntry, size: number) {
-  if (entry.kind === 'api-relay') {
-    return (
-      <img
-        className="nav-item-icon"
-        src={apiKeyFunIcon}
-        alt=""
-        width={size}
-        height={size}
-      />
-    );
-  }
-
   if (entry.childIcon) {
     const { iconKind, iconCustomDataUrl, iconPlatformId } = entry.childIcon;
     return iconKind === 'custom' && iconCustomDataUrl ? (

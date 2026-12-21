@@ -1,52 +1,14 @@
-# Cockpit Tools
+# Codex 도구
 
 [English](README.en.md) · [Portuguese (BR)](README.pt-br.md) · [简体中文](README.md) · 한국어
 
-[![GitHub stars](https://img.shields.io/github/stars/jlcodes99/cockpit-tools?style=flat&color=gold)](https://github.com/jlcodes99/cockpit-tools)
-[![GitHub downloads](https://img.shields.io/github/downloads/jlcodes99/cockpit-tools/total?style=flat&color=blue)](https://github.com/jlcodes99/cockpit-tools/releases)
-[![GitHub release](https://img.shields.io/github/v/release/jlcodes99/cockpit-tools?style=flat)](https://github.com/jlcodes99/cockpit-tools/releases)
-[![GitHub issues](https://img.shields.io/github/issues/jlcodes99/cockpit-tools)](https://github.com/jlcodes99/cockpit-tools/issues)
 
-**범용 AI IDE 계정 관리 도구**입니다. 현재 **Antigravity IDE**, **Codex**, **GitHub Copilot**, **Windsurf**, **Kiro**, **Cursor**, **Grok CLI**, **CodeBuddy**, **CodeBuddy CN**, **Qoder**, **Trae**, **TraeWork**, **Trae CN**, **TraeWork CN**, **Zed**, **ZCode**를 지원하며, 다중 계정·다중 인스턴스 병렬 실행을 제공합니다.
-
-> 여러 AI IDE 계정을 효율적으로 관리하도록 돕는 도구입니다. 원클릭 계정 전환, 쿼터 모니터링, 깨우기 작업, 다중 인스턴스 병렬 실행을 지원하므로 서로 다른 계정의 자원을 충분히 활용할 수 있습니다.
-
-**주요 기능**: 원클릭 계정 전환 · 다중 계정 관리 · 다중 인스턴스 · 쿼터 모니터링 · 깨우기 작업 · 플러그인 연동 · GitHub Copilot 관리 · Windsurf 관리 · Kiro 관리 · Cursor 관리 · Grok CLI 관리 · CodeBuddy 관리 · CodeBuddy CN 관리 · Qoder 관리 · Trae 스위트 관리 · Zed 관리 · ZCode 관리
-
-**언어**: 18개 언어 지원
-
-🇺🇸 English · 🇨🇳 简体中文 · 繁體中文 · 🇯🇵 日本語 · 🇩🇪 Deutsch · 🇪🇸 Español · 🇫🇷 Français · 🇮🇹 Italiano · 🇰🇷 한국어 · 🇧🇷 Português · 🇷🇺 Русский · 🇹🇷 Türkçe · 🇵🇱 Polski · 🇨🇿 Čeština · 🇸🇦 العربية · 🇻🇳 Tiếng Việt · 🇮🇩 Bahasa Indonesia
+**AI 개발자를 위한 범용 도구**로, 계정 관리·다중 인스턴스·쿼터 모니터링 등의 기능을 제공합니다.
 
 **공식 지원 플랫폼**: macOS, Windows, Linux.
 
 ---
 
-## 스폰서
-
-<table>
-  <tr>
-    <td width="120" align="center">
-      <a href="https://apikey.fun/register?aff=COCKPIT">
-        <img src="src/assets/icons/apikey-fun.png" alt="APIKEY.FUN" width="72" />
-      </a>
-    </td>
-    <td>
-      <a href="https://apikey.fun/register?aff=COCKPIT"><strong>APIKEY.FUN</strong></a>은(는) 기업과 개인 개발자를 위해 안정적이고 효율적이며 저렴한 AI 모델 API 연동을 제공하는 전문 기업급 서비스입니다. Claude, OpenAI, Gemini 등 주요 인기 모델을 지원하며, 가격은 공식 가격의 7%까지 저렴합니다. 이 프로젝트의 <a href="https://apikey.fun/register?aff=COCKPIT"><strong>전용 링크</strong></a>로 가입하면 <strong>충전 시 5% 할인</strong>을 상시 받을 수 있습니다.
-    </td>
-  </tr>
-  <tr>
-    <td width="120" align="center">
-      <a href="https://roxybrowser.cn?code=0326VTDA">
-        <img src="src/assets/icons/roxybrowser.jpg" alt="RoxyBrowser" width="96" />
-      </a>
-    </td>
-    <td>
-      <a href="https://roxybrowser.cn?code=0326VTDA"><strong>RoxyBrowser</strong></a>는 다중 계정 운영과 AI 자동화 시나리오를 위한 지문 브라우저로, 독립적인 브라우저 지문 환경, Cookie / 저장소 격리, Roxy 네이티브 주거용 IP, 팀 협업, API / MCP 자동화를 지원합니다. AI 계정 매트릭스 관리, 계정 연관 위험 감소, 장기 사용 안정성 향상에 적합합니다. Cockpit <a href="https://roxybrowser.cn?code=0326VTDA"><strong>초대 링크</strong></a>로 가입 또는 구매하면 팬 할인 10%를 받을 수 있습니다.
-    </td>
-  </tr>
-</table>
-
----
 
 ## 기능 개요
 
@@ -433,23 +395,7 @@ npm run tauri build
 
 ---
 
-## 커뮤니티
 
-QQ 그룹에 참여하거나 위챗으로 연락할 수 있습니다.
-
-| QQ 그룹 | 위챗(개인) |
-| :---: | :---: |
-| <img src="docs/images/qq_group_20260404_183718.png" width="200" /> | <img src="docs/images/wechat_info.jpg" width="200" /> |
-
----
-
-## 후원
-
-이 프로젝트가 도움이 되셨다면 후원으로 응원해 주시면 감사하겠습니다: [☕ 후원하기](docs/DONATE.en.md)
-
-작은 후원 하나하나가 오픈소스 개발을 지탱합니다. 감사합니다!
-
----
 
 ## 감사의 말
 

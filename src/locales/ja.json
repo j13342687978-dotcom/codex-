@@ -9409,17 +9409,17 @@
     "modelsEmpty": "固定モデル一覧はリモートで設定されていません。保存後、Codex がサービス機能に応じて使用します。"
   },
   "apiKeyFun": {
-    "eyebrow": "中継サービス",
-    "title": "APIKEY.FUN リレー",
-    "description": "Cockpit 公式パートナーの中継サービスで、安定したオープンで高コストパフォーマンスな大規模モデル API 接続を提供します。Claude、ChatGPT、Grok、Gemini、Zhipu GLM、Kimi、DeepSeek などの主要モデルに対応し、Codex、Gemini CLI、Claude Code などの開発ツールで統一して設定できます。Cockpit 専用リンクから登録すると、チャージが永久に最大 5% 割引になります。",
-    "register": "専用登録リンク",
+    "eyebrow": "インターフェース",
+    "title": "インターフェース",
+    "description": "",
+    "register": "",
     "docs": "公式ドキュメント",
-    "viewNow": "今すぐ見る",
+    "viewNow": "",
     "queryTitle": "キー残高確認",
-    "queryDesc": "APIKEY.FUN の API Key を入力すると残高を自動確認します。",
+    "queryDesc": "API の API Key を入力すると残高を自動確認します。",
     "keyNotSet": "キー未入力",
     "apiKeyLabel": "API キー",
-    "apiKeyPlaceholder": "APIKEY.FUN コンソールで作成した API Key を貼り付け",
+    "apiKeyPlaceholder": "API コンソールで作成した API Key を貼り付け",
     "hideKey": "非表示",
     "showKey": "表示",
     "endpointLabel": "接続先",
@@ -9430,7 +9430,7 @@
     "saving": "書き込み中",
     "saveSuccess": "Codex Provider に書き込みました: {{name}}",
     "toolsTitle": "クライアント設定を書き込み",
-    "toolsDesc": "APIKEY.FUN ドキュメントと CC Switch の保存形式に沿って、ローカル設定ファイルへ直接書き込みます。",
+    "toolsDesc": "API ドキュメントと CC Switch の保存形式に沿って、ローカル設定ファイルへ直接書き込みます。",
     "endpoint": {
       "global": "グローバル回線",
       "globalDesc": "多くのネットワーク環境向けの公式デフォルト API Base。",
@@ -9544,8 +9544,8 @@
       "addToGeminiCliFailed": "Gemini CLI への追加に失敗: {{error}}"
     },
     "prefill": {
-      "codexReady": "APIKEY.FUN の設定を入力しました。内容を確認して Codex に追加してください。",
-      "claudeDesktopReady": "APIKEY.FUN の設定を入力しました。Claude への追加を確認してください。"
+      "codexReady": "API の設定を入力しました。内容を確認して Codex に追加してください。",
+      "claudeDesktopReady": "API の設定を入力しました。Claude への追加を確認してください。"
     },
     "copyKey": "Copy Key​",
     "clearKey": "Clear input​",
@@ -9563,18 +9563,18 @@
       "title": "API キーを使用",
       "family": "グループ",
       "platform": "現在のシステム",
-      "unsupportedGroup": "Cockpit Tools には、APIKEY.FUN の {{family}} 接続先に対応するクライアント設定テンプレートがまだありません。この接続先に対応するクライアントで手動設定できます。"
+      "unsupportedGroup": "Cockpit Tools には、API の {{family}} 接続先に対応するクライアント設定テンプレートがまだありません。この接続先に対応するクライアントで手動設定できます。"
     },
     "campaign": {
-      "badge": "11.11",
-      "title": "チャージで11.11%増額",
-      "description": "新規・既存ユーザーともに対象です。",
-      "period": "開催期間：2026年11月1日〜11日（UTC+8）",
-      "terms": "詳細条件はキャンペーンページをご確認ください。",
-      "action": "詳細を見る",
-      "inactive": "現在キャンペーン期間外です。",
-      "label": "11.11 期間限定キャンペーン",
-      "promotionDescription": "Cockpit 公式提携中継サービスの11.11キャンペーン。新規・既存ユーザーともに、期間中のチャージで11.11%増額。Claude、ChatGPT、Geminiなどの主要モデルに対応しています。"
+      "badge": "",
+      "title": "",
+      "description": "",
+      "period": "",
+      "terms": "",
+      "action": "",
+      "inactive": "",
+      "label": "",
+      "promotionDescription": ""
     }
   },
   "grok": {
@@ -9762,7 +9762,7 @@
     "apiKey": {
       "desc": "Claude CLI API Key を独立した認証情報として保存します。切り替えまたは CLI 起動時にプロバイダーの env を Claude Code settings.json へ書き込み、Claude のログイン状態には書き込みません。",
       "nameLabel": "アカウント名",
-      "namePlaceholder": "任意、例 APIKEY.FUN",
+      "namePlaceholder": "任意、例 API",
       "keyLabel": "APIキー",
       "placeholder": "プロバイダーの API Key を貼り付け",
       "hide": "API Key を隠す",

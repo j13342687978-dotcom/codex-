@@ -98,7 +98,6 @@ import { isDeepSeekAccount } from '../utils/codexDeepSeekAccess';
 import { listCodexModelProviders, type CodexModelProvider } from '../services/codexModelProviderService';
 import { ModelProviderUsagePanel } from '../components/model-provider/ModelProviderUsagePanel';
 import './DashboardPage.css';
-import apiKeyFunIcon from '../assets/icons/apikey-fun.png';
 import { RobotIcon } from '../components/icons/RobotIcon';
 import { CodexIcon } from '../components/icons/CodexIcon';
 import { requestCodexResetCreditDetails } from '../utils/codexResetCreditNavigation';
@@ -3599,7 +3598,7 @@ export function DashboardPage({
                 title={t('dashboard.apiRelay.openLocalConfig', '打开本地配置页')}
               >
                 <div className="stat-icon-bg info">
-                  <img src={apiKeyFunIcon} alt="" className="dashboard-api-relay-stat-icon" />
+                  <span className="dashboard-api-relay-stat-icon" />
                 </div>
                 <div className="stat-info">
                   <span className="stat-label">{t('nav.apiRelay', '中转站')}</span>

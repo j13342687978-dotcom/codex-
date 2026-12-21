@@ -9409,17 +9409,17 @@
     "modelsEmpty": "Uzakta sabit model listesi yapılandırılmamış. Kaydettikten sonra Codex servis yeteneklerini kullanabilir."
   },
   "apiKeyFun": {
-    "eyebrow": "Ara geçiş",
-    "title": "APIKEY.FUN relay",
-    "description": "Cockpit resmi iş ortağı ara geçiş hizmeti, büyük model API erişimi için kararlı, açık ve yüksek fiyat-performanslı bir çözüm sunar. Claude, ChatGPT, Grok, Gemini, Zhipu GLM, Kimi, DeepSeek gibi ana akım modelleri destekler; Codex, Gemini CLI, Claude Code ve diğer geliştirici araçlarında tek tip yapılandırma için uygundur. Cockpit özel bağlantısıyla kaydolarak yüklemelerde kalıcı olarak %5’e varan indirim alabilirsiniz.",
-    "register": "Özel kayıt linki",
+    "eyebrow": "Arayüz",
+    "title": "Arayüz",
+    "description": "",
+    "register": "",
     "docs": "Resmi doküman",
-    "viewNow": "Hemen bak",
+    "viewNow": "",
     "queryTitle": "Anahtar kotası",
-    "queryDesc": "Kotayı otomatik sorgulamak için APIKEY.FUN API Key girin.",
+    "queryDesc": "Kotayı otomatik sorgulamak için API API Key girin.",
     "keyNotSet": "Anahtar yok",
     "apiKeyLabel": "API anahtarı",
-    "apiKeyPlaceholder": "APIKEY.FUN konsolunda oluşturulan API Key’i yapıştırın",
+    "apiKeyPlaceholder": "API konsolunda oluşturulan API Key’i yapıştırın",
     "hideKey": "Gizle",
     "showKey": "Göster",
     "endpointLabel": "Bağlantı noktası",
@@ -9430,7 +9430,7 @@
     "saving": "Yazılıyor",
     "saveSuccess": "Codex Provider’a yazıldı: {{name}}",
     "toolsTitle": "İstemci config yaz",
-    "toolsDesc": "APIKEY.FUN dokümanına ve CC Switch dosya yapısına göre yerel istemci yapılandırma dosyalarını doğrudan yazar.",
+    "toolsDesc": "API dokümanına ve CC Switch dosya yapısına göre yerel istemci yapılandırma dosyalarını doğrudan yazar.",
     "endpoint": {
       "global": "Küresel hat",
       "globalDesc": "Çoğu ağ ortamı için resmi varsayılan API Base.",
@@ -9544,8 +9544,8 @@
       "addToGeminiCliFailed": "Gemini CLI'ye eklenemedi: {{error}}"
     },
     "prefill": {
-      "codexReady": "APIKEY.FUN ayarları dolduruldu. Codex’e eklemeden önce inceleyin.",
-      "claudeDesktopReady": "APIKEY.FUN ayarları dolduruldu. Claude’a eklemek için onaylayın."
+      "codexReady": "API ayarları dolduruldu. Codex’e eklemeden önce inceleyin.",
+      "claudeDesktopReady": "API ayarları dolduruldu. Claude’a eklemek için onaylayın."
     },
     "copyKey": "Copy Key​",
     "clearKey": "Clear input​",
@@ -9563,18 +9563,18 @@
       "title": "API anahtarını kullan",
       "family": "Grup",
       "platform": "Geçerli sistem",
-      "unsupportedGroup": "Cockpit Tools’ta APIKEY.FUN {{family}} uç noktası için henüz bir istemci yapılandırma şablonu yok. Bu uç noktayı destekleyen bir istemciyi elle yapılandırabilirsiniz."
+      "unsupportedGroup": "Cockpit Tools’ta API {{family}} uç noktası için henüz bir istemci yapılandırma şablonu yok. Bu uç noktayı destekleyen bir istemciyi elle yapılandırabilirsiniz."
     },
     "campaign": {
-      "badge": "11.11",
-      "title": "Bakiye yüklemelerine %11,11 bonus",
-      "description": "Yeni ve mevcut kullanıcılar için.",
-      "period": "Kampanya dönemi: 1–11 Kasım 2026 (UTC+8)",
-      "terms": "Koşullar için kampanya sayfasına bakın.",
-      "action": "Kampanyayı gör",
-      "inactive": "Bu kampanya şu anda etkin değil.",
-      "label": "Sınırlı süreli 11.11 kampanyası",
-      "promotionDescription": "Cockpit’in resmi API aracı hizmet ortağıyla 11.11 fırsatı. Yeni ve mevcut kullanıcılar kampanya boyunca bakiye yüklemelerinde %11,11 bonus kazanır. Claude, ChatGPT, Gemini ve diğer önde gelen modellere erişin."
+      "badge": "",
+      "title": "",
+      "description": "",
+      "period": "",
+      "terms": "",
+      "action": "",
+      "inactive": "",
+      "label": "",
+      "promotionDescription": ""
     }
   },
   "grok": {
@@ -9762,7 +9762,7 @@
     "apiKey": {
       "desc": "Claude CLI API Key değerini ayrı kimlik bilgisi olarak kaydeder. Geçiş veya CLI başlatma sırasında sağlayıcı env değerlerini Claude Code settings.json içine yazar, Claude oturum durumuna yazmaz.",
       "nameLabel": "Hesap adı",
-      "namePlaceholder": "İsteğe bağlı, ör. APIKEY.FUN",
+      "namePlaceholder": "İsteğe bağlı, ör. API",
       "keyLabel": "API anahtarı",
       "placeholder": "Sağlayıcı API Key yapıştırın",
       "hide": "API Key gizle",

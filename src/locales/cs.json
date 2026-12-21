@@ -9409,17 +9409,17 @@
     "modelsEmpty": "Vzdáleně není nastaven pevný seznam modelů. Po uložení Codex použije schopnosti služby."
   },
   "apiKeyFun": {
-    "eyebrow": "Přepojení",
-    "title": "Relay APIKEY.FUN",
-    "description": "Oficiální partnerský relay Cockpit poskytuje stabilní, otevřený a cenově výhodný API přístup k velkým modelům. Podporuje hlavní modely jako Claude, ChatGPT, Grok, Gemini, Zhipu GLM, Kimi a DeepSeek a hodí se pro jednotnou konfiguraci v Codex, Gemini CLI, Claude Code a dalších vývojářských nástrojích. Registrací přes exkluzivní odkaz Cockpit můžete získat trvalou slevu až 5% na dobíjení.",
-    "register": "Exkluzivní odkaz",
+    "eyebrow": "Rozhraní",
+    "title": "Rozhraní",
+    "description": "",
+    "register": "",
     "docs": "Oficiální dokumentace",
-    "viewNow": "Zobrazit",
+    "viewNow": "",
     "queryTitle": "Kvóta klíče",
-    "queryDesc": "Zadejte API Key APIKEY.FUN pro automatickou kontrolu kvóty.",
+    "queryDesc": "Zadejte API Key API pro automatickou kontrolu kvóty.",
     "keyNotSet": "Klíč nezadán",
     "apiKeyLabel": "Klíč API",
-    "apiKeyPlaceholder": "Vložte API Key vytvořený v konzoli APIKEY.FUN",
+    "apiKeyPlaceholder": "Vložte API Key vytvořený v konzoli API",
     "hideKey": "Skrýt",
     "showKey": "Zobrazit",
     "endpointLabel": "Přístupový bod",
@@ -9430,7 +9430,7 @@
     "saving": "Zápis",
     "saveSuccess": "Zapsáno do Codex Provider: {{name}}",
     "toolsTitle": "Zapsat config klienta",
-    "toolsDesc": "Přímo zapisuje lokální konfigurační soubory podle dokumentace APIKEY.FUN a rozložení CC Switch.",
+    "toolsDesc": "Přímo zapisuje lokální konfigurační soubory podle dokumentace API a rozložení CC Switch.",
     "endpoint": {
       "global": "Globální linka",
       "globalDesc": "Oficiální výchozí API Base pro většinu sítí.",
@@ -9544,8 +9544,8 @@
       "addToGeminiCliFailed": "Přidání do Gemini CLI selhalo: {{error}}"
     },
     "prefill": {
-      "codexReady": "Nastavení APIKEY.FUN je vyplněno. Před přidáním do Codexu je zkontrolujte.",
-      "claudeDesktopReady": "Nastavení APIKEY.FUN je vyplněno. Potvrďte přidání do Claude."
+      "codexReady": "Nastavení API je vyplněno. Před přidáním do Codexu je zkontrolujte.",
+      "claudeDesktopReady": "Nastavení API je vyplněno. Potvrďte přidání do Claude."
     },
     "copyKey": "Copy Key​",
     "clearKey": "Clear input​",
@@ -9563,18 +9563,18 @@
       "title": "Použít klíč API",
       "family": "Skupina",
       "platform": "Aktuální systém",
-      "unsupportedGroup": "Cockpit Tools zatím nemá šablonu nastavení klienta pro rozhraní APIKEY.FUN {{family}}. Klienta, který toto rozhraní podporuje, můžete nastavit ručně."
+      "unsupportedGroup": "Cockpit Tools zatím nemá šablonu nastavení klienta pro rozhraní API {{family}}. Klienta, který toto rozhraní podporuje, můžete nastavit ručně."
     },
     "campaign": {
-      "badge": "11.11",
-      "title": "Bonus 11,11 % k dobití",
-      "description": "Pro nové i stávající uživatele.",
-      "period": "Období akce: 1.–11. listopadu 2026 (UTC+8)",
-      "terms": "Podmínky najdete na stránce akce.",
-      "action": "Zobrazit akci",
-      "inactive": "Tato akce právě neprobíhá.",
-      "label": "Časově omezená akce 11.11",
-      "promotionDescription": "Oslavte 11.11 s oficiálním partnerem Cockpit pro zprostředkování API. Noví i stávající uživatelé získají během akce bonus 11,11 % k dobití. K dispozici jsou Claude, ChatGPT, Gemini a další přední modely."
+      "badge": "",
+      "title": "",
+      "description": "",
+      "period": "",
+      "terms": "",
+      "action": "",
+      "inactive": "",
+      "label": "",
+      "promotionDescription": ""
     }
   },
   "grok": {
@@ -9762,7 +9762,7 @@
     "apiKey": {
       "desc": "Uloží Claude CLI API Key jako samostatné přihlašovací údaje. Přepnutí nebo spuštění CLI zapíše env hodnoty poskytovatele do Claude Code settings.json a nezapisuje přihlášení Claude.",
       "nameLabel": "Název účtu",
-      "namePlaceholder": "Volitelné, např. APIKEY.FUN",
+      "namePlaceholder": "Volitelné, např. API",
       "keyLabel": "Klíč API",
       "placeholder": "Vložte API Key poskytovatele",
       "hide": "Skrýt API Key",

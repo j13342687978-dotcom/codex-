@@ -9409,17 +9409,17 @@
     "modelsEmpty": "No hay una lista fija de modelos configurada de forma remota. Tras guardar, Codex usará las capacidades del servicio."
   },
   "apiKeyFun": {
-    "eyebrow": "Intermediario",
-    "title": "Relay APIKEY.FUN",
-    "description": "El relay socio oficial de Cockpit ofrece acceso API estable, abierto y rentable a grandes modelos. Admite modelos principales como Claude, ChatGPT, Grok, Gemini, Zhipu GLM, Kimi y DeepSeek, y es adecuado para una configuración unificada en Codex, Gemini CLI, Claude Code y otras herramientas de desarrollo. Al registrarte mediante el enlace exclusivo de Cockpit, puedes obtener un descuento permanente de hasta el 5% en recargas.",
-    "register": "Enlace exclusivo",
+    "eyebrow": "Interfaz",
+    "title": "Interfaz",
+    "description": "",
+    "register": "",
     "docs": "Docs oficiales",
-    "viewNow": "Ver ahora",
+    "viewNow": "",
     "queryTitle": "Cuota de clave",
-    "queryDesc": "Introduce una API Key de APIKEY.FUN para consultar la cuota automáticamente.",
+    "queryDesc": "Introduce una API Key de API para consultar la cuota automáticamente.",
     "keyNotSet": "Sin clave",
     "apiKeyLabel": "Clave API",
-    "apiKeyPlaceholder": "Pega la API Key creada en la consola de APIKEY.FUN",
+    "apiKeyPlaceholder": "Pega la API Key creada en la consola de API",
     "hideKey": "Ocultar",
     "showKey": "Mostrar",
     "endpointLabel": "Punto de acceso",
@@ -9430,7 +9430,7 @@
     "saving": "Escribiendo",
     "saveSuccess": "Escrito en Codex Provider: {{name}}",
     "toolsTitle": "Escribir config cliente",
-    "toolsDesc": "Escribe archivos locales de configuración según la documentación de APIKEY.FUN y el diseño de CC Switch.",
+    "toolsDesc": "Escribe archivos locales de configuración según la documentación de API y el diseño de CC Switch.",
     "endpoint": {
       "global": "Mundial",
       "globalDesc": "API Base oficial predeterminada para la mayoría de redes.",
@@ -9544,8 +9544,8 @@
       "addToGeminiCliFailed": "Error al añadir a Gemini CLI: {{error}}"
     },
     "prefill": {
-      "codexReady": "La configuración de APIKEY.FUN está rellenada. Revísala antes de añadirla a Codex.",
-      "claudeDesktopReady": "La configuración de APIKEY.FUN está rellenada. Confirma para añadirla a Claude."
+      "codexReady": "La configuración de API está rellenada. Revísala antes de añadirla a Codex.",
+      "claudeDesktopReady": "La configuración de API está rellenada. Confirma para añadirla a Claude."
     },
     "copyKey": "Copy Key​",
     "clearKey": "Clear input​",
@@ -9563,18 +9563,18 @@
       "title": "Usar clave de API",
       "family": "Grupo",
       "platform": "Sistema actual",
-      "unsupportedGroup": "Cockpit Tools aún no tiene una plantilla de configuración para la interfaz {{family}} de APIKEY.FUN. Puedes configurarla manualmente en un cliente compatible."
+      "unsupportedGroup": "Cockpit Tools aún no tiene una plantilla de configuración para la interfaz {{family}} de API. Puedes configurarla manualmente en un cliente compatible."
     },
     "campaign": {
-      "badge": "11.11",
-      "title": "11,11 % extra en recargas",
-      "description": "Para usuarios nuevos y actuales.",
-      "period": "Promoción: del 1 al 11 de noviembre de 2026 (UTC+8)",
-      "terms": "Consulta las condiciones en la página de la promoción.",
-      "action": "Ver oferta",
-      "inactive": "Esta promoción no está activa actualmente.",
-      "label": "Oferta limitada del 11.11",
-      "promotionDescription": "Celebra el 11.11 con el socio oficial de retransmisión API de Cockpit. Los usuarios nuevos y actuales reciben un 11,11 % extra en sus recargas durante la promoción. Accede a Claude, ChatGPT, Gemini y otros modelos destacados."
+      "badge": "",
+      "title": "",
+      "description": "",
+      "period": "",
+      "terms": "",
+      "action": "",
+      "inactive": "",
+      "label": "",
+      "promotionDescription": ""
     }
   },
   "grok": {
@@ -9762,7 +9762,7 @@
     "apiKey": {
       "desc": "Guarda una API Key de Claude CLI como credencial independiente. Al cambiar o iniciar la CLI se escriben valores env del proveedor en Claude Code settings.json, sin escribir el estado de inicio de sesión de Claude.",
       "nameLabel": "Nombre de cuenta",
-      "namePlaceholder": "Opcional, p. ej. APIKEY.FUN",
+      "namePlaceholder": "Opcional, p. ej. API",
       "keyLabel": "Clave API",
       "placeholder": "Pega la API Key del proveedor",
       "hide": "Ocultar API Key",

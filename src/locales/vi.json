@@ -9409,17 +9409,17 @@
     "modelsEmpty": "Chưa có danh sách mô hình cố định từ xa. Sau khi lưu, Codex có thể dùng theo khả năng dịch vụ."
   },
   "apiKeyFun": {
-    "eyebrow": "Trung chuyển",
-    "title": "Relay APIKEY.FUN",
-    "description": "Relay đối tác chính thức của Cockpit cung cấp quyền truy cập API mô hình lớn ổn định, mở và có hiệu quả chi phí cao. Nền tảng hỗ trợ các mô hình phổ biến như Claude, ChatGPT, Grok, Gemini, Zhipu GLM, Kimi và DeepSeek, phù hợp để cấu hình thống nhất trong Codex, Gemini CLI, Claude Code và các công cụ phát triển khác. Đăng ký qua liên kết độc quyền của Cockpit để nhận ưu đãi nạp tiền vĩnh viễn lên tới 5%.",
-    "register": "Liên kết độc quyền",
+    "eyebrow": "Giao diện",
+    "title": "Giao diện",
+    "description": "",
+    "register": "",
     "docs": "Tài liệu chính thức",
-    "viewNow": "Xem ngay",
+    "viewNow": "",
     "queryTitle": "Hạn mức khóa",
-    "queryDesc": "Nhập API Key APIKEY.FUN để tự động kiểm tra hạn mức.",
+    "queryDesc": "Nhập API Key API để tự động kiểm tra hạn mức.",
     "keyNotSet": "Chưa nhập khóa",
     "apiKeyLabel": "Khóa API",
-    "apiKeyPlaceholder": "Dán API Key được tạo trong console APIKEY.FUN",
+    "apiKeyPlaceholder": "Dán API Key được tạo trong console API",
     "hideKey": "Ẩn",
     "showKey": "Hiện",
     "endpointLabel": "Điểm kết nối",
@@ -9430,7 +9430,7 @@
     "saving": "Đang ghi",
     "saveSuccess": "Đã ghi vào Codex Provider: {{name}}",
     "toolsTitle": "Ghi cấu hình client",
-    "toolsDesc": "Ghi trực tiếp các tệp cấu hình cục bộ theo tài liệu APIKEY.FUN và bố cục tệp của CC Switch.",
+    "toolsDesc": "Ghi trực tiếp các tệp cấu hình cục bộ theo tài liệu API và bố cục tệp của CC Switch.",
     "endpoint": {
       "global": "Tuyến toàn cầu",
       "globalDesc": "API Base mặc định chính thức, phù hợp hầu hết môi trường mạng.",
@@ -9544,8 +9544,8 @@
       "addToGeminiCliFailed": "Thêm vào Gemini CLI lỗi: {{error}}"
     },
     "prefill": {
-      "codexReady": "Đã điền cấu hình APIKEY.FUN. Hãy kiểm tra trước khi thêm vào Codex.",
-      "claudeDesktopReady": "Đã điền cấu hình APIKEY.FUN. Hãy xác nhận để thêm vào Claude."
+      "codexReady": "Đã điền cấu hình API. Hãy kiểm tra trước khi thêm vào Codex.",
+      "claudeDesktopReady": "Đã điền cấu hình API. Hãy xác nhận để thêm vào Claude."
     },
     "copyKey": "Copy Key​",
     "clearKey": "Clear input​",
@@ -9563,18 +9563,18 @@
       "title": "Dùng khóa API",
       "family": "Nhóm",
       "platform": "Hệ thống hiện tại",
-      "unsupportedGroup": "Cockpit Tools chưa có mẫu cấu hình ứng dụng khách cho điểm cuối {{family}} của APIKEY.FUN. Bạn có thể cấu hình thủ công trong ứng dụng khách hỗ trợ điểm cuối này."
+      "unsupportedGroup": "Cockpit Tools chưa có mẫu cấu hình ứng dụng khách cho điểm cuối {{family}} của API. Bạn có thể cấu hình thủ công trong ứng dụng khách hỗ trợ điểm cuối này."
     },
     "campaign": {
-      "badge": "11.11",
-      "title": "Nạp tiền nhận thêm 11,11%",
-      "description": "Dành cho cả người dùng mới và hiện tại.",
-      "period": "Thời gian: 1–11 tháng 11 năm 2026 (UTC+8)",
-      "terms": "Xem điều kiện trên trang ưu đãi.",
-      "action": "Xem ưu đãi",
-      "inactive": "Ưu đãi hiện không có hiệu lực.",
-      "label": "Ưu đãi 11.11 có thời hạn",
-      "promotionDescription": "Đón 11.11 cùng đối tác trung chuyển API chính thức của Cockpit. Người dùng mới và hiện tại đều được tặng thêm 11,11% khi nạp tiền trong thời gian ưu đãi. Hỗ trợ Claude, ChatGPT, Gemini và các mô hình hàng đầu khác."
+      "badge": "",
+      "title": "",
+      "description": "",
+      "period": "",
+      "terms": "",
+      "action": "",
+      "inactive": "",
+      "label": "",
+      "promotionDescription": ""
     }
   },
   "grok": {
@@ -9762,7 +9762,7 @@
     "apiKey": {
       "desc": "Lưu Claude CLI API Key như một thông tin xác thực riêng. Khi chuyển hoặc chạy CLI, các giá trị env của nhà cung cấp được ghi vào Claude Code settings.json, không ghi trạng thái đăng nhập Claude.",
       "nameLabel": "Tên tài khoản",
-      "namePlaceholder": "Tùy chọn, ví dụ APIKEY.FUN",
+      "namePlaceholder": "Tùy chọn, ví dụ API",
       "keyLabel": "Khóa API",
       "placeholder": "Dán API Key của nhà cung cấp",
       "hide": "Ẩn API Key",

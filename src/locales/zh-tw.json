@@ -9409,17 +9409,17 @@
     "modelsEmpty": "遠端尚未設定固定模型清單，儲存後可由 Codex 依服務能力使用。"
   },
   "apiKeyFun": {
-    "eyebrow": "中轉站",
-    "title": "APIKEY.FUN 中轉站",
-    "description": "Cockpit 官方合作中轉站，為使用者提供穩定、開放、高性價比的大模型 API 接入服務。支援 Claude、ChatGPT、Grok、Gemini、智譜 GLM、Kimi、DeepSeek 等主流模型，適合在 Codex、Gemini CLI、Claude Code 及其他開發工具中統一設定使用。透過 Cockpit 專屬連結註冊，可享最高儲值永久 95 折優惠。",
-    "register": "專屬註冊連結",
+    "eyebrow": "介面",
+    "title": "介面",
+    "description": "",
+    "register": "",
     "docs": "官方文件",
-    "viewNow": "立即查看",
+    "viewNow": "",
     "queryTitle": "金鑰額度查詢",
-    "queryDesc": "輸入 APIKEY.FUN 的 API Key 後會自動查詢額度。",
+    "queryDesc": "輸入 API 的 API Key 後會自動查詢額度。",
     "keyNotSet": "尚未輸入金鑰",
     "apiKeyLabel": "API 金鑰",
-    "apiKeyPlaceholder": "貼上在 APIKEY.FUN 控制台建立的 API Key",
+    "apiKeyPlaceholder": "貼上在 API 控制台建立的 API Key",
     "hideKey": "隱藏",
     "showKey": "顯示",
     "endpointLabel": "接入端點",
@@ -9430,7 +9430,7 @@
     "saving": "寫入中",
     "saveSuccess": "已寫入 Codex Provider：{{name}}",
     "toolsTitle": "一鍵寫入客戶端",
-    "toolsDesc": "依照 APIKEY.FUN 文件與 CC Switch 的落盤方式，直接寫入本機客戶端設定檔。",
+    "toolsDesc": "依照 API 文件與 CC Switch 的落盤方式，直接寫入本機客戶端設定檔。",
     "endpoint": {
       "global": "全球線路",
       "globalDesc": "官方預設 API Base，適合多數網路環境。",
@@ -9544,8 +9544,8 @@
       "addToGeminiCliFailed": "加入 Gemini CLI 失敗：{{error}}"
     },
     "prefill": {
-      "codexReady": "已填入 APIKEY.FUN 設定，請確認後新增至 Codex。",
-      "claudeDesktopReady": "已帶入 APIKEY.FUN 設定，請確認後加入 Claude。"
+      "codexReady": "已填入 API 設定，請確認後新增至 Codex。",
+      "claudeDesktopReady": "已帶入 API 設定，請確認後加入 Claude。"
     },
     "copyKey": "複製金鑰",
     "clearKey": "清除輸入",
@@ -9563,18 +9563,18 @@
       "title": "使用 API 密鑰",
       "family": "分組",
       "platform": "目前系統",
-      "unsupportedGroup": "Cockpit Tools 目前沒有適用於 APIKEY.FUN {{family}} 介面的用戶端設定範本。可以在支援此介面的用戶端手動設定。"
+      "unsupportedGroup": "Cockpit Tools 目前沒有適用於 API {{family}} 介面的用戶端設定範本。可以在支援此介面的用戶端手動設定。"
     },
     "campaign": {
-      "badge": "雙11",
-      "title": "儲值加贈 11.11%",
-      "description": "新舊用戶皆可參加。",
-      "period": "活動期間：2026年11月1日—11日（UTC+8）",
-      "terms": "活動規則以活動頁面為準。",
-      "action": "查看活動",
-      "inactive": "活動目前未開放。",
-      "label": "雙十一限時活動",
-      "promotionDescription": "Cockpit 官方合作中轉站雙十一優惠，新舊用戶皆可參加。活動期間儲值加贈 11.11%，支援 Claude、ChatGPT、Gemini 等主流模型。"
+      "badge": "",
+      "title": "",
+      "description": "",
+      "period": "",
+      "terms": "",
+      "action": "",
+      "inactive": "",
+      "label": "",
+      "promotionDescription": ""
     }
   },
   "grok": {
@@ -9762,7 +9762,7 @@
     "apiKey": {
       "desc": "將 Claude CLI API Key 儲存為獨立憑證；切換或啟動 CLI 時會寫入 Claude Code settings.json 的 env，不會寫入 Claude 登入狀態。",
       "nameLabel": "帳號名稱",
-      "namePlaceholder": "選填，例如 APIKEY.FUN",
+      "namePlaceholder": "選填，例如 API",
       "keyLabel": "API 金鑰",
       "placeholder": "貼上供應商 API Key",
       "hide": "隱藏 API Key",

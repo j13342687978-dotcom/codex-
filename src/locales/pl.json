@@ -9409,17 +9409,17 @@
     "modelsEmpty": "Zdalnie nie skonfigurowano stałej listy modeli. Po zapisaniu Codex użyje możliwości usługi."
   },
   "apiKeyFun": {
-    "eyebrow": "Pośrednik",
-    "title": "Relay APIKEY.FUN",
-    "description": "Oficjalny partnerski relay Cockpit zapewnia stabilny, otwarty i opłacalny dostęp API do dużych modeli. Obsługuje główne modele, takie jak Claude, ChatGPT, Grok, Gemini, Zhipu GLM, Kimi i DeepSeek, i nadaje się do jednolitej konfiguracji w Codex, Gemini CLI, Claude Code oraz innych narzędziach deweloperskich. Rejestrując się przez ekskluzywny link Cockpit, możesz uzyskać stałą zniżkę do 5% na doładowania.",
-    "register": "Link ekskluzywny",
+    "eyebrow": "Interfejs",
+    "title": "Interfejs",
+    "description": "",
+    "register": "",
     "docs": "Oficjalna dokumentacja",
-    "viewNow": "Zobacz teraz",
+    "viewNow": "",
     "queryTitle": "Limit klucza",
-    "queryDesc": "Wpisz API Key APIKEY.FUN, aby automatycznie sprawdzić limit.",
+    "queryDesc": "Wpisz API Key API, aby automatycznie sprawdzić limit.",
     "keyNotSet": "Brak klucza",
     "apiKeyLabel": "Klucz API",
-    "apiKeyPlaceholder": "Wklej API Key utworzony w konsoli APIKEY.FUN",
+    "apiKeyPlaceholder": "Wklej API Key utworzony w konsoli API",
     "hideKey": "Ukryj",
     "showKey": "Pokaż",
     "endpointLabel": "Punkt dostępu",
@@ -9430,7 +9430,7 @@
     "saving": "Zapisywanie",
     "saveSuccess": "Zapisano w Codex Provider: {{name}}",
     "toolsTitle": "Zapisz config klienta",
-    "toolsDesc": "Zapisuje lokalne pliki konfiguracji zgodnie z dokumentacją APIKEY.FUN i układem CC Switch.",
+    "toolsDesc": "Zapisuje lokalne pliki konfiguracji zgodnie z dokumentacją API i układem CC Switch.",
     "endpoint": {
       "global": "Sieć globalna",
       "globalDesc": "Oficjalny domyślny API Base dla większości sieci.",
@@ -9544,8 +9544,8 @@
       "addToGeminiCliFailed": "Nie dodano do Gemini CLI: {{error}}"
     },
     "prefill": {
-      "codexReady": "Uzupełniono ustawienia APIKEY.FUN. Sprawdź je przed dodaniem do Codex.",
-      "claudeDesktopReady": "Ustawienia APIKEY.FUN są uzupełnione. Potwierdź dodanie do Claude."
+      "codexReady": "Uzupełniono ustawienia API. Sprawdź je przed dodaniem do Codex.",
+      "claudeDesktopReady": "Ustawienia API są uzupełnione. Potwierdź dodanie do Claude."
     },
     "copyKey": "Copy Key​",
     "clearKey": "Clear input​",
@@ -9563,18 +9563,18 @@
       "title": "Użyj klucza API",
       "family": "Grupa",
       "platform": "Bieżący system",
-      "unsupportedGroup": "Cockpit Tools nie ma jeszcze szablonu konfiguracji klienta dla interfejsu {{family}} usługi APIKEY.FUN. Możesz skonfigurować go ręcznie w zgodnym kliencie."
+      "unsupportedGroup": "Cockpit Tools nie ma jeszcze szablonu konfiguracji klienta dla interfejsu {{family}} usługi API. Możesz skonfigurować go ręcznie w zgodnym kliencie."
     },
     "campaign": {
-      "badge": "11.11",
-      "title": "11,11% bonusu do doładowań",
-      "description": "Dla nowych i obecnych użytkowników.",
-      "period": "Termin: 1–11 listopada 2026 r. (UTC+8)",
-      "terms": "Warunki znajdziesz na stronie promocji.",
-      "action": "Zobacz ofertę",
-      "inactive": "Ta promocja nie jest obecnie aktywna.",
-      "label": "Oferta 11.11 · ograniczony czas",
-      "promotionDescription": "Świętuj 11.11 z oficjalnym partnerem Cockpit świadczącym usługi pośrednictwa API. Nowi i obecni użytkownicy otrzymują 11,11% bonusu do doładowań w czasie promocji. Korzystaj z Claude, ChatGPT, Gemini i innych czołowych modeli."
+      "badge": "",
+      "title": "",
+      "description": "",
+      "period": "",
+      "terms": "",
+      "action": "",
+      "inactive": "",
+      "label": "",
+      "promotionDescription": ""
     }
   },
   "grok": {
@@ -9762,7 +9762,7 @@
     "apiKey": {
       "desc": "Zapisuje API Key Claude CLI jako osobne poświadczenie. Przy przełączaniu lub uruchamianiu CLI zapisuje wartości env dostawcy w Claude Code settings.json, bez zapisu stanu logowania Claude.",
       "nameLabel": "Nazwa konta",
-      "namePlaceholder": "Opcjonalnie, np. APIKEY.FUN",
+      "namePlaceholder": "Opcjonalnie, np. API",
       "keyLabel": "Klucz API",
       "placeholder": "Wklej API Key dostawcy",
       "hide": "Ukryj API Key",
