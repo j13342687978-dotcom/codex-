@@ -930,7 +930,7 @@
       "desc": "Bu alan tüm sayfalarda sağ üstte sabitlenir ve kampanya ya da marka reklamları için uygundur.",
       "action": "Ayrıntıları görüntüle"
     },
-    "appName": "Cockpit Tools​",
+    "appName": "不成熟的工具",
     "collapse": "Daralt",
     "confirmDelete": "Silmeyi Onayla",
     "confirmDeleteTag": "Etiket Silmeyi Onayla",
@@ -2019,7 +2019,7 @@
       "proxyUrlRequired": "Genel proxy etkin olduğunda proxy URL boş olamaz."
     },
     "about": {
-      "appName": "Cockpit Tools​",
+      "appName": "不成熟的工具",
       "slogan": "Profesyonel Hesap Yönetimi Çözümü",
       "author": "Yazar",
       "wechat": "WeChat​",
@@ -2047,7 +2047,8 @@
       "releaseHistorySectionChanged": "Değiştirildi",
       "releaseHistorySectionFixed": "Sabit",
       "releaseHistorySectionRemoved": "Kaldırıldı",
-      "downloadThisVersion": "İndirmek"
+      "downloadThisVersion": "İndirmek",
+      "attribution": "开源署名"
     },
     "saveSettings": "Ayarları Kaydet",
     "transfer": {

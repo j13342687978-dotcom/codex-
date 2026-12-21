@@ -930,7 +930,7 @@
       "desc": "このエリアは全ページの右上に固定表示され、キャンペーン情報やブランド広告の掲載に適しています。",
       "action": "詳細を見る"
     },
-    "appName": "Cockpit Tools​",
+    "appName": "不成熟的工具",
     "collapse": "折りたたむ",
     "confirmDelete": "削除を確認",
     "confirmDeleteTag": "タグ削除の確認",
@@ -2019,7 +2019,7 @@
       "proxyUrlRequired": "グローバルプロキシを有効にする場合、プロキシ URL は必須です。"
     },
     "about": {
-      "appName": "Cockpit Tools​",
+      "appName": "不成熟的工具",
       "slogan": "プロフェッショナルなアカウント管理ソリューション",
       "author": "著者",
       "wechat": "WeChat 公衆号",
@@ -2047,7 +2047,8 @@
       "releaseHistorySectionChanged": "変更されました",
       "releaseHistorySectionFixed": "修理済み",
       "releaseHistorySectionRemoved": "削除されました",
-      "downloadThisVersion": "ダウンロード"
+      "downloadThisVersion": "ダウンロード",
+      "attribution": "开源署名"
     },
     "saveSettings": "設定を保存",
     "transfer": {

@@ -930,7 +930,7 @@
       "desc": "Khu vực này được cố định ở góc trên bên phải trên mọi trang, phù hợp cho chiến dịch hoặc quảng cáo thương hiệu.",
       "action": "Xem chi tiết"
     },
-    "appName": "Cockpit Tools​",
+    "appName": "不成熟的工具",
     "collapse": "Thu gọn",
     "confirmDelete": "Xác nhận xóa",
     "confirmDeleteTag": "Xác nhận xóa thẻ",
@@ -2019,7 +2019,7 @@
       "proxyUrlRequired": "Không được để trống URL proxy khi bật proxy toàn cục."
     },
     "about": {
-      "appName": "Cockpit Tools​",
+      "appName": "不成熟的工具",
       "slogan": "Giải pháp quản lý tài khoản chuyên nghiệp",
       "author": "Tác giả chính",
       "wechat": "Tài khoản WeChat chính thức",
@@ -2047,7 +2047,8 @@
       "releaseHistorySectionChanged": "Đã thay đổi",
       "releaseHistorySectionFixed": "Đã sửa",
       "releaseHistorySectionRemoved": "LOẠI BỎ",
-      "downloadThisVersion": "Tải xuống"
+      "downloadThisVersion": "Tải xuống",
+      "attribution": "开源署名"
     },
     "saveSettings": "Lưu cài đặt",
     "transfer": {

@@ -930,7 +930,7 @@
       "desc": "Cette zone est fixée en haut à droite sur toutes les pages pour les campagnes ou publicités de marque.",
       "action": "Voir les détails"
     },
-    "appName": "Cockpit Tools​",
+    "appName": "不成熟的工具",
     "collapse": "Réduire",
     "confirmDelete": "Confirmer la suppression",
     "confirmDeleteTag": "Confirmer la suppression du tag",
@@ -2019,7 +2019,7 @@
       "proxyUrlRequired": "L'URL du proxy ne peut pas être vide lorsque le proxy global est activé."
     },
     "about": {
-      "appName": "Cockpit Tools​",
+      "appName": "不成熟的工具",
       "slogan": "Solution professionnelle de gestion de comptes",
       "author": "Auteur",
       "wechat": "WeChat​",
@@ -2047,7 +2047,8 @@
       "releaseHistorySectionChanged": "Modifié",
       "releaseHistorySectionFixed": "Fixé",
       "releaseHistorySectionRemoved": "Supprimé",
-      "downloadThisVersion": "Télécharger"
+      "downloadThisVersion": "Télécharger",
+      "attribution": "开源署名"
     },
     "saveSettings": "Enregistrer les paramètres",
     "transfer": {

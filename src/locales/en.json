@@ -930,7 +930,7 @@
         "launchFailed": "Could not open the browser. Try again."
       }
     },
-    "appName": "Cockpit Tools",
+    "appName": "不成熟的工具",
     "collapse": "Collapse",
     "confirmDelete": "Confirm Delete",
     "confirmDeleteTag": "Confirm Tag Deletion",
@@ -2489,7 +2489,7 @@
       "proxyUrlRequired": "Proxy URL cannot be empty when global proxy is enabled."
     },
     "about": {
-      "appName": "Cockpit Tools",
+      "appName": "不成熟的工具",
       "slogan": "Professional Account Solution",
       "author": "Author",
       "wechat": "WeChat",
@@ -2517,7 +2517,8 @@
       "releaseHistorySectionChanged": "Changed",
       "releaseHistorySectionFixed": "Fixed",
       "releaseHistorySectionRemoved": "Removed",
-      "downloadThisVersion": "Download"
+      "downloadThisVersion": "Download",
+      "attribution": "开源署名"
     },
     "saveSettings": "Save Settings",
     "keysVault": {

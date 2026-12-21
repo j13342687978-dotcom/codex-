@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Cockpit Tools",
+  "productName": "不成熟的工具",
   "version": "1.6.3",
   "identifier": "com.jlcodes.cockpit-tools",
   "build": {
@@ -14,7 +14,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "Cockpit Tools",
+        "title": "不成熟的工具",
         "width": 1280,
         "height": 800,
         "minWidth": 900,
@@ -27,7 +27,7 @@
       },
       {
         "label": "floating-card",
-        "title": "Cockpit Tools",
+        "title": "不成熟的工具",
         "create": false,
         "width": 250,
         "height": 290,
@@ -102,7 +102,7 @@
       "../resources/licenses/Primer-Octicons.txt": "licenses/Primer-Octicons.txt"
     },
     "macOS": {
-      "bundleName": "Cockpit Tools",
+      "bundleName": "不成熟的工具",
       "hardenedRuntime": true,
       "infoPlist": "Info.plist"
     }

@@ -1,4 +1,4 @@
-# Codex Tools
+# 不成熟的工具
 
 [English](README.en.md)  · Portuguese (BR) · [한국어](README.ko.md) · [简体中文](README.md)
 
@@ -340,9 +340,11 @@ Agradecemos ao autor do projeto por suas contribuições de código aberto! Se e
 
 ---
 
-## Licença
+## Licença e Atribuição
 
-Este projeto está licenciado sob a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Este projeto é uma versão modificada do [Cockpit Tools](https://github.com/jlcodes99/cockpit-tools) (por jlcodes99), com renomeação, substituição de ícones e remoção de conteúdo promocional; sem outras alterações funcionais.
+
+Tanto o projeto original quanto esta obra derivada estão licenciados sob [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - Permitido: uso pessoal para fins de aprendizagem, pesquisa e uso/modificação não comercial (com atribuição e compartilhamento pela mesma licença).
 - Não permitido: qualquer uso comercial sem autorização (incluindo operações comerciais internas, serviços pagos externos, integração com produtos pagos ou revenda/redistribuição com fins lucrativos).

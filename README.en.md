@@ -1,4 +1,4 @@
-# Codex Tools
+# 不成熟的工具
 
 English · [Portuguese (BR)](README.pt-br.md) · [한국어](README.ko.md) · [简体中文](README.md)
 
@@ -485,9 +485,11 @@ Select **Export skill** to save `SKILL.md`, or run `cockpit-cli skill` to get th
 Thanks to the authors of these projects for their open-source contributions! If these projects have helped you, please give them a ⭐ Star to show your support!
 ---
 
-## License
+## License and Attribution
 
-This project is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+This project is a modified version of [Cockpit Tools](https://github.com/jlcodes99/cockpit-tools) (by jlcodes99), with renaming, icon replacement and removal of promotional content; no other functional changes.
+
+Both the original project and this derivative work are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - Allowed: personal learning, research, and non-commercial use/modification (with attribution and share-alike obligations).
 - Not allowed: any commercial use without authorization (including internal commercial operations, external paid services, paid product integration, or resale/redistribution for profit).

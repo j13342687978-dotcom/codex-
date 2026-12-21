@@ -930,7 +930,7 @@
       "desc": "此區域會固定顯示於所有頁面的右上角，適合投放活動資訊或品牌廣告。",
       "action": "查看詳情"
     },
-    "appName": "Cockpit Tools",
+    "appName": "不成熟的工具",
     "collapse": "收合",
     "confirmDelete": "確認刪除",
     "confirmDeleteTag": "確認刪除標籤",
@@ -2019,7 +2019,7 @@
       "proxyUrlRequired": "啟用全域代理時，代理位址不可為空。"
     },
     "about": {
-      "appName": "Cockpit Tools",
+      "appName": "不成熟的工具",
       "slogan": "專業帳號管理解決方案",
       "author": "主作者",
       "wechat": "微信公眾號",
@@ -2047,7 +2047,8 @@
       "releaseHistorySectionChanged": "變更",
       "releaseHistorySectionFixed": "修復",
       "releaseHistorySectionRemoved": "移除",
-      "downloadThisVersion": "下載此版本"
+      "downloadThisVersion": "下載此版本",
+      "attribution": "开源署名"
     },
     "saveSettings": "儲存設定",
     "transfer": {

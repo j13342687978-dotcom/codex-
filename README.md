@@ -1,4 +1,4 @@
-# Codex 工具
+# 不成熟的工具
 
 [English](README.en.md) · [Portuguese (BR)](README.pt-br.md) · [한국어](README.ko.md) · 简体中文
 
@@ -482,13 +482,15 @@ codex mcp add cockpit-tools -- "/绝对路径/cockpit-cli" mcp
 
 ---
 
-## 许可证
+## 许可证与署名
 
-本项目默认采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 许可协议（署名-非商业性使用-相同方式共享）。
+本项目基于 [Cockpit Tools](https://github.com/jlcodes99/cockpit-tools)（作者 jlcodes99）修改而来，包含改名、图标替换与推广内容清理，无其他功能改动。
+
+原项目及本衍生作品均采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 许可协议（署名-非商业性使用-相同方式共享）。
 
 - 允许：个人学习、研究、非商业场景下的使用与修改（需保留署名并遵循同协议分享要求）。
 - 不允许：任何未获授权的商业使用（含企业内部商业目的、对外商业服务、付费产品集成、二次分发售卖等）。
-- 商业授权：如需商业使用，请联系作者获取单独书面商业授权与报价。
+- 商业授权：如需商业使用，请联系原作者（jlcodes99）获取单独书面商业授权与报价。
 
 ---
 

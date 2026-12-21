@@ -930,7 +930,7 @@
       "desc": "Эта область фиксируется в правом верхнем углу на всех страницах и подходит для кампаний или брендовой рекламы.",
       "action": "Подробнее"
     },
-    "appName": "Cockpit Tools​",
+    "appName": "不成熟的工具",
     "collapse": "Свернуть",
     "confirmDelete": "Подтвердить удаление",
     "confirmDeleteTag": "Подтвердить удаление тега",
@@ -2019,7 +2019,7 @@
       "proxyUrlRequired": "URL прокси не может быть пустым, когда глобальный прокси включён."
     },
     "about": {
-      "appName": "Cockpit Tools​",
+      "appName": "不成熟的工具",
       "slogan": "Профессиональное решение для управления аккаунтами",
       "author": "Автор",
       "wechat": "Вичат",
@@ -2047,7 +2047,8 @@
       "releaseHistorySectionChanged": "Измененный",
       "releaseHistorySectionFixed": "Зафиксированный",
       "releaseHistorySectionRemoved": "Удаленный",
-      "downloadThisVersion": "Скачать"
+      "downloadThisVersion": "Скачать",
+      "attribution": "开源署名"
     },
     "saveSettings": "Сохранить настройки",
     "transfer": {

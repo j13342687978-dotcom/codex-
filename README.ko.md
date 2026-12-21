@@ -1,4 +1,4 @@
-# Codex 도구
+# 不成熟的工具
 
 [English](README.en.md) · [Portuguese (BR)](README.pt-br.md) · [简体中文](README.md) · 한국어
 
@@ -388,9 +388,11 @@ npm run tauri build
 
 ---
 
-## 라이선스
+## 라이선스 및 출처
 
-이 프로젝트는 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko) 라이선스를 따릅니다.
+이 프로젝트는 [Cockpit Tools](https://github.com/jlcodes99/cockpit-tools)(저자 jlcodes99)를 수정한 파생물입니다. 이름 변경, 아이콘 교체 및 홍보 콘텐츠 제거가 포함되며, 그 외 기능 변경은 없습니다.
+
+원 프로젝트와 본 파생물 모두 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko) 라이선스를 따릅니다.
 
 - 허용: 개인 학습·연구 및 비영리 목적의 사용과 수정 (출처 표기 및 동일 방식 공유 의무 포함).
 - 불허: 서면 허가를 받지 않은 일체의 상업적 사용 (기업 내부 상업 목적, 유료 외부 서비스, 유료 제품 통합, 전매·유상 재배포 포함).

@@ -930,7 +930,7 @@
       "desc": "이 영역은 모든 페이지의 우측 상단에 고정되어 캠페인 또는 브랜드 광고 노출에 적합합니다.",
       "action": "자세히 보기"
     },
-    "appName": "Cockpit Tools​",
+    "appName": "不成熟的工具",
     "collapse": "접기",
     "confirmDelete": "삭제 확인",
     "confirmDeleteTag": "태그 삭제 확인",
@@ -2019,7 +2019,7 @@
       "proxyUrlRequired": "전역 프록시를 켠 경우 프록시 URL은 비워둘 수 없습니다."
     },
     "about": {
-      "appName": "Cockpit Tools​",
+      "appName": "不成熟的工具",
       "slogan": "전문적인 계정 관리 솔루션",
       "author": "제작자",
       "wechat": "WeChat 플러스",
@@ -2047,7 +2047,8 @@
       "releaseHistorySectionChanged": "변경됨",
       "releaseHistorySectionFixed": "결정된",
       "releaseHistorySectionRemoved": "제거됨",
-      "downloadThisVersion": "다운로드"
+      "downloadThisVersion": "다운로드",
+      "attribution": "开源署名"
     },
     "saveSettings": "설정 저장",
     "transfer": {

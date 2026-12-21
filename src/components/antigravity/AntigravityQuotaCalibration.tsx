@@ -267,7 +267,7 @@ export function AntigravityQuotaCalibration() {
           <p>
             {t(
               'antigravityTokenUsage.calibration.empty.desc',
-              'Refresh your Antigravity accounts in Cockpit Tools while using the IDE so quota drops can be correlated against local token consumption.',
+              'Refresh your Antigravity accounts in 不成熟的工具 while using the IDE so quota drops can be correlated against local token consumption.',
             )}
           </p>
         </div>

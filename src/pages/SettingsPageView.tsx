@@ -9,7 +9,8 @@ import { SettingsDesktopCliSection } from '../components/SettingsDesktopCliSecti
 import { AntigravityMenuBarQuotaSelect } from '../components/AntigravityMenuBarQuotaSelect';
 import { SingleSelectDropdown } from '../components/SingleSelectDropdown';
 import './settings/Settings.css';
-import { Github, User, Rocket, Save, AlertCircle, RefreshCw, MessageSquare, FileText, Download, X } from 'lucide-react';
+import appLogo from '../assets/icons/app-logo.png';
+import { User, Save, AlertCircle, RefreshCw, FileText, Download, X } from 'lucide-react';
 import type { MenuBarQuotaPlatform, useSettingsPageController } from "./SettingsPage";
 import { SettingsGeneralPanel } from "./SettingsGeneralPanel";
 
@@ -388,7 +389,7 @@ export function SettingsPageView(props: SettingsPageViewProps) {
                 onClick={handleAboutAvatarTap}
                 onMouseDown={(event) => event.preventDefault()}
               >
-                <Rocket size={40} />
+                <img src={appLogo} alt="" className="app-icon-logo-img" />
               </div>
               <div className="app-info">
                 <h2>{t('settings.about.appName')}</h2>
@@ -444,24 +445,11 @@ export function SettingsPageView(props: SettingsPageViewProps) {
             <SettingsDesktopCliSection />
 
             <div className="credits-list">
-              <button className="credit-item" onClick={() => openLink('https://github.com/jlcodes99')}>
+              <div className="credit-item credit-item-attribution">
                 <div className="credit-icon"><User size={24} /></div>
-                <h3>{t('settings.about.author')}</h3>
-                <p>jlcodes99</p>
-              </button>
-              
-              
-              <button className="credit-item" onClick={() => openLink('https://github.com/jlcodes99/cockpit-tools')}>
-                <div className="credit-icon" style={{ color: 'var(--text-primary)' }}><Github size={24} /></div>
-                <h3>{t('settings.about.github')}</h3>
-                <p>cockpit-tools</p>
-              </button>
-
-              <button className="credit-item" onClick={() => openLink('https://github.com/jlcodes99/cockpit-tools/issues')}>
-                <div className="credit-icon" style={{ color: '#3b82f6' }}><MessageSquare size={24} /></div>
-                <h3>{t('settings.about.feedback', '意见反馈')}</h3>
-                <p>{t('settings.about.feedbackDesc', 'Issues')}</p>
-              </button>
+                <h3>{t('settings.about.attribution', '开源署名')}</h3>
+                <p>基于 Cockpit Tools（github.com/jlcodes99/cockpit-tools），CC BY-NC-SA 4.0，非商用</p>
+              </div>
             </div>
           </div>
         )}
