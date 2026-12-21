@@ -1,4 +1,4 @@
-//! Codex/ChatGPT renderer 的 Cockpit Tools 额度显示与语音创建接入。
+//! Codex/ChatGPT renderer 的 不成熟的工具 额度显示与语音创建接入。
 //!
 //! 以下注入共用同一套 loopback CDP 通道：
 //! - API 服务绑定：底栏自适应胶囊中的额度、会话输出速度与缓存命中率；
@@ -2991,7 +2991,7 @@ async fn run_injection_loop(
                         Some(ProfileGatewayConfig {
                             base_url: account.api_base_url?,
                             api_key: account.openai_api_key?,
-                            provider_name: "Cockpit Tools".into(),
+                            provider_name: "不成熟的工具".into(),
                             managed_voice: false,
                         })
                     })

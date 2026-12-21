@@ -224,7 +224,7 @@ async fn listen(listener: TcpListener, login_id: &str) {
         let (status, body) = if result.is_ok() {
             (
                 "200 OK",
-                "Return to Cockpit Tools to complete Gemini sign-in.",
+                "Return to 不成熟的工具 to complete Gemini sign-in.",
             )
         } else {
             (

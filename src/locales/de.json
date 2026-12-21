@@ -74,9 +74,9 @@
     "desktopQuotaCapsule": "Kontingentanzeige",
     "desktopQuotaCapsuleRecommended": "Empfohlen",
     "desktopQuotaCapsuleTooltip": "Aktualisiert das Kontingent in Cockpit automatisch durch Auslesen des Status aus der aktiven Antigravity-App, ohne auf die automatische Aktualisierung von Cockpit angewiesen zu sein. Funktioniert auch, wenn „Automatische Kontingent-Aktualisierung“ deaktiviert ist.",
-    "desktopQuotaCapsuleEnabledTooltip": "Funktioniert nur, wenn Antigravity über Cockpit Tools gestartet wird.",
+    "desktopQuotaCapsuleEnabledTooltip": "Funktioniert nur, wenn Antigravity über 不成熟的工具 gestartet wird.",
     "restoreDesktopDefaults": "Clientstandard wiederherstellen",
-    "desktopSettingsHint": "Layout und lokale Standardberechtigungen gelten beim Start von Antigravity aus Cockpit Tools.",
+    "desktopSettingsHint": "Layout und lokale Standardberechtigungen gelten beim Start von Antigravity aus 不成熟的工具.",
     "showCommonSettings": "Häufige Einstellungen anzeigen",
     "showCommonSettingsHint": "Zeigt Desktop-Sprache, Layout, Berechtigungen und das Kontingent-Widget in der Kontoübersicht an.",
     "hideCommonSettings": "Häufige Einstellungen schließen",
@@ -311,15 +311,15 @@
     "commonSettings": "Häufige Einstellungen",
     "automation": {
       "invalidPlatform": "Unbekannte Kontoplattform. Unterstützte IDs zeigt cockpit-cli account platforms an.",
-      "hostUnavailable": "Starten Sie die Cockpit Tools-Desktop-App mit diesem Datenverzeichnis und versuchen Sie es erneut.",
-      "responseTimeout": "Cockpit Tools hat nicht rechtzeitig geantwortet. Prüfen Sie vor einer erneuten Änderung den aktuellen Status.",
+      "hostUnavailable": "Starten Sie die 不成熟的工具-Desktop-App mit diesem Datenverzeichnis und versuchen Sie es erneut.",
+      "responseTimeout": "不成熟的工具 hat nicht rechtzeitig geantwortet. Prüfen Sie vor einer erneuten Änderung den aktuellen Status.",
       "versionMismatch": "CLI und Desktop-App verwenden unterschiedliche Versionen der Kontoautomatisierung. Aktualisieren Sie beide gemeinsam.",
-      "hostFeatureUnavailable": "Aktualisiere die Desktop-App Cockpit Tools, um diese Funktion zu nutzen.",
+      "hostFeatureUnavailable": "Aktualisiere die Desktop-App 不成熟的工具, um diese Funktion zu nutzen.",
       "unauthorized": "Die lokale Anfrage zur Kontoautomatisierung konnte nicht authentifiziert werden.",
       "invalidAccountId": "Geben Sie eine Konto-ID der gewählten Plattform oder aus der Mitgliederliste des API-Dienstes an.",
       "accountNotFound": "Das Konto wurde auf der gewählten Plattform nicht gefunden.",
-      "operationFailed": "Cockpit Tools konnte den Vorgang nicht abschließen. Details stehen im Anwendungsprotokoll.",
-      "appPathMissing": "Legen Sie den Clientpfad in Cockpit Tools fest und wiederholen Sie den Kontowechsel.",
+      "operationFailed": "不成熟的工具 konnte den Vorgang nicht abschließen. Details stehen im Anwendungsprotokoll.",
+      "appPathMissing": "Legen Sie den Clientpfad in 不成熟的工具 fest und wiederholen Sie den Kontowechsel.",
       "appPathMissingAfterSwitch": "Das Konto wurde gewechselt. Legen Sie vor dem Start den Clientpfad fest.",
       "switchBusy": "Für diesen Client läuft bereits ein Kontowechsel. Versuchen Sie es nach dessen Abschluss erneut.",
       "quotaUnsupported": "Für diesen Kontotyp kann der Befehl das Kontingent nicht live abrufen. Rufen Sie den letzten gespeicherten Stand ohne --refresh ab.",
@@ -351,7 +351,7 @@
     "apiBudget": {
       "sharedPool": "Geteiltes Kontingent",
       "keyScope": "Dieser Key",
-      "upgradeRequired": "Aktualisieren Sie Cockpit Tools auf dem Gateway-Rechner, um Statistiken und Anfragen anzuzeigen.",
+      "upgradeRequired": "Aktualisieren Sie 不成熟的工具 auf dem Gateway-Rechner, um Statistiken und Anfragen anzuzeigen.",
       "gatewayName": "Cockpit-Gateway",
       "accountingNote": "Erfasste Kosten bleiben bei Preisneuberechnungen unverändert; Schätzwerte können abweichen. Budgets werden nach UTC zurückgesetzt.",
       "preparing": "Historische Statistiken werden im Hintergrund vorbereitet. Bitte später erneut versuchen.",
@@ -441,7 +441,7 @@
       "waiting": "Warte auf Chat-Nutzungsdaten",
       "refreshFailed": "Kontingent konnte nicht aktualisiert werden. Vorherige Ergebnisse bleiben erhalten. Erneut versuchen.",
       "refreshPartial": "Einige Kontokontingente konnten nicht aktualisiert werden. Verfügbare Ergebnisse bleiben erhalten.",
-      "hostUnavailable": "Cockpit Tools ist nicht verbunden. Die Aktualisierung pausiert.",
+      "hostUnavailable": "不成熟的工具 ist nicht verbunden. Die Aktualisierung pausiert.",
       "refreshing": "Wird aktualisiert…",
       "recent": "Letzte Einträge",
       "recentAccount": "Zuletzt verwendetes Konto",
@@ -1050,7 +1050,7 @@
     "flowNoticePermission": "Lokaler Zugriff & Verschlüsselung: macOS liest/schreibt account_config und Schlüsselbund-Daten; Windows sichert und tauscht %APPDATA%\\Gemini-Sitzungsprofile atomar und entschlüsselt Auth-Cookies nach der Anmeldung per DPAPI zur Kontoidentifikation.",
     "flowNoticeNetwork": "Netzwerkumfang: OAuth-Anmeldung, Kontoidentifikation und Nutzungsabfragen verbinden sich ausschließlich direkt mit offiziellen Google-/Gemini-Endpunkten; keine Weitergabe an Dritte.",
     "sessionLoginRequired": "Auf isoliertes Sitzungsprofil gewechselt und Gemini geöffnet. Bitte einmalig anmelden; künftige Wechsel erfolgen automatisch.",
-    "windowsLoginDesc": "Klicken Sie unten, um die Gemini-Anmeldung zu öffnen. Nach einmaliger Google-Anmeldung speichert Cockpit Tools das lokale Sitzungsprofil für künftige Direktwechsel.",
+    "windowsLoginDesc": "Klicken Sie unten, um die Gemini-Anmeldung zu öffnen. Nach einmaliger Google-Anmeldung speichert 不成熟的工具 das lokale Sitzungsprofil für künftige Direktwechsel.",
     "windowsLoginStart": "In Gemini anmelden",
     "windowsLoginWaiting": "Warte auf Anmeldung im Gemini-Fenster...",
     "windowsLoginHint": "Nach dem Laden der Gemini-Startseite wird die Sitzung automatisch gespeichert. Fenster bitte geöffnet lassen.",
@@ -1116,12 +1116,12 @@
   },
   "sponsors": {
     "pageTitle": "Sponsoren",
-    "pageDesc": "Vielen Dank an diese Sponsoren für die Unterstützung von Cockpit Tools.",
+    "pageDesc": "Vielen Dank an diese Sponsoren für die Unterstützung von 不成熟的工具.",
     "loading": "Sponsoren werden geladen...",
     "emptyTitle": "Noch keine Sponsoren",
     "emptyDesc": "Das Remote-Sponsorenmodul ist derzeit deaktiviert.",
     "listAriaLabel": "Sponsorenliste",
-    "defaultDescription": "Danke für die Unterstützung von Cockpit Tools.",
+    "defaultDescription": "Danke für die Unterstützung von 不成熟的工具.",
     "openSponsor": "Öffnen"
   },
   "platformLayout": {
@@ -1375,12 +1375,12 @@
         "summary": "Präfixfreie Modelle nutzen das aktuelle Abonnement; Modelle mit Präfix wie cpa/gpt-5.6-sol werden an eine Drittanbieter-API weitergeleitet. Beide hängen vom lokalen Routing-Dienst ab.",
         "rowSummary": "Präfixfreie Modelle nutzen das aktuelle Abonnement; Modelle mit Präfix wie cpa/gpt-5.6-sol werden an eine Drittanbieter-API weitergeleitet. Beide hängen vom lokalen Routing-Dienst ab.",
         "confirmEnableTitle": "Drittanbieter-API-Routing aktivieren?",
-        "confirmEnableMessage": "Codex-Modellanfragen werden über den lokalen Cockpit Tools-Dienst weitergeleitet. Wenn der Dienst nicht läuft, sind möglicherweise sowohl Abonnement- als auch Drittanbietermodelle nicht verfügbar.\n\nRouting aktivieren?",
+        "confirmEnableMessage": "Codex-Modellanfragen werden über den lokalen 不成熟的工具-Dienst weitergeleitet. Wenn der Dienst nicht läuft, sind möglicherweise sowohl Abonnement- als auch Drittanbietermodelle nicht verfügbar.\n\nRouting aktivieren?",
         "confirmEnableAction": "Aktivieren",
         "confirmDisableTitle": "Drittanbieter-API-Routing deaktivieren?",
         "confirmDisableMessage": "Sobald diese Änderung wirksam wird, wird das lokale Gateway gestoppt, der offizielle Direktzugriff wiederhergestellt und Drittanbietermodelle sind nicht mehr verfügbar.\n\nRouting deaktivieren?",
         "confirmDisableAction": "Deaktivieren",
-        "modalTip": "Abonnement- und Drittanbietermodelle laufen beide über den lokalen Routing-Dienst. Lassen Sie Cockpit Tools im Hintergrund laufen. Der Dienst stellt sich automatisch wieder her und fällt bei wiederholten Fehlern auf die offizielle Konfiguration zurück.",
+        "modalTip": "Abonnement- und Drittanbietermodelle laufen beide über den lokalen Routing-Dienst. Lassen Sie 不成熟的工具 im Hintergrund laufen. Der Dienst stellt sich automatisch wieder her und fällt bei wiederholten Fehlern auf die offizielle Konfiguration zurück.",
         "modelRequired": "Jede aktivierte API-Route muss mindestens ein Modell enthalten.",
         "runningSaveTitle": "Wann soll das Routing wirksam werden?",
         "runningSaveMessage": "Diese Codex-Instanz wird ausgeführt. Das Ersetzen des lokalen Dienstes unterbricht die aktuelle Unterhaltung.\n\nWählen Sie „Speichern und Codex neu starten“, um die Änderungen jetzt anzuwenden, oder „Speichern für später“, um die aktuelle Sitzung unverändert beizubehalten.",
@@ -1542,7 +1542,7 @@
       "available": "Freier Speicherplatz {{size}}",
       "updated": "Geprüft am {{date}}",
       "partial": "Die Prüfung ist unvollständig. Angezeigt werden die bisher gemessenen Größen.",
-      "host": "Cockpit Tools-Daten",
+      "host": "不成熟的工具-Daten",
       "worktrees": "Arbeitsbäume",
       "sessions": "Sitzungen",
       "runtimes": "Laufzeitumgebungen",
@@ -1584,7 +1584,7 @@
       "platform": "Plattform"
     },
     "title": "App-Einstellungen",
-    "subtitle": "Passen Sie Ihre Cockpit Tools Erfahrung an.",
+    "subtitle": "Passen Sie Ihre 不成熟的工具 Erfahrung an.",
     "tabs": {
       "general": "Allgemein",
       "network": "Netzwerk",
@@ -1664,8 +1664,8 @@
       "floatingCardShowNowAction": "Schwebende Karte anzeigen",
       "dataDir": "Datenverzeichnis",
       "dataDirDesc": "Speicherort für Konten und Konfigurationsdateien.",
-      "dataDirPending": "Nach dem Neustart liest Cockpit Tools die Daten aus {{path}}.",
-      "dataDirPendingDefault": "Nach dem Neustart verwendet Cockpit Tools das Standardverzeichnis.",
+      "dataDirPending": "Nach dem Neustart liest 不成熟的工具 die Daten aus {{path}}.",
+      "dataDirPendingDefault": "Nach dem Neustart verwendet 不成熟的工具 das Standardverzeichnis.",
       "dataDirEnvironment": "Der aktuelle Start verwendet das durch COCKPIT_TOOLS_DATA_DIR angegebene Verzeichnis.",
       "topRightAdVisible": "Top-Promo anzeigen",
       "topRightAdVisibleDesc": "Blendet den oberen Promo-Bereich in der App aus. Die Sponsorenseite bleibt unverändert.",
@@ -1686,7 +1686,7 @@
       "codexSyncWsl": "Codex mit WSL synchronisieren",
       "codexSyncWslDesc": "Nach dem Wechsel des Standard-Codex-Kontos werden auth.json und config.toml auch in das Codex-Verzeichnis in WSL geschrieben.",
       "codexAppUiInjection": "Kontingent in der Codex-Leiste",
-      "codexAppUiInjectionDesc": "Bei Codex-Instanzen mit API Service zeigt die Eingabeleiste das Kontingent des gewählten Modells (GPT für 5 Stunden und eine Woche, DeepSeek-Guthaben oder Grok-Kontingent) sowie Ausgaberate und Cache-Trefferrate des aktuellen Chats. Der Dialog enthält Kontingente, Chat-Messwerte und Dienststatistiken. Anfragen lassen sich für den aktuellen Chat oder den gesamten Dienst anzeigen, nachladen und aktualisieren. Fehlt eine eindeutige Chat-Zuordnung oder eine gültige Zeitmessung, zeigen die betroffenen Werte —. Cockpit Tools muss im Hintergrund laufen; Kontingent-Updates benötigen eine Netzwerkverbindung. WorkBuddy zeigt das Restguthaben des verknüpften Kontos an. Antigravity zeigt das Kontingent des gewählten Modells und die verfügbaren KI-Credits an. Ein Klick öffnet die Details mit einer Aktualisierungsoption. Mit dem lokalen nativen API-Dienst können Sie im Nutzungsdialog das Konto für diesen Chat festlegen oder zur automatischen Auswahl zurückkehren.",
+      "codexAppUiInjectionDesc": "Bei Codex-Instanzen mit API Service zeigt die Eingabeleiste das Kontingent des gewählten Modells (GPT für 5 Stunden und eine Woche, DeepSeek-Guthaben oder Grok-Kontingent) sowie Ausgaberate und Cache-Trefferrate des aktuellen Chats. Der Dialog enthält Kontingente, Chat-Messwerte und Dienststatistiken. Anfragen lassen sich für den aktuellen Chat oder den gesamten Dienst anzeigen, nachladen und aktualisieren. Fehlt eine eindeutige Chat-Zuordnung oder eine gültige Zeitmessung, zeigen die betroffenen Werte —. 不成熟的工具 muss im Hintergrund laufen; Kontingent-Updates benötigen eine Netzwerkverbindung. WorkBuddy zeigt das Restguthaben des verknüpften Kontos an. Antigravity zeigt das Kontingent des gewählten Modells und die verfügbaren KI-Credits an. Ein Klick öffnet die Details mit einer Aktualisierungsoption. Mit dem lokalen nativen API-Dienst können Sie im Nutzungsdialog das Konto für diesen Chat festlegen oder zur automatischen Auswahl zurückkehren.",
       "codexAppUiInjectionPoolLabel": "Konten",
       "codexAppUiInjectionWeeklyLabel": "Woche",
       "codexAppUiInjectionFiveHourLabel": "5 Std.",
@@ -1807,7 +1807,7 @@
       "sideNavLayoutClassic": "Klassisches Layout",
       "antigravityDualSwitchNoRestart": "Fenster offen lassen",
       "antigravityDualSwitchNoRestartDesc": "Bei gemeinsamer Anmeldung wird der Hintergrunddienst des ausgewählten Clients neu geladen. Separate IDEs nutzen die Erweiterung. Ein Proxywechsel kann einen Neustart erfordern.",
-      "appAutoLaunch": "Cockpit Tools beim Anmelden starten",
+      "appAutoLaunch": "不成熟的工具 beim Anmelden starten",
       "appAutoLaunchDesc": "App nach Anmeldung starten. Bei PowerShell-Fehlern unter Windows bitte deaktivieren.",
       "startupWakeupDisabled": "Deaktiviert",
       "startupWakeupImmediate": "Sofort aufwecken",
@@ -1951,7 +1951,7 @@
         "quotaCompatDesc": "Textnachrichten können im API-Dienst sowie in von Cockpit umgestellten Instanzen mit OAuth-verknüpftem API-Schlüssel gesendet werden. Anbieter- und Bildlimits gelten weiterhin. Dieser Schalter gilt für manuell eingerichtete Kombinationen aus OAuth und externer API.",
         "configFailed": "Einstellungen konnten nicht geladen oder gespeichert werden: {{error}}",
         "nativePredictions": "Native Vorhersagen für den nächsten Schritt (Tab)",
-        "nativePredictionsDesc": "Standardmäßig aktiviert. Vorschläge nutzen den API-Anbieter und das Modell des aktuellen Chats und verursachen zusätzlichen API-Verbrauch. Starte nach einer Änderung die betroffenen Codex-Instanzen neu und lasse Cockpit Tools geöffnet."
+        "nativePredictionsDesc": "Standardmäßig aktiviert. Vorschläge nutzen den API-Anbieter und das Modell des aktuellen Chats und verursachen zusätzlichen API-Verbrauch. Starte nach einer Änderung die betroffenen Codex-Instanzen neu und lasse 不成熟的工具 geöffnet."
       },
       "timeDisplayMode": "Zeitanzeige",
       "timeDisplayModeDesc": "Zeitangabe auf Kontokarten und in Listen. Standard ist der Kontowechsel",
@@ -3178,7 +3178,7 @@
     "stopApiServiceFailedContinue": "Der API-Dienst wurde nicht sauber beendet. Neustart wird fortgesetzt...",
     "skipThisVersion": "Diese Version überspringen",
     "skipFailed": "Dieses Update konnte nicht übersprungen werden: {{error}}",
-    "installFailedTranslocated": "Die App wird von einem schreibgeschützten Ort ausgeführt (macOS App Translocation), daher kann das Update nicht installiert werden. Beenden Sie Cockpit Tools, verschieben Sie die App im Finder in den Ordner „Programme“, öffnen Sie sie erneut und wiederholen Sie dann das Update."
+    "installFailedTranslocated": "Die App wird von einem schreibgeschützten Ort ausgeführt (macOS App Translocation), daher kann das Update nicht installiert werden. Beenden Sie 不成熟的工具, verschieben Sie die App im Finder in den Ordner „Programme“, öffnen Sie sie erneut und wiederholen Sie dann das Update."
   },
   "closeDialog": {
     "minimizeWindow": "Minimieren",
@@ -3721,11 +3721,11 @@
     },
     "exportFormat": {
       "label": "Exportformat",
-      "cockpitTools": "Cockpit Tools​",
+      "cockpitTools": "不成熟的工具​",
       "authJson": "Offizielles auth.json",
       "sub2api": "sub2api-Format",
       "cpa": "cpa-Format",
-      "agentIdentityCpaUnsupported": "Agent-Identity-Konten können nicht im cpa-Format exportiert werden. Verwenden Sie Cockpit Tools oder sub2api.",
+      "agentIdentityCpaUnsupported": "Agent-Identity-Konten können nicht im cpa-Format exportiert werden. Verwenden Sie 不成熟的工具 oder sub2api.",
       "agentIdentityPrivateKeyNotice": "Dieser Export enthält einen privaten Agent-Identity-Schlüssel, mit dem das Konto auf einem anderen Gerät wiederhergestellt werden kann. Schützen Sie ihn wie ein Passwort.",
       "buildFailed": "Der Export kann nicht erstellt werden: Die ausgewählten Konten enthalten einen nicht unterstützten Typ oder unvollständige Anmeldedaten.",
       "downloadAll": "Alle herunterladen",
@@ -3810,8 +3810,8 @@
       "testAuthFailed": "Dienst erreichbar, aber Authentifizierung fehlgeschlagen: {{detail}}. Prüfen Sie API-Dienstschlüssel oder Kontoanmeldung.",
       "testServiceUnavailable": "Dienst erreichbar, aber derzeit nicht verfügbar: {{detail}}. Prüfen Sie, ob der Dienst aktiv ist, die Kontosammlung leer ist oder Konten nutzbar sind.",
       "gatewayErrors": {
-        "authUnavailable": "Derzeit ist kein Konto im Kontenpool einsetzbar. Das Konto kann abkühlen, nicht autorisiert oder durch ein Kontingent begrenzt sein. Prüfen Sie den Kontostatus im API-Service von Cockpit Tools.",
-        "authNotFound": "Im Kontenpool ist kein nutzbares Konto konfiguriert. Fügen Sie im API-Service von Cockpit Tools ein Konto hinzu oder aktivieren Sie eines.",
+        "authUnavailable": "Derzeit ist kein Konto im Kontenpool einsetzbar. Das Konto kann abkühlen, nicht autorisiert oder durch ein Kontingent begrenzt sein. Prüfen Sie den Kontostatus im API-Service von 不成熟的工具.",
+        "authNotFound": "Im Kontenpool ist kein nutzbares Konto konfiguriert. Fügen Sie im API-Service von 不成熟的工具 ein Konto hinzu oder aktivieren Sie eines.",
         "accountConcurrencyExceeded": "Das Limit gleichzeitiger Kontoanfragen ist erreicht. Versuchen Sie es später erneut.",
         "providerRetryAfter": "Der Anbieter verlangt eine Pause. Versuchen Sie es in {{seconds}} Sekunden erneut.",
         "audioInvalidRequest": "Ungültige Audioanfrage: {{detail}}",
@@ -9211,7 +9211,7 @@
       "backToCurrent": "Zurück",
       "switchToThisAccount": "Wechseln",
       "openDetails": "Details öffnen",
-      "openCockpitTools": "Cockpit Tools öffnen"
+      "openCockpitTools": "不成熟的工具 öffnen"
     },
     "empty": {
       "title": "Keine Konten",
@@ -9382,7 +9382,7 @@
   },
   "relay": {
     "pageTitle": "Exklusives Relay",
-    "pageDesc": "Partner-API-Dienst für Cockpit Tools Nutzer, verwendbar mit Codex API-Key-Konten.",
+    "pageDesc": "Partner-API-Dienst für 不成熟的工具 Nutzer, verwendbar mit Codex API-Key-Konten.",
     "loading": "Relay wird geladen...",
     "emptyTitle": "Relay deaktiviert",
     "emptyDesc": "Die Remote-Konfiguration hat das exklusive Relay nicht aktiviert.",
@@ -9564,7 +9564,7 @@
       "title": "API-Schlüssel verwenden",
       "family": "Gruppe",
       "platform": "Aktuelles System",
-      "unsupportedGroup": "Cockpit Tools bietet derzeit keine Client-Konfigurationsvorlage für die {{family}}-Schnittstelle von API. Sie können einen Client, der diese Schnittstelle unterstützt, manuell konfigurieren."
+      "unsupportedGroup": "不成熟的工具 bietet derzeit keine Client-Konfigurationsvorlage für die {{family}}-Schnittstelle von API. Sie können einen Client, der diese Schnittstelle unterstützt, manuell konfigurieren."
     },
     "campaign": {
       "badge": "",
@@ -9974,8 +9974,8 @@
     "desc": "OpenCode Go/Zen API-Keys verwalten und nach Stufe filtern."
   },
   "chatgptPlan": {
-    "callbackReceived": "Die Autorisierungsantwort wurde empfangen. Kehre zu Cockpit Tools zurück, um das Ergebnis zu prüfen.",
-    "callbackFailed": "Die Antwort ist ungültig oder die Autorisierung ist unvollständig. Kehre zu Cockpit Tools zurück und versuche es erneut.",
+    "callbackReceived": "Die Autorisierungsantwort wurde empfangen. Kehre zu 不成熟的工具 zurück, um das Ergebnis zu prüfen.",
+    "callbackFailed": "Die Antwort ist ungültig oder die Autorisierung ist unvollständig. Kehre zu 不成熟的工具 zurück und versuche es erneut.",
     "title": "ChatGPT-Tarif",
     "description": "ChatGPT-Tarif separat autorisieren und für Anfragen des API-Dienstes nutzen.",
     "localStatsHint": "Anfragen und Token zählen nur Aufrufe über diesen API-Dienst. Prüfe die Tarifnutzung in ChatGPT.",
@@ -9984,7 +9984,7 @@
     "manage": "Verwalten",
     "manageTitle": "Tarifzugriff verwalten",
     "connectTitle": "Offizielle OpenAI-Autorisierung",
-    "consent": "Erlaube Cockpit Tools, deinen ChatGPT-Tarif für Modellanfragen zu nutzen. Nutzung und Limits verwaltest du in den ChatGPT-Einstellungen.",
+    "consent": "Erlaube 不成熟的工具, deinen ChatGPT-Tarif für Modellanfragen zu nutzen. Nutzung und Limits verwaltest du in den ChatGPT-Einstellungen.",
     "credentialsHint": "Tarif-Zugangsdaten werden separat auf diesem Gerät gespeichert und vom API-Dienst erneuert. Die bestehende Codex-Anmeldung und der Kontowechsel bleiben unverändert.",
     "waiting": "Warte auf die Autorisierung im Browser…",
     "reopen": "Erneut öffnen",
@@ -10503,7 +10503,7 @@
       },
       "empty": {
         "title": "Noch keine Kontingent-Beobachtungen erfasst",
-        "desc": "Aktualisieren Sie Ihre Antigravity-Konten während der IDE-Nutzung in Cockpit Tools, um Kontingentrückgänge mit dem lokalen Token-Verbrauch abzugleichen."
+        "desc": "Aktualisieren Sie Ihre Antigravity-Konten während der IDE-Nutzung in 不成熟的工具, um Kontingentrückgänge mit dem lokalen Token-Verbrauch abzugleichen."
       },
       "attribution": {
         "attributed": "Token-Ausgaben werden anhand von Desktop-Sitzungszeiträumen je Konto zugeordnet.",
@@ -10602,7 +10602,7 @@
       "statusOn": "Ein",
       "statusOff": "Aus",
       "connection": "Auch bei ausgeschalteter Telemetrie kann das Telefon gekoppelt werden und in Echtzeit mit dem Computer kommunizieren.",
-      "launchScope": "Die Telemetrie-Einstellungen gelten für die aus Cockpit Tools gestartete Standardinstanz.",
+      "launchScope": "Die Telemetrie-Einstellungen gelten für die aus 不成熟的工具 gestartete Standardinstanz.",
       "restartPending": "Gespeichert. Telemetrie-Änderungen werden nach einem Neustart von T3 Code wirksam.",
       "environmentBlocked": "Durch die Umgebungsvariable {{variable}} deaktiviert.",
       "policyBlocked": "Durch die Systemrichtlinie deaktiviert.",
@@ -10788,7 +10788,7 @@
     },
     "planUnlinked": "Nicht verknüpft",
     "usagePending": "Wartet auf Synchronisierung",
-    "syncUnavailable": "Das Tunnelkontingent konnte nicht synchronisiert werden. Starten Sie T3 Code über Cockpit Tools und melden Sie sich bei diesem Konto an.",
+    "syncUnavailable": "Das Tunnelkontingent konnte nicht synchronisiert werden. Starten Sie T3 Code über 不成熟的工具 und melden Sie sich bei diesem Konto an.",
     "pendingSyncIdentity": "T3 Code zum Sync starten",
     "overview": {
       "setDefaultAccount": "Als Standard setzen",

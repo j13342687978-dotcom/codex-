@@ -232,7 +232,7 @@ pub(super) async fn wake(
         request(&mut input, &mut output, 1, "initialize", json!({
             "protocolVersion": 1,
             "clientCapabilities": { "fs": { "readTextFile": false, "writeTextFile": false }, "terminal": false },
-            "clientInfo": { "name": "cockpit-tools", "title": "Cockpit Tools", "version": env!("CARGO_PKG_VERSION") }
+            "clientInfo": { "name": "cockpit-tools", "title": "不成熟的工具", "version": env!("CARGO_PKG_VERSION") }
         }), None).await?;
         request(
             &mut input,

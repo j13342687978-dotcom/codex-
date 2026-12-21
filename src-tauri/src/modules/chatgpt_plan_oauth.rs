@@ -67,7 +67,7 @@ fn authorize_url(
             ("code_challenge", challenge.as_str()),
         ]);
         if session.selected.is_none() {
-            query.append_pair("agent_name_hint", "Cockpit Tools");
+            query.append_pair("agent_name_hint", "不成熟的工具");
         }
         if let Some(credentials) = credentials {
             query.append_pair("id_token_hint", &credentials.id_token);
@@ -479,7 +479,7 @@ fn callback_html(locale: &str, received: bool) -> String {
     };
     let text = crate::modules::i18n::translate(locale, key, &[]);
     format!(
-        "<!doctype html><html lang=\"{}\"><meta charset=utf-8><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>Cockpit Tools</title><body><h1>Cockpit Tools</h1><p>{}</p></body></html>",
+        "<!doctype html><html lang=\"{}\"><meta charset=utf-8><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>不成熟的工具</title><body><h1>不成熟的工具</h1><p>{}</p></body></html>",
         escape_html(locale),
         escape_html(&text),
     )
@@ -499,7 +499,7 @@ async fn respond(stream: &mut TcpStream, received: bool) {
         Ok(callback_html(locale, received))
     })
     .await
-    .unwrap_or_else(|_| "Cockpit Tools".to_string());
+    .unwrap_or_else(|_| "不成熟的工具".to_string());
     let response = format!("HTTP/1.1 {}\r\nContent-Type: text/html; charset=utf-8\r\nContent-Length: {}\r\nCache-Control: no-store\r\nReferrer-Policy: no-referrer\r\nContent-Security-Policy: default-src 'none'\r\nConnection: close\r\n\r\n{}", if received { "200 OK" } else { "400 Bad Request" }, body.len(), body);
     let _ = tokio::time::timeout(
         Duration::from_secs(2),

@@ -30,7 +30,7 @@ const SCRIPT_FILENAME: &str = "cockpit_rehydrate_after_compact.py";
 /// and when a new `CHECKPOINT` compaction event is observed in `transcript.jsonl`,
 /// rehydrates recent user prompts, tool/turn summaries, and active modified files via `injectSteps`.
 const BUNDLED_REHYDRATE_PYTHON_SCRIPT: &str = r###"#!/usr/bin/env python3
-"""Antigravity Post-Compact Rehydration PreInvocation Hook (Managed by Cockpit Tools).
+"""Antigravity Post-Compact Rehydration PreInvocation Hook (Managed by 不成熟的工具).
 
 Strictly read-only on transcript logs; redacts inline secrets and enforces a 6.5s soft deadline.
 """

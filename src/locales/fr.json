@@ -74,9 +74,9 @@
     "desktopQuotaCapsule": "Indicateur de quota",
     "desktopQuotaCapsuleRecommended": "Recommandé",
     "desktopQuotaCapsuleTooltip": "Actualise automatiquement le quota dans Cockpit en lisant l’état de l’application Antigravity active, sans dépendre de l’actualisation automatique de Cockpit. Fonctionne aussi lorsque « Actualisation automatique du quota » est désactivée.",
-    "desktopQuotaCapsuleEnabledTooltip": "Fonctionne uniquement lorsque Antigravity est lancé à l’aide de Cockpit Tools.",
+    "desktopQuotaCapsuleEnabledTooltip": "Fonctionne uniquement lorsque Antigravity est lancé à l’aide de 不成熟的工具.",
     "restoreDesktopDefaults": "Rétablir les réglages du client",
-    "desktopSettingsHint": "La disposition et les autorisations locales s’appliquent au lancement d’Antigravity depuis Cockpit Tools.",
+    "desktopSettingsHint": "La disposition et les autorisations locales s’appliquent au lancement d’Antigravity depuis 不成熟的工具.",
     "showCommonSettings": "Afficher les réglages courants",
     "showCommonSettingsHint": "Affiche la langue, la disposition, les autorisations et la capsule de quota dans la vue des comptes.",
     "hideCommonSettings": "Fermer les réglages courants",
@@ -311,15 +311,15 @@
     "commonSettings": "Réglages courants",
     "automation": {
       "invalidPlatform": "Plateforme de compte inconnue. Exécutez cockpit-cli account platforms pour voir les identifiants pris en charge.",
-      "hostUnavailable": "Démarrez l’application Cockpit Tools avec ce dossier de données, puis réessayez.",
-      "responseTimeout": "Cockpit Tools n’a pas répondu à temps. Vérifiez l’état actuel avant de répéter une modification.",
+      "hostUnavailable": "Démarrez l’application 不成熟的工具 avec ce dossier de données, puis réessayez.",
+      "responseTimeout": "不成熟的工具 n’a pas répondu à temps. Vérifiez l’état actuel avant de répéter une modification.",
       "versionMismatch": "L’interface en ligne de commande et l’application utilisent des versions différentes de l’automatisation des comptes. Mettez-les à jour ensemble.",
-      "hostFeatureUnavailable": "Mettez à jour l’application Cockpit Tools pour utiliser cette fonction.",
+      "hostFeatureUnavailable": "Mettez à jour l’application 不成熟的工具 pour utiliser cette fonction.",
       "unauthorized": "Impossible d’authentifier la demande locale d’automatisation des comptes.",
       "invalidAccountId": "Indiquez un identifiant de compte de la plateforme choisie ou de la liste des membres du service API.",
       "accountNotFound": "Le compte est introuvable sur la plateforme sélectionnée.",
-      "operationFailed": "Cockpit Tools n’a pas pu terminer l’opération. Consultez les journaux de l’application.",
-      "appPathMissing": "Configurez le chemin du client dans Cockpit Tools puis réessayez de changer de compte.",
+      "operationFailed": "不成熟的工具 n’a pas pu terminer l’opération. Consultez les journaux de l’application.",
+      "appPathMissing": "Configurez le chemin du client dans 不成熟的工具 puis réessayez de changer de compte.",
       "appPathMissingAfterSwitch": "Le compte a été changé. Configurez le chemin du client avant de le lancer.",
       "switchBusy": "Un changement de compte est déjà en cours pour ce client. Réessayez une fois terminé.",
       "quotaUnsupported": "Cette commande ne peut pas actualiser le quota de ce type de compte en direct. Consultez le dernier quota enregistré sans --refresh.",
@@ -351,7 +351,7 @@
     "apiBudget": {
       "sharedPool": "Quota partagé",
       "keyScope": "Cette clé",
-      "upgradeRequired": "Mettez à jour Cockpit Tools sur l’ordinateur passerelle pour afficher les statistiques et l’historique des requêtes.",
+      "upgradeRequired": "Mettez à jour 不成熟的工具 sur l’ordinateur passerelle pour afficher les statistiques et l’historique des requêtes.",
       "gatewayName": "Passerelle Cockpit",
       "accountingNote": "Les débits enregistrés restent fixes après recalcul des prix ; les estimations peuvent différer. Budgets réinitialisés en UTC.",
       "preparing": "Préparation des statistiques historiques en arrière-plan. Réessayez bientôt.",
@@ -441,7 +441,7 @@
       "waiting": "En attente des données d’utilisation",
       "refreshFailed": "Échec de l’actualisation du quota. Les résultats précédents sont conservés. Réessayez.",
       "refreshPartial": "Certains quotas n’ont pas pu être actualisés. Les résultats disponibles sont conservés.",
-      "hostUnavailable": "Cockpit Tools est déconnecté. L’actualisation est suspendue.",
+      "hostUnavailable": "不成熟的工具 est déconnecté. L’actualisation est suspendue.",
       "refreshing": "Actualisation…",
       "recent": "Données récentes",
       "recentAccount": "Dernier compte utilisé",
@@ -1050,7 +1050,7 @@
     "flowNoticePermission": "Accès local et chiffrement : macOS lit/écrit account_config et les identifiants du Trousseau ; Windows sauvegarde et permute %APPDATA%\\Gemini et déchiffre les cookies via DPAPI après connexion pour identifier le compte.",
     "flowNoticeNetwork": "Portée réseau : l’autorisation OAuth, l’identification du compte et les requêtes d’usage se connectent uniquement aux serveurs officiels Google / Gemini, sans envoi à des tiers.",
     "sessionLoginRequired": "Profil de session isolé activé et Gemini ouvert. Connectez-vous une première fois ; les prochaines bascules seront automatiques.",
-    "windowsLoginDesc": "Cliquez ci-dessous pour ouvrir la connexion Gemini. Une fois connecté à Google, Cockpit Tools enregistre automatiquement la session locale pour basculer en un clic.",
+    "windowsLoginDesc": "Cliquez ci-dessous pour ouvrir la connexion Gemini. Une fois connecté à Google, 不成熟的工具 enregistre automatiquement la session locale pour basculer en un clic.",
     "windowsLoginStart": "Se connecter dans Gemini",
     "windowsLoginWaiting": "En attente de connexion dans la fenêtre Gemini...",
     "windowsLoginHint": "La session sera enregistrée automatiquement dès l’ouverture de l’accueil Gemini. Ne fermez pas la fenêtre.",
@@ -1116,12 +1116,12 @@
   },
   "sponsors": {
     "pageTitle": "Sponsors​",
-    "pageDesc": "Merci à ces sponsors de soutenir Cockpit Tools.",
+    "pageDesc": "Merci à ces sponsors de soutenir 不成熟的工具.",
     "loading": "Chargement des sponsors...",
     "emptyTitle": "Aucun sponsor pour le moment",
     "emptyDesc": "Le module distant des sponsors est actuellement désactivé.",
     "listAriaLabel": "Liste des sponsors",
-    "defaultDescription": "Merci de soutenir Cockpit Tools.",
+    "defaultDescription": "Merci de soutenir 不成熟的工具.",
     "openSponsor": "Ouvrir"
   },
   "platformLayout": {
@@ -1375,12 +1375,12 @@
         "summary": "Les modèles sans préfixe utilisent l'abonnement actuel ; les modèles avec préfixe tels que cpa/gpt-5.6-sol sont transférés vers une API tierce. Les deux dépendent du service de routage local.",
         "rowSummary": "Les modèles sans préfixe utilisent l'abonnement actuel ; les modèles avec préfixe tels que cpa/gpt-5.6-sol sont transférés vers une API tierce. Les deux dépendent du service de routage local.",
         "confirmEnableTitle": "Activer le routage d'API tierce ?",
-        "confirmEnableMessage": "Les requêtes de modèles Codex seront acheminées via le service local Cockpit Tools. Si le service n'est pas en cours d'exécution, les modèles d'abonnement et tiers peuvent être indisponibles.\n\nActiver le routage ?",
+        "confirmEnableMessage": "Les requêtes de modèles Codex seront acheminées via le service local 不成熟的工具. Si le service n'est pas en cours d'exécution, les modèles d'abonnement et tiers peuvent être indisponibles.\n\nActiver le routage ?",
         "confirmEnableAction": "Activer",
         "confirmDisableTitle": "Désactiver le routage d'API tierce ?",
         "confirmDisableMessage": "Une fois cette modification appliquée, la passerelle locale s'arrêtera, l'accès direct à l'abonnement officiel sera restauré et les modèles tiers ne seront plus disponibles.\n\nDésactiver le routage ?",
         "confirmDisableAction": "Désactiver",
-        "modalTip": "Les modèles d'abonnement et tiers passent tous deux par le service de routage local. Gardez Cockpit Tools en arrière-plan. Le service récupère automatiquement et bascule sur la configuration officielle en cas d'échecs répétés.",
+        "modalTip": "Les modèles d'abonnement et tiers passent tous deux par le service de routage local. Gardez 不成熟的工具 en arrière-plan. Le service récupère automatiquement et bascule sur la configuration officielle en cas d'échecs répétés.",
         "modelRequired": "Chaque route API activée doit inclure au moins un modèle.",
         "runningSaveTitle": "Quand le routage doit-il prendre effet ?",
         "runningSaveMessage": "Cette instance Codex est en cours d'exécution. Remplacer le service local maintenant interrompra la conversation en cours.\n\nChoisissez « Enregistrer et redémarrer Codex » pour appliquer maintenant, ou « Enregistrer pour plus tard » pour conserver la session actuelle inchangée.",
@@ -1542,7 +1542,7 @@
       "available": "Espace disque libre {{size}}",
       "updated": "Analyse du {{date}}",
       "partial": "L’analyse est incomplète. Les tailles affichées correspondent aux mesures disponibles.",
-      "host": "Données de Cockpit Tools",
+      "host": "Données de 不成熟的工具",
       "worktrees": "Arbres de travail",
       "sessions": "Sessions",
       "runtimes": "Environnements d’exécution",
@@ -1584,7 +1584,7 @@
       "platform": "Plateforme"
     },
     "title": "Paramètres de l'application",
-    "subtitle": "Personnalisez votre expérience Cockpit Tools.",
+    "subtitle": "Personnalisez votre expérience 不成熟的工具.",
     "tabs": {
       "general": "Général",
       "network": "Réseau",
@@ -1660,8 +1660,8 @@
       "floatingCardShowNowAction": "Afficher la carte flottante",
       "dataDir": "Répertoire de données",
       "dataDirDesc": "Emplacement de stockage des comptes et fichiers de configuration.",
-      "dataDirPending": "Après redémarrage, Cockpit Tools lira les données dans {{path}}.",
-      "dataDirPendingDefault": "Après redémarrage, Cockpit Tools utilisera le dossier par défaut.",
+      "dataDirPending": "Après redémarrage, 不成熟的工具 lira les données dans {{path}}.",
+      "dataDirPendingDefault": "Après redémarrage, 不成熟的工具 utilisera le dossier par défaut.",
       "dataDirEnvironment": "Le démarrage actuel utilise le dossier défini par COCKPIT_TOOLS_DATA_DIR.",
       "topRightAdVisible": "Afficher la promo haute",
       "topRightAdVisibleDesc": "Masque l’emplacement promotionnel supérieur dans l’application. La page Sponsors n’est pas affectée.",
@@ -1682,7 +1682,7 @@
       "codexSyncWsl": "Synchroniser Codex vers WSL",
       "codexSyncWslDesc": "Après le changement du compte Codex par défaut, auth.json et config.toml sont aussi écrits dans le dossier Codex de WSL.",
       "codexAppUiInjection": "Quota dans la barre de Codex",
-      "codexAppUiInjectionDesc": "La barre de saisie de Codex lié au service API affiche le quota du modèle sélectionné (quotas GPT sur 5 heures et sur la semaine, solde DeepSeek ou quota Grok), ainsi que la vitesse de sortie et le taux de cache de la discussion actuelle. La fenêtre présente les quotas, les indicateurs de la discussion et les statistiques du service API. Les requêtes peuvent être filtrées par discussion ou sur tout le service, chargées davantage ou actualisées. Sans lien fiable avec la discussion ou mesure de temps valide, les indicateurs concernés affichent —. Gardez Cockpit Tools actif en arrière-plan ; la mise à jour des quotas nécessite une connexion réseau. WorkBuddy affiche les crédits restants du compte lié. Antigravity affiche le quota du modèle sélectionné et les crédits IA disponibles. Cliquez pour consulter les détails ou actualiser les données. Avec le service API natif local, la vue d’utilisation permet de choisir un compte pour cette conversation ou de revenir au mode automatique.",
+      "codexAppUiInjectionDesc": "La barre de saisie de Codex lié au service API affiche le quota du modèle sélectionné (quotas GPT sur 5 heures et sur la semaine, solde DeepSeek ou quota Grok), ainsi que la vitesse de sortie et le taux de cache de la discussion actuelle. La fenêtre présente les quotas, les indicateurs de la discussion et les statistiques du service API. Les requêtes peuvent être filtrées par discussion ou sur tout le service, chargées davantage ou actualisées. Sans lien fiable avec la discussion ou mesure de temps valide, les indicateurs concernés affichent —. Gardez 不成熟的工具 actif en arrière-plan ; la mise à jour des quotas nécessite une connexion réseau. WorkBuddy affiche les crédits restants du compte lié. Antigravity affiche le quota du modèle sélectionné et les crédits IA disponibles. Cliquez pour consulter les détails ou actualiser les données. Avec le service API natif local, la vue d’utilisation permet de choisir un compte pour cette conversation ou de revenir au mode automatique.",
       "codexAppUiInjectionPoolLabel": "Comptes",
       "codexAppUiInjectionWeeklyLabel": "Semaine",
       "codexAppUiInjectionFiveHourLabel": "5 h",
@@ -1803,7 +1803,7 @@
       "sideNavLayoutClassic": "Disposition classique",
       "antigravityDualSwitchNoRestart": "Garder les fenêtres ouvertes",
       "antigravityDualSwitchNoRestartDesc": "Avec une connexion partagée, le service du client choisi est relancé. Les IDE indépendants utilisent l’extension. Un changement de proxy peut nécessiter un redémarrage.",
-      "appAutoLaunch": "Lancer Cockpit Tools à la connexion",
+      "appAutoLaunch": "Lancer 不成熟的工具 à la connexion",
       "appAutoLaunchDesc": "Démarrer après connexion. Si PowerShell échoue au boot Windows, désactivez.",
       "startupWakeupDisabled": "Désactivé",
       "startupWakeupImmediate": "Réveiller immédiatement",
@@ -1951,7 +1951,7 @@
         "quotaCompatDesc": "L’envoi de texte reste disponible avec le service API et les instances à clé API liée à OAuth sélectionnées par Cockpit. Les limites du fournisseur et des images restent en vigueur. Ce réglage s’applique aux configurations manuelles associant OAuth à une API externe.",
         "configFailed": "Échec de lecture ou d’enregistrement des paramètres : {{error}}",
         "nativePredictions": "Prédictions natives de l’étape suivante (Tab)",
-        "nativePredictionsDesc": "Activé par défaut. Les suggestions utilisent le fournisseur d’API et le modèle de la conversation en cours et entraînent une consommation supplémentaire de l’API. Après avoir modifié ce réglage, redémarrez les instances Codex concernées et laissez Cockpit Tools en cours d’exécution."
+        "nativePredictionsDesc": "Activé par défaut. Les suggestions utilisent le fournisseur d’API et le modèle de la conversation en cours et entraînent une consommation supplémentaire de l’API. Après avoir modifié ce réglage, redémarrez les instances Codex concernées et laissez 不成熟的工具 en cours d’exécution."
       },
       "timeDisplayMode": "Heure affichée",
       "timeDisplayModeDesc": "Heure affichée sur les comptes. Par défaut, heure du changement de compte",
@@ -3178,7 +3178,7 @@
     "stopApiServiceFailedContinue": "Le service API ne s’est pas arrêté correctement. Redémarrage quand même...",
     "skipThisVersion": "Ignorer cette version",
     "skipFailed": "Impossible d'ignorer cette mise à jour : {{error}}",
-    "installFailedTranslocated": "L'application s'exécute depuis un emplacement en lecture seule (macOS App Translocation), la mise à jour ne peut donc pas être installée. Quittez Cockpit Tools, déplacez-la dans le dossier Applications dans le Finder, rouvrez-la, puis relancez la mise à jour."
+    "installFailedTranslocated": "L'application s'exécute depuis un emplacement en lecture seule (macOS App Translocation), la mise à jour ne peut donc pas être installée. Quittez 不成熟的工具, déplacez-la dans le dossier Applications dans le Finder, rouvrez-la, puis relancez la mise à jour."
   },
   "closeDialog": {
     "minimizeWindow": "Réduire",
@@ -3721,11 +3721,11 @@
     },
     "exportFormat": {
       "label": "Format d’export",
-      "cockpitTools": "Cockpit Tools​",
+      "cockpitTools": "不成熟的工具​",
       "authJson": "auth.json officiel",
       "sub2api": "Format sub2api",
       "cpa": "Format cpa",
-      "agentIdentityCpaUnsupported": "Les comptes Agent Identity ne peuvent pas être exportés au format cpa. Utilisez Cockpit Tools ou sub2api.",
+      "agentIdentityCpaUnsupported": "Les comptes Agent Identity ne peuvent pas être exportés au format cpa. Utilisez 不成熟的工具 ou sub2api.",
       "agentIdentityPrivateKeyNotice": "Cet export contient une clé privée Agent Identity permettant de restaurer le compte sur un autre appareil. Protégez-la comme un mot de passe.",
       "buildFailed": "Impossible de créer l’export : les comptes sélectionnés contiennent un type non pris en charge ou des identifiants incomplets.",
       "downloadAll": "Tout télécharger",
@@ -3810,8 +3810,8 @@
       "testAuthFailed": "Service joignable, mais authentification échouée : {{detail}}. Vérifiez la clé du service API ou l’état de connexion du compte.",
       "testServiceUnavailable": "Service joignable, mais actuellement indisponible : {{detail}}. Vérifiez si le service est activé, si la collection de comptes est vide ou si les comptes sont utilisables.",
       "gatewayErrors": {
-        "authUnavailable": "Aucun compte du pool n’est actuellement utilisable. Le compte peut être en refroidissement, non autorisé ou limité par son quota. Vérifiez son état dans le service API de Cockpit Tools.",
-        "authNotFound": "Aucun compte utilisable n’est configuré dans le pool. Ajoutez ou activez un compte dans le service API de Cockpit Tools.",
+        "authUnavailable": "Aucun compte du pool n’est actuellement utilisable. Le compte peut être en refroidissement, non autorisé ou limité par son quota. Vérifiez son état dans le service API de 不成熟的工具.",
+        "authNotFound": "Aucun compte utilisable n’est configuré dans le pool. Ajoutez ou activez un compte dans le service API de 不成熟的工具.",
         "accountConcurrencyExceeded": "La limite de requêtes simultanées du compte est atteinte. Réessayez plus tard.",
         "providerRetryAfter": "Le fournisseur demande une pause. Réessayez dans {{seconds}} secondes.",
         "audioInvalidRequest": "Requête audio invalide : {{detail}}",
@@ -9211,7 +9211,7 @@
       "backToCurrent": "Retour",
       "switchToThisAccount": "Passer",
       "openDetails": "Ouvrir les détails",
-      "openCockpitTools": "Ouvrir Cockpit Tools"
+      "openCockpitTools": "Ouvrir 不成熟的工具"
     },
     "empty": {
       "title": "Aucun compte",
@@ -9382,7 +9382,7 @@
   },
   "relay": {
     "pageTitle": "Relais exclusif",
-    "pageDesc": "Service API partenaire pour les utilisateurs de Cockpit Tools, utilisable avec les comptes API Key Codex.",
+    "pageDesc": "Service API partenaire pour les utilisateurs de 不成熟的工具, utilisable avec les comptes API Key Codex.",
     "loading": "Chargement du relais...",
     "emptyTitle": "Relais désactivé",
     "emptyDesc": "La configuration distante n’a pas activé le relais exclusif.",
@@ -9564,7 +9564,7 @@
       "title": "Utiliser la clé API",
       "family": "Groupe",
       "platform": "Système actuel",
-      "unsupportedGroup": "Cockpit Tools ne propose pas encore de modèle de configuration pour l’interface {{family}} d’API. Vous pouvez la configurer manuellement dans un client compatible."
+      "unsupportedGroup": "不成熟的工具 ne propose pas encore de modèle de configuration pour l’interface {{family}} d’API. Vous pouvez la configurer manuellement dans un client compatible."
     },
     "campaign": {
       "badge": "",
@@ -9974,8 +9974,8 @@
     "desc": "Gérer les clés OpenCode Go/Zen et filtrer par niveau."
   },
   "chatgptPlan": {
-    "callbackReceived": "La réponse d’autorisation a été reçue. Revenez dans Cockpit Tools pour consulter le résultat.",
-    "callbackFailed": "La réponse est invalide ou l’autorisation est incomplète. Revenez dans Cockpit Tools et réessayez.",
+    "callbackReceived": "La réponse d’autorisation a été reçue. Revenez dans 不成熟的工具 pour consulter le résultat.",
+    "callbackFailed": "La réponse est invalide ou l’autorisation est incomplète. Revenez dans 不成熟的工具 et réessayez.",
     "title": "Forfait ChatGPT",
     "description": "Autorisez séparément votre forfait ChatGPT pour les requêtes du service API.",
     "localStatsHint": "Les compteurs de requêtes et de jetons couvrent uniquement ce service API. Consultez l’utilisation du forfait dans ChatGPT.",
@@ -9984,7 +9984,7 @@
     "manage": "Gérer",
     "manageTitle": "Gérer l’accès au forfait",
     "connectTitle": "Autorisation officielle OpenAI",
-    "consent": "Autorisez Cockpit Tools à utiliser votre forfait ChatGPT pour les requêtes aux modèles. Gérez l’utilisation et les limites dans les paramètres ChatGPT.",
+    "consent": "Autorisez 不成熟的工具 à utiliser votre forfait ChatGPT pour les requêtes aux modèles. Gérez l’utilisation et les limites dans les paramètres ChatGPT.",
     "credentialsHint": "Les identifiants du forfait sont enregistrés séparément sur cet appareil et renouvelés par le service API. La connexion Codex et le changement de compte existants restent inchangés.",
     "waiting": "En attente de l’autorisation dans le navigateur…",
     "reopen": "Rouvrir",
@@ -10503,7 +10503,7 @@
       },
       "empty": {
         "title": "Aucun historique d'observation de quota",
-        "desc": "Actualisez vos comptes Antigravity dans Cockpit Tools tout en utilisant l'IDE afin de corréler les baisses de quota avec la consommation locale de tokens."
+        "desc": "Actualisez vos comptes Antigravity dans 不成熟的工具 tout en utilisant l'IDE afin de corréler les baisses de quota avec la consommation locale de tokens."
       },
       "attribution": {
         "attributed": "La dépense en tokens est attribuée par compte selon les plages de session desktop.",
@@ -10602,7 +10602,7 @@
       "statusOn": "Activé",
       "statusOff": "Désactivé",
       "connection": "Même si la télémétrie est désactivée, le téléphone peut être associé et communiquer en temps réel avec l’ordinateur.",
-      "launchScope": "Ces réglages de télémétrie s’appliquent à l’instance par défaut lancée depuis Cockpit Tools.",
+      "launchScope": "Ces réglages de télémétrie s’appliquent à l’instance par défaut lancée depuis 不成熟的工具.",
       "restartPending": "Réglages enregistrés. Redémarrez T3 Code pour appliquer les changements de télémétrie.",
       "environmentBlocked": "Désactivé par la variable d’environnement {{variable}}.",
       "policyBlocked": "Désactivé par la stratégie système.",
@@ -10788,7 +10788,7 @@
     },
     "planUnlinked": "Non lié",
     "usagePending": "Synchronisation en attente",
-    "syncUnavailable": "Impossible de synchroniser le quota de tunnels. Lancez T3 Code depuis Cockpit Tools et connectez-vous à ce compte.",
+    "syncUnavailable": "Impossible de synchroniser le quota de tunnels. Lancez T3 Code depuis 不成熟的工具 et connectez-vous à ce compte.",
     "pendingSyncIdentity": "Lancer T3 Code pour sync",
     "overview": {
       "setDefaultAccount": "Définir par défaut",

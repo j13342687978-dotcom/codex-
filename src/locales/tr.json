@@ -74,9 +74,9 @@
     "desktopQuotaCapsule": "Kota göstergesi",
     "desktopQuotaCapsuleRecommended": "Önerilen",
     "desktopQuotaCapsuleTooltip": "Cockpit’in otomatik yenilemesine bağlı kalmadan etkin Antigravity uygulamasından durumu okuyarak Cockpit içindeki kotayı otomatik yeniler. \"Kota Otomatik Yenileme\" devre dışı bırakıldığında da çalışır.",
-    "desktopQuotaCapsuleEnabledTooltip": "Yalnızca Antigravity, Cockpit Tools kullanılarak başlatıldığında çalışır.",
+    "desktopQuotaCapsuleEnabledTooltip": "Yalnızca Antigravity, 不成熟的工具 kullanılarak başlatıldığında çalışır.",
     "restoreDesktopDefaults": "İstemci varsayılanlarını geri yükle",
-    "desktopSettingsHint": "Düzen ve yerel izinler, Antigravity Cockpit Tools üzerinden başlatıldığında uygulanır.",
+    "desktopSettingsHint": "Düzen ve yerel izinler, Antigravity 不成熟的工具 üzerinden başlatıldığında uygulanır.",
     "showCommonSettings": "Sık kullanılan ayarları göster",
     "showCommonSettingsHint": "Masaüstü dilini, düzeni, izinleri ve kota kapsülünü hesap görünümünde gösterir.",
     "hideCommonSettings": "Sık kullanılan ayarları kapat",
@@ -311,15 +311,15 @@
     "commonSettings": "Sık kullanılan ayarlar",
     "automation": {
       "invalidPlatform": "Bilinmeyen hesap platformu. Desteklenen kimlikleri görmek için cockpit-cli account platforms komutunu çalıştırın.",
-      "hostUnavailable": "Cockpit Tools masaüstü uygulamasını bu veri diziniyle başlatıp yeniden deneyin.",
-      "responseTimeout": "Cockpit Tools zamanında sonuç vermedi. Değişikliği tekrarlamadan önce mevcut durumu kontrol edin.",
+      "hostUnavailable": "不成熟的工具 masaüstü uygulamasını bu veri diziniyle başlatıp yeniden deneyin.",
+      "responseTimeout": "不成熟的工具 zamanında sonuç vermedi. Değişikliği tekrarlamadan önce mevcut durumu kontrol edin.",
       "versionMismatch": "CLI ve masaüstü uygulaması farklı hesap otomasyonu sürümleri kullanıyor. İkisini birlikte güncelleyin.",
-      "hostFeatureUnavailable": "Bu özelliği kullanmak için Cockpit Tools masaüstü uygulamasını güncelleyin.",
+      "hostFeatureUnavailable": "Bu özelliği kullanmak için 不成熟的工具 masaüstü uygulamasını güncelleyin.",
       "unauthorized": "Yerel hesap otomasyonu isteğinin kimliği doğrulanamadı.",
       "invalidAccountId": "Seçilen platformdan veya API hizmeti üye listesinden bir hesap kimliği girin.",
       "accountNotFound": "Hesap seçilen platformda bulunamadı.",
-      "operationFailed": "Cockpit Tools işlemi tamamlayamadı. Ayrıntılar için uygulama günlüklerine bakın.",
-      "appPathMissing": "Cockpit Tools içinde istemci yolunu ayarlayıp hesap değiştirmeyi yeniden deneyin.",
+      "operationFailed": "不成熟的工具 işlemi tamamlayamadı. Ayrıntılar için uygulama günlüklerine bakın.",
+      "appPathMissing": "不成熟的工具 içinde istemci yolunu ayarlayıp hesap değiştirmeyi yeniden deneyin.",
       "appPathMissingAfterSwitch": "Hesap değiştirildi. Başlatmadan önce istemci yolunu ayarlayın.",
       "switchBusy": "Bu istemci için hesap değiştirme işlemi zaten sürüyor. Tamamlandıktan sonra yeniden deneyin.",
       "quotaUnsupported": "Bu hesap türünde komut kotayı anlık olarak yenileyemez. Son kaydedilen kotayı --refresh olmadan sorgulayın.",
@@ -351,7 +351,7 @@
     "apiBudget": {
       "sharedPool": "Ortak kota",
       "keyScope": "Bu anahtar",
-      "upgradeRequired": "İstatistikleri ve istek geçmişini görmek için ağ geçidi bilgisayarındaki Cockpit Tools uygulamasını güncelleyin.",
+      "upgradeRequired": "İstatistikleri ve istek geçmişini görmek için ağ geçidi bilgisayarındaki 不成熟的工具 uygulamasını güncelleyin.",
       "gatewayName": "Cockpit Ağ Geçidi",
       "accountingNote": "Kayıtlı kesintiler fiyatlar yeniden hesaplandığında değişmez; tahminler farklı olabilir. Bütçeler UTC’ye göre sıfırlanır.",
       "preparing": "Geçmiş istatistikler arka planda hazırlanıyor. Biraz sonra yeniden deneyin.",
@@ -441,7 +441,7 @@
       "waiting": "Sohbet kullanım kayıtları bekleniyor",
       "refreshFailed": "Kota yenilenemedi. Önceki sonuçlar korundu. Yeniden deneyin.",
       "refreshPartial": "Bazı hesap kotaları yenilenemedi. Kullanılabilir sonuçlar korundu.",
-      "hostUnavailable": "Cockpit Tools bağlı değil. Yenileme duraklatıldı.",
+      "hostUnavailable": "不成熟的工具 bağlı değil. Yenileme duraklatıldı.",
       "refreshing": "Yenileniyor…",
       "recent": "Son kayıtlar",
       "recentAccount": "Son kullanılan hesap",
@@ -1116,12 +1116,12 @@
   },
   "sponsors": {
     "pageTitle": "Sponsorlar",
-    "pageDesc": "Cockpit Tools'u destekleyen sponsorlara teşekkür ederiz.",
+    "pageDesc": "不成熟的工具'u destekleyen sponsorlara teşekkür ederiz.",
     "loading": "Sponsorlar yükleniyor...",
     "emptyTitle": "Henüz sponsor yok",
     "emptyDesc": "Uzak sponsor modülü şu anda devre dışı.",
     "listAriaLabel": "Sponsor listesi",
-    "defaultDescription": "Cockpit Tools'u desteklediğiniz için teşekkürler.",
+    "defaultDescription": "不成熟的工具'u desteklediğiniz için teşekkürler.",
     "openSponsor": "Aç"
   },
   "platformLayout": {
@@ -1375,12 +1375,12 @@
         "summary": "Ön eki olmayan modeller geçerli aboneliği kullanır; cpa/gpt-5.6-sol gibi ön ekli modeller üçüncü taraf bir API'ye iletilir. Her ikisi de yerel yönlendirme hizmetine bağlıdır.",
         "rowSummary": "Ön eki olmayan modeller geçerli aboneliği kullanır; cpa/gpt-5.6-sol gibi ön ekli modeller üçüncü taraf bir API'ye iletilir. Her ikisi de yerel yönlendirme hizmetine bağlıdır.",
         "confirmEnableTitle": "Üçüncü taraf API yönlendirmesi etkinleştirilsin mi?",
-        "confirmEnableMessage": "Codex model istekleri yerel Cockpit Tools hizmeti üzerinden yönlendirilecektir. Hizmet çalışmıyorsa hem abonelik hem de üçüncü taraf modelleri kullanılamayabilir.\n\nYönlendirme etkinleştirilsin mi?",
+        "confirmEnableMessage": "Codex model istekleri yerel 不成熟的工具 hizmeti üzerinden yönlendirilecektir. Hizmet çalışmıyorsa hem abonelik hem de üçüncü taraf modelleri kullanılamayabilir.\n\nYönlendirme etkinleştirilsin mi?",
         "confirmEnableAction": "Etkinleştir",
         "confirmDisableTitle": "Üçüncü taraf API yönlendirmesi devre dışı bırakılsın mı?",
         "confirmDisableMessage": "Bu değişiklik yürürlüğe girdikten sonra yerel ağ geçidi durdurulacak, yerel abonelik erişimi geri yüklenecek ve üçüncü taraf modelleri kullanılamayacaktır.\n\nDevre dışı bırakılsın mı?",
         "confirmDisableAction": "Devre dışı bırak",
-        "modalTip": "Hem abonelik hem de üçüncü taraf modelleri yerel yönlendirme hizmetinden geçer. Cockpit Tools'u arka planda çalışır durumda tutun. Hizmet otomatik olarak kurtarılır ve yinelenen arızalardan sonra resmi yapılandırmaya geri döner.",
+        "modalTip": "Hem abonelik hem de üçüncü taraf modelleri yerel yönlendirme hizmetinden geçer. 不成熟的工具'u arka planda çalışır durumda tutun. Hizmet otomatik olarak kurtarılır ve yinelenen arızalardan sonra resmi yapılandırmaya geri döner.",
         "modelRequired": "Etkinleştirilen her API rotası en az bir model içermelidir.",
         "runningSaveTitle": "Yönlendirme ne zaman geçerli olsun?",
         "runningSaveMessage": "Bu Codex örneği çalışıyor. Yerel hizmeti şimdi değiştirmek mevcut görüşmeyi kesintiye uğratacaktır.\n\nŞimdi uygulamak için «Kaydet ve Codex'i yeniden başlat»ı veya mevcut oturumu değiştirmemek için «Daha sonra kaydet»i seçin.",
@@ -1542,7 +1542,7 @@
       "available": "Boş disk alanı {{size}}",
       "updated": "Tarama zamanı {{date}}",
       "partial": "Tarama tamamlanmadı. Şu ana kadar ölçülen boyutlar gösteriliyor.",
-      "host": "Cockpit Tools verileri",
+      "host": "不成熟的工具 verileri",
       "worktrees": "Çalışma ağaçları",
       "sessions": "Oturumlar",
       "runtimes": "Çalışma ortamları",
@@ -1584,7 +1584,7 @@
       "platform": "Platform türü"
     },
     "title": "Uygulama Ayarları",
-    "subtitle": "Cockpit Tools deneyiminizi özelleştirin.",
+    "subtitle": "不成熟的工具 deneyiminizi özelleştirin.",
     "tabs": {
       "general": "Genel",
       "network": "Ağ",
@@ -1664,8 +1664,8 @@
       "floatingCardShowNowAction": "Yüzen kartı göster",
       "dataDir": "Veri dizini",
       "dataDirDesc": "Hesaplar ve yapılandırma dosyaları için depolama konumu.",
-      "dataDirPending": "Yeniden başlatıldıktan sonra Cockpit Tools verileri {{path}} konumundan okuyacak.",
-      "dataDirPendingDefault": "Yeniden başlatıldığında Cockpit Tools varsayılan dizini kullanacak.",
+      "dataDirPending": "Yeniden başlatıldıktan sonra 不成熟的工具 verileri {{path}} konumundan okuyacak.",
+      "dataDirPendingDefault": "Yeniden başlatıldığında 不成熟的工具 varsayılan dizini kullanacak.",
       "dataDirEnvironment": "Geçerli oturum COCKPIT_TOOLS_DATA_DIR ile belirtilen dizini kullanıyor.",
       "topRightAdVisible": "Üst tanıtımı göster",
       "topRightAdVisibleDesc": "Uygulamadaki üst tanıtım alanını gizler. Sponsorlar sayfası etkilenmez.",
@@ -1686,7 +1686,7 @@
       "codexSyncWsl": "Codex'i WSL ile eşitle",
       "codexSyncWslDesc": "Varsayılan Codex hesabı değiştirildikten sonra auth.json ve config.toml WSL içindeki Codex dizinine de yazılır.",
       "codexAppUiInjection": "Codex çubuğunda kotayı göster",
-      "codexAppUiInjectionDesc": "API hizmetine bağlı Codex’in giriş çubuğu, seçili modelin kotasını (GPT 5 saatlik ve haftalık kotaları, DeepSeek bakiyesi veya Grok kotası), geçerli sohbetin çıktı hızını ve önbellek isabet oranını gösterir. Pencerede kotalar, sohbet ölçümleri ve API hizmeti istatistikleri yer alır. İstek kayıtlarında geçerli sohbet ile tüm hizmet arasında geçiş yapabilir, daha fazla kayıt yükleyebilir veya verileri yenileyebilirsiniz. Sohbet bağlantısı ya da geçerli zaman ölçümü doğrulanamıyorsa ilgili ölçümler — gösterir. Cockpit Tools arka planda çalışmalıdır; kota güncellemeleri ağ bağlantısı gerektirir. WorkBuddy, bağlı hesabın kalan kredilerini gösterir. Antigravity, seçili modelin kotasını ve kullanılabilir yapay zekâ kredilerini gösterir. Ayrıntılar veya yenileme için tıklayın. Yerel yerleşik API hizmetinde kullanım penceresinden bu sohbet için hesap seçebilir veya otomatik seçime dönebilirsiniz.",
+      "codexAppUiInjectionDesc": "API hizmetine bağlı Codex’in giriş çubuğu, seçili modelin kotasını (GPT 5 saatlik ve haftalık kotaları, DeepSeek bakiyesi veya Grok kotası), geçerli sohbetin çıktı hızını ve önbellek isabet oranını gösterir. Pencerede kotalar, sohbet ölçümleri ve API hizmeti istatistikleri yer alır. İstek kayıtlarında geçerli sohbet ile tüm hizmet arasında geçiş yapabilir, daha fazla kayıt yükleyebilir veya verileri yenileyebilirsiniz. Sohbet bağlantısı ya da geçerli zaman ölçümü doğrulanamıyorsa ilgili ölçümler — gösterir. 不成熟的工具 arka planda çalışmalıdır; kota güncellemeleri ağ bağlantısı gerektirir. WorkBuddy, bağlı hesabın kalan kredilerini gösterir. Antigravity, seçili modelin kotasını ve kullanılabilir yapay zekâ kredilerini gösterir. Ayrıntılar veya yenileme için tıklayın. Yerel yerleşik API hizmetinde kullanım penceresinden bu sohbet için hesap seçebilir veya otomatik seçime dönebilirsiniz.",
       "codexAppUiInjectionPoolLabel": "Hesaplar",
       "codexAppUiInjectionWeeklyLabel": "Hafta",
       "codexAppUiInjectionFiveHourLabel": "5 sa",
@@ -1807,7 +1807,7 @@
       "sideNavLayoutClassic": "Klasik Düzen",
       "antigravityDualSwitchNoRestart": "Pencereleri açık tut",
       "antigravityDualSwitchNoRestartDesc": "Ortak oturumda seçilen istemcinin arka plan hizmeti yeniden yüklenir. Bağımsız IDE’ler uzantıyı kullanır. Proxy değişikliği yeniden başlatma gerektirebilir.",
-      "appAutoLaunch": "Oturum açıldığında Cockpit Tools'u başlat",
+      "appAutoLaunch": "Oturum açıldığında 不成熟的工具'u başlat",
       "appAutoLaunchDesc": "Oturum açınca başlat. Windows açılışında PowerShell hatası görürseniz kapatın.",
       "startupWakeupDisabled": "Devre dışı",
       "startupWakeupImmediate": "Hemen uyandır",
@@ -1951,7 +1951,7 @@
         "quotaCompatDesc": "API hizmetinde ve Cockpit ile geçiş yapılan OAuth bağlantılı API anahtarı örneklerinde metin gönderilebilir. Sağlayıcı ve görsel sınırları geçerliliğini korur. Bu anahtar, OAuth ile harici API'nin elle yapılandırıldığı kurulumlar için geçerlidir.",
         "configFailed": "Ayarlar okunamadı veya kaydedilemedi: {{error}}",
         "nativePredictions": "Yerel sonraki adım tahminleri (Tab)",
-        "nativePredictionsDesc": "Varsayılan olarak açıktır. Öneriler mevcut konuşmanın API sağlayıcısını ve modelini kullanır ve API kullanımını artırır. Bu ayarı değiştirdikten sonra ilgili Codex örneklerini yeniden başlatın ve Cockpit Tools’u çalışır durumda tutun."
+        "nativePredictionsDesc": "Varsayılan olarak açıktır. Öneriler mevcut konuşmanın API sağlayıcısını ve modelini kullanır ve API kullanımını artırır. Bu ayarı değiştirdikten sonra ilgili Codex örneklerini yeniden başlatın ve 不成熟的工具’u çalışır durumda tutun."
       },
       "timeDisplayMode": "Zaman gösterimi",
       "timeDisplayModeDesc": "Hesap kartları ve listelerindeki zaman. Varsayılan, hesap değiştirme zamanıdır",
@@ -3178,7 +3178,7 @@
     "stopApiServiceFailedContinue": "API hizmeti düzgün kapanmadı. Yine de yeniden başlatılıyor...",
     "skipThisVersion": "Bu sürümü atla",
     "skipFailed": "Bu güncelleme atlanamadı: {{error}}",
-    "installFailedTranslocated": "Uygulama salt okunur bir konumdan çalışıyor (macOS App Translocation), bu nedenle güncelleme yüklenemiyor. Cockpit Tools uygulamasından çıkın, Finder’da Uygulamalar klasörüne taşıyın, yeniden açın ve güncellemeyi tekrar deneyin."
+    "installFailedTranslocated": "Uygulama salt okunur bir konumdan çalışıyor (macOS App Translocation), bu nedenle güncelleme yüklenemiyor. 不成熟的工具 uygulamasından çıkın, Finder’da Uygulamalar klasörüne taşıyın, yeniden açın ve güncellemeyi tekrar deneyin."
   },
   "closeDialog": {
     "minimizeWindow": "Küçült",
@@ -3721,11 +3721,11 @@
     },
     "exportFormat": {
       "label": "Dışa aktarma biçimi",
-      "cockpitTools": "Cockpit Tools​",
+      "cockpitTools": "不成熟的工具​",
       "authJson": "Resmi auth.json",
       "sub2api": "sub2api biçimi",
       "cpa": "cpa biçimi",
-      "agentIdentityCpaUnsupported": "Agent Identity hesapları cpa biçiminde dışa aktarılamaz. Cockpit Tools veya sub2api kullanın.",
+      "agentIdentityCpaUnsupported": "Agent Identity hesapları cpa biçiminde dışa aktarılamaz. 不成熟的工具 veya sub2api kullanın.",
       "agentIdentityPrivateKeyNotice": "Bu dışa aktarım, hesabı başka bir cihazda geri yükleyebilen bir Agent Identity özel anahtarı içerir. Parola gibi koruyun.",
       "buildFailed": "Dışa aktarım oluşturulamıyor: seçilen hesaplarda desteklenmeyen bir tür veya eksik kimlik bilgileri var.",
       "downloadAll": "Tümünü indir",
@@ -3810,8 +3810,8 @@
       "testAuthFailed": "Hizmete erişiliyor ancak kimlik doğrulama başarısız: {{detail}}. API hizmeti anahtarını veya hesap oturum durumunu kontrol edin.",
       "testServiceUnavailable": "Hizmete erişiliyor ancak şu anda kullanılamıyor: {{detail}}. Hizmetin etkin olup olmadığını, hesap koleksiyonunun boş olup olmadığını veya hesapların kullanılabilirliğini kontrol edin.",
       "gatewayErrors": {
-        "authUnavailable": "Şu anda yönlendirilebilir hesap yok. Hesap beklemede, yetkisiz veya kota sınırlı olabilir. Cockpit Tools API hizmetinde durumunu kontrol edin.",
-        "authNotFound": "Hesap havuzunda kullanılabilir hesap yapılandırılmamış. Cockpit Tools API hizmetinde hesap ekleyin veya etkinleştirin.",
+        "authUnavailable": "Şu anda yönlendirilebilir hesap yok. Hesap beklemede, yetkisiz veya kota sınırlı olabilir. 不成熟的工具 API hizmetinde durumunu kontrol edin.",
+        "authNotFound": "Hesap havuzunda kullanılabilir hesap yapılandırılmamış. 不成熟的工具 API hizmetinde hesap ekleyin veya etkinleştirin.",
         "accountConcurrencyExceeded": "Hesabın eşzamanlı istek sınırına ulaşıldı. Daha sonra tekrar deneyin.",
         "providerRetryAfter": "Sağlayıcı duraklama istedi. {{seconds}} saniye sonra tekrar deneyin.",
         "audioInvalidRequest": "Geçersiz ses isteği: {{detail}}",
@@ -9211,7 +9211,7 @@
       "backToCurrent": "Geri",
       "switchToThisAccount": "Geç",
       "openDetails": "Ayrıntıları aç",
-      "openCockpitTools": "Cockpit Tools'u aç"
+      "openCockpitTools": "不成熟的工具'u aç"
     },
     "empty": {
       "title": "Hesap yok",
@@ -9382,7 +9382,7 @@
   },
   "relay": {
     "pageTitle": "Özel aktarım",
-    "pageDesc": "Cockpit Tools kullanıcıları için Codex API Key hesaplarıyla kullanılabilen iş ortaklığı API servisi.",
+    "pageDesc": "不成熟的工具 kullanıcıları için Codex API Key hesaplarıyla kullanılabilen iş ortaklığı API servisi.",
     "loading": "Aktarım yükleniyor...",
     "emptyTitle": "Aktarım kapalı",
     "emptyDesc": "Uzak yapılandırma özel aktarımı etkinleştirmedi.",
@@ -9564,7 +9564,7 @@
       "title": "API anahtarını kullan",
       "family": "Grup",
       "platform": "Geçerli sistem",
-      "unsupportedGroup": "Cockpit Tools’ta API {{family}} uç noktası için henüz bir istemci yapılandırma şablonu yok. Bu uç noktayı destekleyen bir istemciyi elle yapılandırabilirsiniz."
+      "unsupportedGroup": "不成熟的工具’ta API {{family}} uç noktası için henüz bir istemci yapılandırma şablonu yok. Bu uç noktayı destekleyen bir istemciyi elle yapılandırabilirsiniz."
     },
     "campaign": {
       "badge": "",
@@ -9974,8 +9974,8 @@
     "desc": "OpenCode Go/Zen anahtarlarını yönetin ve kademeye göre süzün."
   },
   "chatgptPlan": {
-    "callbackReceived": "Yetkilendirme yanıtı alındı. Sonucu görmek için Cockpit Tools uygulamasına dönün.",
-    "callbackFailed": "Yanıt geçersiz veya yetkilendirme tamamlanmadı. Cockpit Tools uygulamasına dönüp tekrar deneyin.",
+    "callbackReceived": "Yetkilendirme yanıtı alındı. Sonucu görmek için 不成熟的工具 uygulamasına dönün.",
+    "callbackFailed": "Yanıt geçersiz veya yetkilendirme tamamlanmadı. 不成熟的工具 uygulamasına dönüp tekrar deneyin.",
     "title": "ChatGPT planı",
     "description": "API hizmeti istekleri için ChatGPT planınıza ayrı izin verin.",
     "localStatsHint": "İstek ve belirteç sayıları yalnızca bu API hizmeti üzerinden yapılan çağrıları kapsar. Plan kullanımını ChatGPT’den kontrol edin.",
@@ -9984,7 +9984,7 @@
     "manage": "Yönet",
     "manageTitle": "Plan erişimini yönet",
     "connectTitle": "Resmî OpenAI yetkilendirmesi",
-    "consent": "Cockpit Tools’un model istekleri için ChatGPT planınızı kullanmasına izin verin. Kullanım ve sınırları ChatGPT ayarlarından yönetin.",
+    "consent": "不成熟的工具’un model istekleri için ChatGPT planınızı kullanmasına izin verin. Kullanım ve sınırları ChatGPT ayarlarından yönetin.",
     "credentialsHint": "Plan kimlik bilgileri bu cihazda ayrı saklanır ve API hizmeti tarafından yenilenir. Mevcut Codex oturumu ve hesap değiştirme akışı korunur.",
     "waiting": "Tarayıcıda yetkilendirme bekleniyor…",
     "reopen": "Yeniden aç",
@@ -10503,7 +10503,7 @@
       },
       "empty": {
         "title": "Henüz kota gözlem geçmişi kaydedilmedi",
-        "desc": "Kota düşüşlerini yerel belirteç tüketimiyle ilişkilendirmek için IDE kullanırken Cockpit Tools üzerinden Antigravity hesaplarınızı yenileyin."
+        "desc": "Kota düşüşlerini yerel belirteç tüketimiyle ilişkilendirmek için IDE kullanırken 不成熟的工具 üzerinden Antigravity hesaplarınızı yenileyin."
       },
       "attribution": {
         "attributed": "Belirteç harcaması masaüstü oturum aralıklarına göre hesap bazında ayrıştırıldı.",
@@ -10602,7 +10602,7 @@
       "statusOn": "Açık",
       "statusOff": "Kapalı",
       "connection": "Telemetri kapalıyken telefon yine de bilgisayarla eşleşebilir ve gerçek zamanlı iletişim kurabilir.",
-      "launchScope": "Telemetri ayarları Cockpit Tools üzerinden başlatılan varsayılan örneğe uygulanır.",
+      "launchScope": "Telemetri ayarları 不成熟的工具 üzerinden başlatılan varsayılan örneğe uygulanır.",
       "restartPending": "Ayarlar kaydedildi. Telemetri değişiklikleri için T3 Code’u yeniden başlatın.",
       "environmentBlocked": "{{variable}} ortam değişkeniyle kapatıldı.",
       "policyBlocked": "Sistem ilkesiyle kapatıldı.",
@@ -10788,7 +10788,7 @@
     },
     "planUnlinked": "Bağlı değil",
     "usagePending": "Eşitleme bekleniyor",
-    "syncUnavailable": "Tünel kotası eşitlenemedi. T3 Code’u Cockpit Tools üzerinden başlatıp bu hesapla oturum açın.",
+    "syncUnavailable": "Tünel kotası eşitlenemedi. T3 Code’u 不成熟的工具 üzerinden başlatıp bu hesapla oturum açın.",
     "pendingSyncIdentity": "Eşitlemek için T3 Code açın",
     "overview": {
       "setDefaultAccount": "Varsayılan yap",

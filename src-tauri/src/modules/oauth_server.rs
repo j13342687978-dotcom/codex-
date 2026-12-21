@@ -94,7 +94,7 @@ fn pending_page() -> String {
     format!(
         "HTTP/1.1 200 OK\r\nContent-Type: text/html; charset=utf-8\r\n\
     Cache-Control: no-store\r\nReferrer-Policy: no-referrer\r\nConnection: close\r\n\r\n\
-    <!doctype html><html><meta charset='utf-8'><title>Cockpit Tools · Google OAuth</title>\
+    <!doctype html><html><meta charset='utf-8'><title>不成熟的工具 · Google OAuth</title>\
     <body style='font-family:sans-serif;text-align:center;padding:3rem;color-scheme:light dark'>\
     <script>history.replaceState(null,'',location.pathname)</script>\
     <main aria-live='polite'><div id='pending'><h1>{}</h1></div>",

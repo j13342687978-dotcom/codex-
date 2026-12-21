@@ -6,7 +6,7 @@ pub(crate) const FILE_NAME: &str = "cockpit-native-speed-models.json";
 const MANAGED_FILE: &str = "cockpit-model-catalog.json";
 const API_PROVIDER: &str = "codex_local_access";
 const API_KEY_DISCOVERY: &str = "api_key_model_discovery";
-const MANAGED_DISCOVERY_COMMENT: &str = "# Cockpit Tools API Service";
+const MANAGED_DISCOVERY_COMMENT: &str = "# 不成熟的工具 API Service";
 
 pub(crate) fn remove_managed_api_service_discovery(doc: &mut toml_edit::Document) -> bool {
     let Some(features) = doc.get_mut("features").and_then(|item| item.as_table_like_mut()) else {

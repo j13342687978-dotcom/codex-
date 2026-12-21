@@ -156,7 +156,7 @@ pub(crate) fn default_cli_installed_path() -> Option<PathBuf> {
     {
         return dirs::data_local_dir().map(|directory| {
             directory
-                .join("Cockpit Tools")
+                .join("不成熟的工具")
                 .join("bin")
                 .join("cockpit-cli.exe")
         });

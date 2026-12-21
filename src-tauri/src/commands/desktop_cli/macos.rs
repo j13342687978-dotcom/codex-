@@ -167,7 +167,7 @@ fn append_path(profile: &Path, line: &str) -> io::Result<()> {
     let mut existing = String::new();
     file.read_to_string(&mut existing)?;
     if !existing.lines().any(|old| old.trim() == line) {
-        file.write_all(format!("\n# Cockpit Tools\n{line}\n").as_bytes())?;
+        file.write_all(format!("\n# 不成熟的工具\n{line}\n").as_bytes())?;
     }
     Ok(())
 }
@@ -185,7 +185,7 @@ mod tests {
         append_path(&file, POSIX_PATH).unwrap();
         assert_eq!(
             fs::read_to_string(file).unwrap(),
-            format!("export KEEP=1\n# Cockpit Tools\n{POSIX_PATH}\n")
+            format!("export KEEP=1\n# 不成熟的工具\n{POSIX_PATH}\n")
         );
     }
 }

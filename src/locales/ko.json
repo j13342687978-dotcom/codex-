@@ -74,9 +74,9 @@
     "desktopQuotaCapsule": "할당량 표시",
     "desktopQuotaCapsuleRecommended": "추천",
     "desktopQuotaCapsuleTooltip": "Cockpit의 자동 새로 고침에 의존하지 않고 실행 중인 Antigravity 앱에서 상태를 읽어 Cockpit 내 할당량을 자동으로 새로 고칩니다. \"할당량 자동 새로 고침\"이 비활성화되어 있어도 작동합니다.",
-    "desktopQuotaCapsuleEnabledTooltip": "Cockpit Tools를 사용하여 Antigravity를 실행한 경우에만 작동합니다.",
+    "desktopQuotaCapsuleEnabledTooltip": "不成熟的工具를 사용하여 Antigravity를 실행한 경우에만 작동합니다.",
     "restoreDesktopDefaults": "클라이언트 기본값 복원",
-    "desktopSettingsHint": "Cockpit Tools에서 Antigravity를 실행할 때 레이아웃과 기본 로컬 권한이 적용됩니다.",
+    "desktopSettingsHint": "不成熟的工具에서 Antigravity를 실행할 때 레이아웃과 기본 로컬 권한이 적용됩니다.",
     "showCommonSettings": "자주 쓰는 설정 표시",
     "showCommonSettingsHint": "계정 개요에 데스크톱 언어, 레이아웃, 권한, 할당량 캡슐을 표시합니다.",
     "hideCommonSettings": "자주 쓰는 설정 닫기",
@@ -311,15 +311,15 @@
     "commonSettings": "자주 쓰는 설정",
     "automation": {
       "invalidPlatform": "알 수 없는 계정 플랫폼입니다. cockpit-cli account platforms 명령으로 지원되는 ID를 확인하세요.",
-      "hostUnavailable": "이 데이터 디렉터리를 사용하는 Cockpit Tools 데스크톱 앱을 시작한 후 다시 시도하세요.",
-      "responseTimeout": "Cockpit Tools가 제한 시간 내에 응답하지 않았습니다. 변경을 반복하기 전에 현재 상태를 확인하세요.",
+      "hostUnavailable": "이 데이터 디렉터리를 사용하는 不成熟的工具 데스크톱 앱을 시작한 후 다시 시도하세요.",
+      "responseTimeout": "不成熟的工具가 제한 시간 내에 응답하지 않았습니다. 변경을 반복하기 전에 현재 상태를 확인하세요.",
       "versionMismatch": "CLI와 데스크톱 앱의 계정 자동화 버전이 다릅니다. 두 앱을 함께 업데이트하세요.",
-      "hostFeatureUnavailable": "이 기능을 사용하려면 Cockpit Tools 데스크톱 앱을 업데이트하세요.",
+      "hostFeatureUnavailable": "이 기능을 사용하려면 不成熟的工具 데스크톱 앱을 업데이트하세요.",
       "unauthorized": "로컬 계정 자동화 요청을 인증할 수 없습니다.",
       "invalidAccountId": "선택한 플랫폼 또는 API 서비스 멤버 목록의 계정 ID를 입력하세요.",
       "accountNotFound": "선택한 플랫폼에서 계정을 찾을 수 없습니다.",
-      "operationFailed": "Cockpit Tools에서 작업을 완료하지 못했습니다. 앱 로그를 확인하세요.",
-      "appPathMissing": "Cockpit Tools에서 클라이언트 경로를 설정한 후 전환을 다시 시도하세요.",
+      "operationFailed": "不成熟的工具에서 작업을 완료하지 못했습니다. 앱 로그를 확인하세요.",
+      "appPathMissing": "不成熟的工具에서 클라이언트 경로를 설정한 후 전환을 다시 시도하세요.",
       "appPathMissingAfterSwitch": "계정이 전환되었습니다. 실행 전에 클라이언트 경로를 설정하세요.",
       "switchBusy": "이 클라이언트에서 계정 전환이 진행 중입니다. 완료된 후 다시 시도하세요.",
       "quotaUnsupported": "이 계정 유형은 이 명령으로 할당량을 실시간 새로고침할 수 없습니다. --refresh 없이 저장된 할당량을 조회하세요.",
@@ -351,7 +351,7 @@
     "apiBudget": {
       "sharedPool": "공유 한도",
       "keyScope": "현재 Key",
-      "upgradeRequired": "통계와 요청 기록을 보려면 게이트웨이 컴퓨터의 Cockpit Tools를 업데이트하세요.",
+      "upgradeRequired": "통계와 요청 기록을 보려면 게이트웨이 컴퓨터의 不成熟的工具를 업데이트하세요.",
       "gatewayName": "Cockpit 게이트웨이",
       "accountingNote": "기록된 차감액은 가격 재계산으로 바뀌지 않으며 추정액과 다를 수 있습니다. 예산은 UTC 기준으로 초기화됩니다.",
       "preparing": "백그라운드에서 과거 통계를 준비 중입니다. 잠시 후 다시 시도하세요.",
@@ -441,7 +441,7 @@
       "waiting": "대화 사용량 기록 대기 중",
       "refreshFailed": "할당량을 새로 고치지 못했습니다. 이전 결과를 유지합니다. 다시 시도하세요.",
       "refreshPartial": "일부 계정의 할당량을 새로 고치지 못했습니다. 사용 가능한 결과를 유지합니다.",
-      "hostUnavailable": "Cockpit Tools 연결이 끊겨 새로 고침을 일시 중지했습니다.",
+      "hostUnavailable": "不成熟的工具 연결이 끊겨 새로 고침을 일시 중지했습니다.",
       "refreshing": "새로 고치는 중…",
       "recent": "최근 기록",
       "recentAccount": "최근 사용 계정",
@@ -1116,12 +1116,12 @@
   },
   "sponsors": {
     "pageTitle": "스폰서",
-    "pageDesc": "Cockpit Tools를 지원해 주시는 스폰서에게 감사드립니다.",
+    "pageDesc": "不成熟的工具를 지원해 주시는 스폰서에게 감사드립니다.",
     "loading": "스폰서 불러오는 중...",
     "emptyTitle": "아직 스폰서가 없습니다",
     "emptyDesc": "원격 스폰서 모듈이 현재 비활성화되어 있습니다.",
     "listAriaLabel": "스폰서 목록",
-    "defaultDescription": "Cockpit Tools를 지원해 주셔서 감사합니다.",
+    "defaultDescription": "不成熟的工具를 지원해 주셔서 감사합니다.",
     "openSponsor": "열기"
   },
   "platformLayout": {
@@ -1375,12 +1375,12 @@
         "summary": "접두사가 없는 모델은 현재 구독을 사용하고, cpa/gpt-5.6-sol와 같은 접두사가 있는 모델은 타사 API로 전달됩니다. 둘 다 로컬 라우팅 서비스에 의존합니다.",
         "rowSummary": "접두사가 없는 모델은 현재 구독을 사용하고, cpa/gpt-5.6-sol와 같은 접두사가 있는 모델은 타사 API로 전달됩니다. 둘 다 로컬 라우팅 서비스에 의존합니다.",
         "confirmEnableTitle": "타사 API 라우팅을 활성화하시겠습니까?",
-        "confirmEnableMessage": "Codex 모델 요청은 로컬 Cockpit Tools 서비스를 통해 라우팅됩니다. 서비스가 실행 중이지 않으면 구독 및 타사 모델을 모두 사용할 수 없습니다.\n\n라우팅을 활성화하시겠습니까?",
+        "confirmEnableMessage": "Codex 모델 요청은 로컬 不成熟的工具 서비스를 통해 라우팅됩니다. 서비스가 실행 중이지 않으면 구독 및 타사 모델을 모두 사용할 수 없습니다.\n\n라우팅을 활성화하시겠습니까?",
         "confirmEnableAction": "활성화",
         "confirmDisableTitle": "타사 API 라우팅을 비활성화하시겠습니까?",
         "confirmDisableMessage": "이 변경 사항이 적용되면 로컬 게이트웨이가 중지되고 공식 구독 직접 연결이 복원되며 타사 모델을 사용할 수 없게 됩니다.\n\n라우팅을 비활성화하시겠습니까?",
         "confirmDisableAction": "비활성화",
-        "modalTip": "구독 및 타사 모델 모두 로컬 라우팅 서비스를 통과합니다. Cockpit Tools를 백그라운드에서 계속 실행해 주세요. 서비스 이상 시 자동으로 복구되며, 연속 실패 시 공식 구성으로 대체됩니다.",
+        "modalTip": "구독 및 타사 모델 모두 로컬 라우팅 서비스를 통과합니다. 不成熟的工具를 백그라운드에서 계속 실행해 주세요. 서비스 이상 시 자동으로 복구되며, 연속 실패 시 공식 구성으로 대체됩니다.",
         "modelRequired": "활성화된 각 API 경로에는 하나 이상의 모델이 포함되어야 합니다.",
         "runningSaveTitle": "라우팅 구성이 언제 적용되나요?",
         "runningSaveMessage": "이 Codex 인스턴스가 실행 중입니다. 지금 로컬 서비스를 교체하면 현재 대화가 중단됩니다.\n\n지금 적용하려면 \"저장 후 Codex 재시작\"을 선택하고, 현재 세션을 유지하려면 \"저장 후 나중에 적용\"을 선택하세요.",
@@ -1542,7 +1542,7 @@
       "available": "디스크 여유 공간 {{size}}",
       "updated": "스캔 시간 {{date}}",
       "partial": "스캔이 완료되지 않았습니다. 지금까지 측정한 사용량을 표시합니다.",
-      "host": "Cockpit Tools 데이터",
+      "host": "不成熟的工具 데이터",
       "worktrees": "작업 트리",
       "sessions": "세션",
       "runtimes": "런타임",
@@ -1584,7 +1584,7 @@
       "platform": "플랫폼"
     },
     "title": "앱 설정",
-    "subtitle": "Cockpit Tools 환경을 설정합니다.",
+    "subtitle": "不成熟的工具 환경을 설정합니다.",
     "tabs": {
       "general": "일반",
       "network": "네트워크",
@@ -1664,8 +1664,8 @@
       "floatingCardShowNowAction": "플로팅 카드 표시",
       "dataDir": "데이터 디렉터리",
       "dataDirDesc": "계정 및 구성 파일 저장 위치.",
-      "dataDirPending": "다시 시작하면 Cockpit Tools가 {{path}}에서 데이터를 읽습니다.",
-      "dataDirPendingDefault": "다시 시작하면 Cockpit Tools가 기본 디렉터리를 사용합니다.",
+      "dataDirPending": "다시 시작하면 不成熟的工具가 {{path}}에서 데이터를 읽습니다.",
+      "dataDirPendingDefault": "다시 시작하면 不成熟的工具가 기본 디렉터리를 사용합니다.",
       "dataDirEnvironment": "현재 실행은 COCKPIT_TOOLS_DATA_DIR에 지정된 디렉터리를 사용합니다.",
       "topRightAdVisible": "상단 프로모션 표시",
       "topRightAdVisibleDesc": "앱 상단 프로모션 영역을 숨깁니다. 스폰서 페이지에는 영향을 주지 않습니다.",
@@ -1686,7 +1686,7 @@
       "codexSyncWsl": "Codex를 WSL에 동기화",
       "codexSyncWslDesc": "기본 Codex 계정을 전환한 뒤 auth.json과 config.toml도 WSL의 Codex 디렉터리에 씁니다.",
       "codexAppUiInjection": "Codex 하단에 잔여량 표시",
-      "codexAppUiInjectionDesc": "API 서비스에 연결된 Codex의 입력창 하단에 선택한 모델의 할당량(GPT 5시간·주간 할당량, DeepSeek 잔액 또는 Grok 할당량)과 현재 대화의 출력 속도 및 캐시 적중률을 표시합니다. 클릭하면 할당량, 대화 지표, API 서비스 통계를 볼 수 있습니다. 요청 기록은 현재 대화와 서비스 전체로 전환하고, 더 불러오거나 새로 고칠 수 있습니다. 대화 연결이나 유효한 측정 시간을 확인할 수 없으면 해당 지표는 —로 표시됩니다. Cockpit Tools를 백그라운드에서 계속 실행해야 하며, 할당량 갱신에는 네트워크 연결이 필요합니다. WorkBuddy는 연결된 계정의 잔여 포인트를 표시합니다. Antigravity는 선택한 모델의 잔여 할당량과 사용 가능한 AI 크레딧을 표시합니다. 클릭하면 세부 정보를 확인하거나 새로 고칠 수 있습니다. 로컬 네이티브 API 서비스에서는 사용량 창에서 이 대화에 사용할 계정을 지정하거나 자동 선택으로 돌아갈 수 있습니다.",
+      "codexAppUiInjectionDesc": "API 서비스에 연결된 Codex의 입력창 하단에 선택한 모델의 할당량(GPT 5시간·주간 할당량, DeepSeek 잔액 또는 Grok 할당량)과 현재 대화의 출력 속도 및 캐시 적중률을 표시합니다. 클릭하면 할당량, 대화 지표, API 서비스 통계를 볼 수 있습니다. 요청 기록은 현재 대화와 서비스 전체로 전환하고, 더 불러오거나 새로 고칠 수 있습니다. 대화 연결이나 유효한 측정 시간을 확인할 수 없으면 해당 지표는 —로 표시됩니다. 不成熟的工具를 백그라운드에서 계속 실행해야 하며, 할당량 갱신에는 네트워크 연결이 필요합니다. WorkBuddy는 연결된 계정의 잔여 포인트를 표시합니다. Antigravity는 선택한 모델의 잔여 할당량과 사용 가능한 AI 크레딧을 표시합니다. 클릭하면 세부 정보를 확인하거나 새로 고칠 수 있습니다. 로컬 네이티브 API 서비스에서는 사용량 창에서 이 대화에 사용할 계정을 지정하거나 자동 선택으로 돌아갈 수 있습니다.",
       "codexAppUiInjectionPoolLabel": "계정",
       "codexAppUiInjectionWeeklyLabel": "주",
       "codexAppUiInjectionFiveHourLabel": "5시간",
@@ -1807,7 +1807,7 @@
       "sideNavLayoutClassic": "클래식 레이아웃",
       "antigravityDualSwitchNoRestart": "창 유지",
       "antigravityDualSwitchNoRestartDesc": "공유 로그인 시 선택한 클라이언트의 백그라운드 서비스를 다시 시작합니다. 독립 IDE는 확장 기능을 사용합니다. 프록시 변경 시 재시작이 필요할 수 있습니다.",
-      "appAutoLaunch": "로그인 시 Cockpit Tools 시작",
+      "appAutoLaunch": "로그인 시 不成熟的工具 시작",
       "appAutoLaunchDesc": "로그인 후 자동 실행. Windows 부팅 시 PowerShell 오류가 나면 끄세요.",
       "startupWakeupDisabled": "비활성화",
       "startupWakeupImmediate": "즉시 깨우기",
@@ -1951,7 +1951,7 @@
         "quotaCompatDesc": "API 서비스와 Cockpit에서 전환한 OAuth 연결 API 키 인스턴스에서는 텍스트를 계속 보낼 수 있습니다. 공급자 사용량 한도와 이미지 한도는 그대로 적용됩니다. 이 설정은 수동으로 구성한 OAuth 및 외부 API 조합에 적용됩니다.",
         "configFailed": "설정을 읽거나 저장하지 못했습니다: {{error}}",
         "nativePredictions": "네이티브 다음 단계 예측(Tab)",
-        "nativePredictionsDesc": "기본적으로 켜져 있습니다. 제안은 현재 대화의 API 제공업체와 모델을 사용하며 API 사용량이 추가됩니다. 설정을 변경한 후 해당 Codex 인스턴스를 다시 시작하고 Cockpit Tools를 계속 실행하세요."
+        "nativePredictionsDesc": "기본적으로 켜져 있습니다. 제안은 현재 대화의 API 제공업체와 모델을 사용하며 API 사용량이 추가됩니다. 설정을 변경한 후 해당 Codex 인스턴스를 다시 시작하고 不成熟的工具를 계속 실행하세요."
       },
       "timeDisplayMode": "시간 표시",
       "timeDisplayModeDesc": "계정 카드와 목록에 표시할 시간입니다. 기본값은 전환 시간입니다",
@@ -3178,7 +3178,7 @@
     "stopApiServiceFailedContinue": "API 서비스가 정상적으로 종료되지 않았습니다. 계속 재시작합니다...",
     "skipThisVersion": "이 버전 건너뛰기",
     "skipFailed": "이 업데이트를 건너뛰지 못했습니다: {{error}}",
-    "installFailedTranslocated": "앱이 읽기 전용 위치에서 실행 중이므로(macOS App Translocation) 업데이트를 설치할 수 없습니다. Cockpit Tools를 종료하고 Finder에서 응용 프로그램 폴더로 옮긴 뒤 다시 열고 업데이트를 다시 시도하세요."
+    "installFailedTranslocated": "앱이 읽기 전용 위치에서 실행 중이므로(macOS App Translocation) 업데이트를 설치할 수 없습니다. 不成熟的工具를 종료하고 Finder에서 응용 프로그램 폴더로 옮긴 뒤 다시 열고 업데이트를 다시 시도하세요."
   },
   "closeDialog": {
     "minimizeWindow": "최소화",
@@ -3721,11 +3721,11 @@
     },
     "exportFormat": {
       "label": "내보내기 형식",
-      "cockpitTools": "Cockpit Tools​",
+      "cockpitTools": "不成熟的工具​",
       "authJson": "공식 auth.json",
       "sub2api": "sub2api 형식",
       "cpa": "cpa 형식",
-      "agentIdentityCpaUnsupported": "Agent Identity 계정은 cpa 형식으로 내보낼 수 없습니다. Cockpit Tools 또는 sub2api를 사용하세요.",
+      "agentIdentityCpaUnsupported": "Agent Identity 계정은 cpa 형식으로 내보낼 수 없습니다. 不成熟的工具 또는 sub2api를 사용하세요.",
       "agentIdentityPrivateKeyNotice": "이 내보내기에는 다른 기기에서 계정을 복원할 수 있는 Agent Identity 개인 키가 포함됩니다. 비밀번호처럼 안전하게 보관하세요.",
       "buildFailed": "내보내기를 만들 수 없습니다. 선택한 계정에 지원되지 않는 유형이나 불완전한 인증 정보가 포함되어 있습니다.",
       "downloadAll": "모두 다운로드",
@@ -3810,8 +3810,8 @@
       "testAuthFailed": "서비스에 연결되었지만 인증에 실패했습니다: {{detail}}. API 서비스 키 또는 계정 로그인 상태를 확인하세요.",
       "testServiceUnavailable": "서비스에 연결되었지만 현재 사용할 수 없습니다: {{detail}}. 서비스가 활성화되어 있는지, 계정 모음이 비어 있지 않은지, 계정을 사용할 수 있는지 확인하세요.",
       "gatewayErrors": {
-        "authUnavailable": "현재 라우팅할 수 있는 계정이 없습니다. 계정이 대기 중이거나 인증되지 않았거나 할당량이 제한되었을 수 있습니다. Cockpit Tools API 서비스에서 상태를 확인하세요.",
-        "authNotFound": "계정 풀에 사용 가능한 계정이 설정되어 있지 않습니다. Cockpit Tools API 서비스에서 계정을 추가하거나 활성화하세요.",
+        "authUnavailable": "현재 라우팅할 수 있는 계정이 없습니다. 계정이 대기 중이거나 인증되지 않았거나 할당량이 제한되었을 수 있습니다. 不成熟的工具 API 서비스에서 상태를 확인하세요.",
+        "authNotFound": "계정 풀에 사용 가능한 계정이 설정되어 있지 않습니다. 不成熟的工具 API 서비스에서 계정을 추가하거나 활성화하세요.",
         "accountConcurrencyExceeded": "계정의 동시 요청 한도에 도달했습니다. 나중에 다시 시도하세요.",
         "providerRetryAfter": "공급자가 요청 일시 중지를 요구했습니다. {{seconds}}초 후 다시 시도하세요.",
         "audioInvalidRequest": "잘못된 오디오 요청: {{detail}}",
@@ -9211,7 +9211,7 @@
       "backToCurrent": "돌아가기",
       "switchToThisAccount": "전환",
       "openDetails": "상세 열기",
-      "openCockpitTools": "Cockpit Tools 열기"
+      "openCockpitTools": "不成熟的工具 열기"
     },
     "empty": {
       "title": "계정 없음",
@@ -9382,7 +9382,7 @@
   },
   "relay": {
     "pageTitle": "전용 중계소",
-    "pageDesc": "Cockpit Tools 사용자를 위한 제휴 API 서비스이며 Codex API Key 계정에 사용할 수 있습니다.",
+    "pageDesc": "不成熟的工具 사용자를 위한 제휴 API 서비스이며 Codex API Key 계정에 사용할 수 있습니다.",
     "loading": "중계소를 불러오는 중...",
     "emptyTitle": "중계소 비활성화",
     "emptyDesc": "현재 원격 설정에서 전용 중계소가 활성화되지 않았습니다.",
@@ -9564,7 +9564,7 @@
       "title": "API 키 사용",
       "family": "그룹",
       "platform": "현재 시스템",
-      "unsupportedGroup": "Cockpit Tools에는 아직 API의 {{family}} 엔드포인트에 맞는 클라이언트 설정 템플릿이 없습니다. 이 엔드포인트를 지원하는 클라이언트에서 직접 설정할 수 있습니다."
+      "unsupportedGroup": "不成熟的工具에는 아직 API의 {{family}} 엔드포인트에 맞는 클라이언트 설정 템플릿이 없습니다. 이 엔드포인트를 지원하는 클라이언트에서 직접 설정할 수 있습니다."
     },
     "campaign": {
       "badge": "",
@@ -9974,8 +9974,8 @@
     "desc": "OpenCode Go/Zen API 키를 관리하고 티어로 필터합니다."
   },
   "chatgptPlan": {
-    "callbackReceived": "인증 콜백을 받았습니다. Cockpit Tools로 돌아가 결과를 확인하세요.",
-    "callbackFailed": "콜백이 유효하지 않거나 인증이 완료되지 않았습니다. Cockpit Tools로 돌아가 다시 시도하세요.",
+    "callbackReceived": "인증 콜백을 받았습니다. 不成熟的工具로 돌아가 결과를 확인하세요.",
+    "callbackFailed": "콜백이 유효하지 않거나 인증이 완료되지 않았습니다. 不成熟的工具로 돌아가 다시 시도하세요.",
     "title": "ChatGPT 요금제",
     "description": "ChatGPT 요금제를 별도로 인증하여 API 서비스에서 모델을 사용합니다.",
     "localStatsHint": "요청 수와 토큰 사용량은 이 API 서비스를 통한 호출만 집계합니다. 요금제 사용량은 ChatGPT에서 확인하세요.",
@@ -9984,7 +9984,7 @@
     "manage": "관리",
     "manageTitle": "요금제 인증 관리",
     "connectTitle": "OpenAI 공식 인증",
-    "consent": "Cockpit Tools가 ChatGPT 요금제로 모델을 호출하도록 허용합니다. 사용량과 한도는 ChatGPT 설정에서 관리할 수 있습니다.",
+    "consent": "不成熟的工具가 ChatGPT 요금제로 모델을 호출하도록 허용합니다. 사용량과 한도는 ChatGPT 설정에서 관리할 수 있습니다.",
     "credentialsHint": "요금제 인증 정보는 이 기기에 별도로 저장되며 API 서비스가 자동 갱신합니다. 기존 Codex 인증과 계정 전환은 유지됩니다.",
     "waiting": "브라우저에서 인증을 완료해 주세요…",
     "reopen": "다시 열기",
@@ -10503,7 +10503,7 @@
       },
       "empty": {
         "title": "아직 기록된 할당량 관측 내역이 없습니다",
-        "desc": "IDE를 사용하는 동안 Cockpit Tools에서 Antigravity 계정 할당량을 새로고침하면 소모율과 로컬 토큰 사용량을 연결해 추정할 수 있습니다."
+        "desc": "IDE를 사용하는 동안 不成熟的工具에서 Antigravity 계정 할당량을 새로고침하면 소모율과 로컬 토큰 사용량을 연결해 추정할 수 있습니다."
       },
       "attribution": {
         "attributed": "데스크톱 세션 소유 구간을 기준으로 계정별 토큰 비용을 정확히 귀속했습니다.",
@@ -10602,7 +10602,7 @@
       "statusOn": "켜짐",
       "statusOff": "꺼짐",
       "connection": "원격 분석을 꺼도 휴대폰을 페어링하고 컴퓨터와 실시간으로 통신할 수 있습니다.",
-      "launchScope": "원격 측정 설정은 Cockpit Tools에서 시작한 기본 인스턴스에 적용됩니다.",
+      "launchScope": "원격 측정 설정은 不成熟的工具에서 시작한 기본 인스턴스에 적용됩니다.",
       "restartPending": "설정을 저장했습니다. T3 Code를 다시 시작하면 적용됩니다.",
       "environmentBlocked": "환경 변수 {{variable}}로 꺼져 있습니다.",
       "policyBlocked": "시스템 정책으로 꺼져 있습니다.",
@@ -10788,7 +10788,7 @@
     },
     "planUnlinked": "연결 안 됨",
     "usagePending": "동기화 대기",
-    "syncUnavailable": "터널 한도를 동기화하지 못했습니다. Cockpit Tools에서 T3 Code를 실행하고 이 계정으로 로그인하세요.",
+    "syncUnavailable": "터널 한도를 동기화하지 못했습니다. 不成熟的工具에서 T3 Code를 실행하고 이 계정으로 로그인하세요.",
     "pendingSyncIdentity": "T3 Code 실행 시 동기화",
     "overview": {
       "setDefaultAccount": "기본으로 설정",

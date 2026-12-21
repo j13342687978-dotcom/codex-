@@ -2460,7 +2460,7 @@ async fn start_idc_login(
         .post(register_endpoint)
         .header("Content-Type", "application/json")
         .json(&json!({
-            "clientName": "Cockpit Tools Kiro",
+            "clientName": "不成熟的工具 Kiro",
             "clientType": "public",
             "scopes": [
                 "codewhisperer:completions",

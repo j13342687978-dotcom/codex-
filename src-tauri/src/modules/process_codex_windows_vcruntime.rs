@@ -238,7 +238,7 @@ fn prepare_helper(
                 let source = resolve_runtime(name).ok_or_else(|| {
                     io::Error::new(
                         io::ErrorKind::NotFound,
-                        format!("缺少 {name}。请安装与 Cockpit Tools 架构匹配的 Microsoft Visual C++ 2015–2022 Redistributable，然后重试。"),
+                        format!("缺少 {name}。请安装与 不成熟的工具 架构匹配的 Microsoft Visual C++ 2015–2022 Redistributable，然后重试。"),
                     )
                 })?;
                 copy_helper_file(&HelperFile::new(source)?, &pending.path().join(name))?;

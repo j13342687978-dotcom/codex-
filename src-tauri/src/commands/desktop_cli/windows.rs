@@ -13,7 +13,7 @@ use winreg::types::{FromRegValue, ToRegValue};
 use winreg::{RegKey, RegValue};
 
 pub(super) fn install_dir() -> Option<PathBuf> {
-    dirs::data_local_dir().map(|directory| directory.join("Cockpit Tools").join("bin"))
+    dirs::data_local_dir().map(|directory| directory.join("不成熟的工具").join("bin"))
 }
 
 pub(super) fn is_executable(path: &Path) -> bool {
