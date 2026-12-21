@@ -2,13 +2,11 @@
 
 [English](README.en.md) · [Portuguese (BR)](README.pt-br.md) · [简体中文](README.md) · 한국어
 
-
 **AI 개발자를 위한 범용 도구**로, 계정 관리·다중 인스턴스·쿼터 모니터링 등의 기능을 제공합니다.
 
 **공식 지원 플랫폼**: macOS, Windows, Linux.
 
 ---
-
 
 ## 기능 개요
 
@@ -21,18 +19,14 @@
 - **빠른 작업**: 원클릭 새로고침, 원클릭 깨우기
 - **시각적 진행률**: 쿼터 소비량을 직관적인 진행 막대로 표시
 
-> ![Dashboard Overview](docs/images/dashboard_overview.png)
-
 ### 2. Antigravity IDE 계정 관리
 
 - **원클릭 계정 전환**: 수동 로그인/로그아웃 없이 현재 사용 중인 계정을 즉시 전환
 - **다양한 가져오기 방식**: OAuth 인증, Refresh Token, 플러그인 동기화
 - **깨우기 작업**: AI 모델을 예약된 시간에 깨워 쿼터 초기화 주기를 앞당김
 
-> ![Antigravity IDE Accounts](docs/images/antigravity_list.png)
 >
 > *(깨우기 작업)*
-> ![Wakeup Tasks](docs/images/wakeup_detail.png)
 
 #### 2.1 Antigravity IDE 다중 인스턴스
 
@@ -42,8 +36,6 @@ Antigravity IDE 인스턴스를 여러 개 실행하고 서로 다른 계정을 
 - **프로젝트 병렬 처리**: 여러 작업/프로젝트를 동시에 수행
 - **매개변수 격리**: 인스턴스 디렉터리와 시작 매개변수를 사용자 지정 가능
 
-> ![Antigravity IDE Instances](docs/images/antigravity_instances.png)
-
 ### 3. Codex 계정 관리
 
 - **전문화된 지원**: Codex에 최적화된 계정 관리 경험
@@ -52,8 +44,6 @@ Antigravity IDE 인스턴스를 여러 개 실행하고 서로 다른 계정을 
 - **API 서비스**: 로컬 Codex API 서비스는 내장된 CLIProxyAPI sidecar가 구동합니다. Cockpit Tools는 계정 동기화, 설정 투영, 상태 및 사용량 통계를 담당하며, Base URL과 API Key, 사용자 조작 방식은 그대로 유지됩니다.
 - **음성 프록싱**: 네이티브 Codex backend 실시간 라우트와 `/transcribe`를 지원하며, `/v1/audio/transcriptions`, `/v1/audio/translations`, `/v1/audio/speech` 및 `/v1` 없는 별칭도 지원합니다. OAuth 트랜스크리브는 ChatGPT backend를 사용합니다. 호환 엔드포인트는 `file`, `language`, JSON/텍스트 출력을 지원하며, `model`은 호환성용 필드이고 실제 모델은 backend가 선택합니다. 타임스탬프 자막, 스트리밍 트랜스크리브 등 그 밖의 오디오 작업에는 해당 API를 지원하는 API Key 제공자가 필요합니다. 네이티브 `/transcribe`는 multipart 필드를 그대로 유지하며, API Key 전달 방식은 요청에 모델이 없으면 `gpt-4o-mini-transcribe`를 기본값으로 사용합니다. 요청은 26 MiB와 2분으로 제한되며, 업로드된 오디오는 요청 스냅샷에서 제외됩니다. 로컬 게이트웨이로 실제 전송된 요청만 처리됩니다. 모델 제공자를 설정해도 공식 트랜스크리브 서비스를 계속 사용하는 클라이언트나 클라이언트 자체에서 제한한 마이크로를 여는 것은 허용되지 않습니다.
 
-> ![Codex Accounts](docs/images/codex_list.png)
-
 #### 3.1 Codex 다중 인스턴스
 
 Codex 역시 다중 계정·다중 인스턴스 병렬 실행을 지원합니다. 예를 들어 Codex 두 개를 동시에 열어 각각 다른 계정에 연결하고, 서로 다른 프로젝트를 독립적으로 처리할 수 있습니다.
@@ -61,8 +51,6 @@ Codex 역시 다중 계정·다중 인스턴스 병렬 실행을 지원합니다
 - **계정 격리**: 각 인스턴스가 서로 다른 계정에 연결되어 독립적으로 실행
 - **프로젝트 병렬 처리**: 여러 작업/프로젝트를 동시에 수행
 - **매개변수 격리**: 인스턴스 디렉터리와 시작 매개변수를 사용자 지정 가능
-
-> ![Codex Instances](docs/images/codex_instances.png)
 
 ### 4. GitHub Copilot 계정 관리
 
@@ -123,7 +111,6 @@ Cursor 인스턴스를 격리된 프로필과 수명 주기 제어와 함께 관
 - **프로필 격리**: 각 인스턴스가 자체 사용자 데이터 디렉터리를 사용
 - **빠른 수명 주기 제어**: 인스턴스 시작/종료/강제 종료
 - **창 제어**: 인스턴스 창 열기 및 전체 인스턴스 닫기
-
 
 ### 8. Grok CLI 계정 관리
 
@@ -231,8 +218,6 @@ ZCode 인스턴스를 Electron 사용자 데이터, 세션 데이터, ZCode 데�
 
 - **개인화 설정**: 테마 전환, 언어 설정, 자동 새로고침 간격
 - **플랫폼 관리**: Grok CLI / CodeBuddy CN / Qoder / Trae 스위트 / Zed / ZCode의 플랫폼 설정과 쿼터 경보를 중앙에서 관리
-
-> ![Settings](docs/images/settings_page.png)
 
 ---
 
@@ -389,13 +374,7 @@ npm run tauri build
 
 ---
 
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=jlcodes99/cockpit-tools&type=Date)](https://star-history.com/#jlcodes99/cockpit-tools&Date)
-
 ---
-
-
 
 ## 감사의 말
 

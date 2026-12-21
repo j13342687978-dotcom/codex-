@@ -2,7 +2,6 @@
 
 [English](README.en.md)  · Portuguese (BR) · [한국어](README.ko.md) · [简体中文](README.md)
 
-
 Uma **ferramenta de desenvolvimento com IA** que ajuda você a gerenciar contas, executar múltiplas instâncias e monitorar cotas.
 
 **Plataformas oficialmente suportadas**: macOS, Windows e Linux.
@@ -20,8 +19,6 @@ Um painel visual totalmente novo que oferece uma visão geral do status em um ú
 - **Ações Rápidas**: Atualização com um clique, ativação com um clique
 - **Progresso Visual**: Barras de progresso intuitivas mostrando o consumo de cotas
 
-> ![Visão geral do painel](docs/images/dashboard_overview.png)
-
 > Capturas de tela atualizadas em 2 de novembro de 2026, feitas no Cockpit Tools v1.3.78 com os dados das contas ocultos.
 
 ### 2. Gerenciamento de Contas do Antigravity IDE
@@ -30,10 +27,8 @@ Um painel visual totalmente novo que oferece uma visão geral do status em um ú
 - **Múltiplos Métodos de Importação**: OAuth, Token de Atualização (Refresh Token), Sincronização de Plugin
 - **Tarefas de Ativação**: Agende ativações de modelos de IA para acionar ciclos de redefinição de cota com antecedência
 
-> ![Contas do Antigravity IDE](docs/images/antigravity_list.png)
 >
 > *(Tarefas de Despertar)*
-> ![Tarefas de Despertar](docs/images/wakeup_detail.png)
 
 #### 2.1 Múltiplas Instâncias do Antigravity IDE
 
@@ -43,15 +38,11 @@ Execute várias instâncias do Antigravity IDE em paralelo com contas diferentes
 - **Projetos Paralelos**: Execute várias tarefas/projetos ao mesmo tempo
 - **Isolamento de Argumentos**: Diretório de instância personalizado e argumentos de inicialização
 
-> ![Instâncias do IDE Antigravity](docs/images/antigravity_instances.png)
-
 ### 3. Gerenciamento de Conta do Codex
 
 - **Suporte Dedicado**: Experiência de gerenciamento de conta otimizada para o Codex
 - **Exibição de Cotas**: Exibição clara do status das cotas Horária e Semanal
 - **Reconhecimento de Plano**: Identifica automaticamente os tipos de plano da conta (Basic, Plus, Team, etc.)
-
-> ![Codex Accounts](docs/images/codex_list.png)
 
 #### 3.1 Codex Multi-Instance
 
@@ -64,8 +55,6 @@ O Codex também suporta o uso de múltiplas instâncias em paralelo. Por exemplo
 - **Isolated Accounts**: Each instance binds a different account and runs independently
 - **Parallel Projects**: Run multiple tasks/projects at the same time
 - **Argument Isolation**: Custom instance directory and launch arguments
-
-> ![Instâncias do Codex](docs/images/codex_instances.png)
 
 ### 4. Gerenciamento de Contas do GitHub Copilot
 
@@ -126,7 +115,6 @@ Gerencie instâncias do Cursor com perfis isolados e controles de ciclo de vida.
 - **Perfis Isolados**: Cada instância utiliza seu próprio diretório de dados do usuário.
 - **Ciclo de Vida Rápido**: Inicie, pare e force a parada de instâncias.
 - **Controle de Janelas**: Abra janelas de instâncias e feche todas as instâncias.
-
 
 ### 8. Gerenciamento de conta CodeBuddy
 
@@ -200,8 +188,6 @@ Gerencie instâncias do Trae com perfis isolados e controles de ciclo de vida.
 - **Configurações Personalizadas**: Troca de tema, configurações de idioma, intervalo de atualização automática
 - **Controles da Plataforma**: Configurações centralizadas de caminho de inicialização e alerta de cota do CodeBuddy CN/Qoder/Trae/Zed
 
-> ![Configurações](docs/images/settings_page.png)
-
 ---
 
 ## Segurança e Privacidade (em linguagem simples)
@@ -269,8 +255,6 @@ Observações:
 
 ---
 
-
-
 ---
 
 ## Guia de Instalação
@@ -286,7 +270,6 @@ Acesse a [página de lançamentos do GitHub](https://github.com/jlcodes99/cockpi
 ### Opção B: Instalar com o Homebrew (macOS)
 
 > É necessário o Homebrew.
-
 
 ```bash
 brew tap jlcodes99/cockpit-tools https://github.com/jlcodes99/cockpit-tools
@@ -346,12 +329,7 @@ npm run tauri build
 
 ---
 
-## Histórico do Star
-
-[![Gráfico do Histórico do Star](https://api.star-history.com/svg?repos=jlcodes99/cockpit-tools&type=Date)](https://star-history.com/#jlcodes99/cockpit-tools&Date)
-
 ---
-
 
 ## Agradecimentos
 

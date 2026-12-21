@@ -150,10 +150,6 @@ suggested editable draft; the submitted user/assistant message counts stayed
 at three each. Separate checks preserved an unsent draft and Chinese IME
 composition without accepting a prediction or sending a message.
 
-| Native suggestion before Tab | Editable draft after Tab |
-| --- | --- |
-| ![Native gray suggestion in the synthetic test](images/native-predictions/before-tab.png) | ![The same suggestion accepted as a draft](images/native-predictions/after-tab.png) |
-
 With the native **Show predictions** preference disabled, a subsequent
 synthetic turn completed without starting a prediction. With it enabled, the
 previous suggestion disappeared throughout the next active user turn.

@@ -2,13 +2,11 @@
 
 English · [Portuguese (BR)](README.pt-br.md) · [한국어](README.ko.md) · [简体中文](README.md)
 
-
 A **general-purpose AI developer tool** that helps you manage accounts, run multiple instances, and monitor quotas.
 
 **Officially supported platforms**: macOS, Windows, and Linux.
 
 ---
-
 
 ## Feature Overview
 
@@ -21,8 +19,6 @@ A brand new visual dashboard providing a one-stop status overview:
 - **Quick Actions**: One-click refresh, one-click wake-up
 - **Visual Progress**: Intuitive progress bars showing quota consumption
 
-> ![Dashboard Overview](docs/images/dashboard_overview.png)
-
 > Screenshots updated on November 2, 2026, captured from Cockpit Tools v1.3.78 with account details hidden.
 
 ### 2. Antigravity Account Management
@@ -33,10 +29,8 @@ A brand new visual dashboard providing a one-stop status overview:
 - **Multiple Import Methods**: OAuth, Refresh Token, Plugin Sync
 - **Wake-up Tasks**: Schedule AI model wake-ups to trigger quota reset cycles in advance
 
-> ![Antigravity IDE Accounts](docs/images/antigravity_list.png)
 >
 > *(Wakeup Tasks)*
-> ![Wakeup Tasks](docs/images/wakeup_detail.png)
 
 #### 2.1 Antigravity Multi-Instance
 
@@ -47,8 +41,6 @@ Older IDE versions with separate SQLite sign-ins can run multiple instances unde
 - **Isolated Accounts**: Older IDE versions with separate sign-ins can bind a different account to each instance
 - **Parallel Projects**: Run multiple tasks/projects at the same time
 - **Argument Isolation**: Custom instance directory and launch arguments
-
-> ![Antigravity IDE Instances](docs/images/antigravity_instances.png)
 
 ### 3. Codex Account Management
 
@@ -64,8 +56,6 @@ Older IDE versions with separate SQLite sign-ins can run multiple instances unde
 - **Automatic context continuation**: Rust automatically attempt continuation for historical conversations across account switches. Missing local ownership records alone no longer block requests; caller, account-pool permissions and profile isolation remain enforced. Complete Responses history is preserved unchanged, including reasoning, compaction, tool and subagent ciphertext plus `item.id` and `call_id`, without decryption, removal or replacement by summaries. Self-contained `input` can create a new upstream Session/Thread on an authorized target while retaining the client thread. Incremental requests use valid upstream state, complete checkpoints or WebSocket history; missing context or explicit upstream rejection can still cause failure while preserving original history. Rust registers message ciphertext ownership before forwarding completed official agent communication tool calls. Historical communication ciphertext without local records also attempts automatic continuation; new continuation ownership is saved only after a valid completed response. Rust retains plaintext/ciphertext history in local `codex_native_api/identity.sqlite`; instance gateways use `native-identity.sqlite` in each profile’s isolated directory, independently of body diagnostics and snapshots. Limits remain 8 MiB per checkpoint, 64 MiB and 128 checkpoints overall; eviction preserves session and ciphertext ownership records. Replay may increase input tokens. Upstream acceptance of ciphertext across accounts still needs validation with real requests. Failure does not replace successful generations, which survive upgrades and restarts. A new upstream conversation does not change the target account’s identity.
 - **Voice proxying**: Supports native Codex backend realtime routes and `/transcribe`, plus `/v1/audio/transcriptions`, `/v1/audio/translations`, `/v1/audio/speech` and aliases without `/v1`. OAuth transcription uses the ChatGPT backend: the compatible endpoint supports `file`, `language`, and JSON/text output; `model` is a compatibility field and the backend chooses the actual model. Timestamped subtitles, streaming transcription and other audio operations require an API-key provider supporting those APIs. Native `/transcribe` retains its multipart fields; API-key forwarding defaults to `gpt-4o-mini-transcribe` when that request omits a model. Requests are limited to 26 MiB and two minutes; uploaded audio is excluded from request snapshots. Only requests actually sent to the local gateway are handled. Configuring a model provider does not reroute clients that still use the official transcription service or enable a microphone restricted by the client itself. OAuth transcription may be rejected upstream, including `403 cloudflare challenge`; local adaptation cannot guarantee upstream acceptance. Codex clients bound to API Service retain native dictation controls and transcription. Their visibility and availability depend on the client’s native capabilities and settings; Cockpit does not take over dictation or force-enable the microphone. The official realtime voice button still requires ChatGPT sign-in. Gateway realtime routing selects OAuth credentials from the account pool independently of the linked account; API-key realtime routing is not enabled.
 
-> ![Codex Accounts](docs/images/codex_list.png)
-
 #### 3.1 Codex Multi-Instance
 
 **Windows plugin sign-in**  Windows may open the default instance for a browser callback to `codex://`. If the initiating instance stays disconnected and the default instance logs `pending_state_missing`, start and finish the connection with the intended account in the default instance. For GitHub access in a separate instance, configure and authorize GitHub MCP Server (STDIO) there. This leaves the desktop GitHub plugin disconnected. Keep callback URLs private.
@@ -79,8 +69,6 @@ Codex also supports parallel multi-instance usage. For example, open two Codex i
 - **Automatic switching during tasks** is off by default. With auto-switch and launch on switch enabled for the default desktop, turn it on in Quick Settings. When a quota threshold is reached and an eligible account is available, the countdown lets you cancel or wait for idle. This switch targets interrupted sessions using the enabled resume prompt or a default prompt. The original four targets keep their behavior for other operations.
 
 Launch progress shows each result. Cancel pending prompts or retry an individual session after a confirmed failure. Check the original session if delivery is uncertain. Cockpit never resends an unconfirmed submission. These options require a desktop started by Cockpit. Incomplete activity checks defer automatic switching.
-
-> ![Codex Instances](docs/images/codex_instances.png)
 
 ### 4. GitHub Copilot Account Management
 
@@ -141,7 +129,6 @@ Manage Cursor instances with isolated profiles and lifecycle controls.
 - **Isolated Profiles**: Each instance uses its own user data directory
 - **Quick Lifecycle**: Start/stop/force stop instances
 - **Window Control**: Open instance windows and close all instances
-
 
 ### 8. Grok CLI Account Management
 
@@ -257,8 +244,6 @@ Manage ZCode instances with separate Electron user data, session data, and ZCode
 - **Personalized Settings**: Theme switching, language settings, auto-refresh interval
 - **Platform Controls**: Centralized Grok CLI/CodeBuddy CN/Qoder/Trae suite/Zed/ZCode platform and quota-alert settings
 
-> ![Settings](docs/images/settings_page.png)
-
 ---
 
 ## Security & Privacy (Plain-English)
@@ -346,8 +331,6 @@ Notes:
 3. **Security-first**: WebSocket OFF, do not share user directory, remove unused accounts regularly.  
 
 ---
-
-
 
 ---
 
@@ -489,12 +472,7 @@ Select **Export skill** to save `SKILL.md`, or run `cockpit-cli skill` to get th
 
 ---
 
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=jlcodes99/cockpit-tools&type=Date)](https://star-history.com/#jlcodes99/cockpit-tools&Date)
-
 ---
-
 
 ## Acknowledgments
 
